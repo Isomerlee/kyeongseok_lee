@@ -62,7 +62,11 @@ const PaperCard = ({ item }) => {
         />
       ) : (
         <div style={{ padding: '2rem', textAlign: 'center', width: '100%' }}>
-          <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>📄</div>
+          {/* 문서 아이콘 (이모지 대신 SVG, 11/29 Hallmark polish 30a) */}
+          <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" aria-hidden="true" style={{ marginBottom: '1rem', color: 'var(--secondary-text)' }}>
+            <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+            <path d="M14 3v5h5M9 13h6M9 17h6" />
+          </svg>
           <h3 style={{ margin: 0, fontSize: '1.2rem' }}>{item.label || 'File'}</h3>
           {item.thumbnail && (
             <p style={{ margin: 0, marginTop: '0.5rem', fontSize: '0.9rem', color: 'var(--secondary-text)' }}>
@@ -153,10 +157,10 @@ const VideoGroups = ({ block, title }) =>
 
 // 글 섹션 (11/23, 케이스 스터디용): 위에 번호 · 제목, 아래 숫자 · 글 · 항목 · 인용 · 작은 메모 (한 칸)
 // aside: 바로 뒤 블록에 side: true 가 있으면 그 사진 · 카드를 글 오른쪽 칸에 작게 (2열, 11/25)
-const Section = ({ block, number, aside = [] }) => (
+// 섹션 제목 위 01 · 02 번호는 뺌 (11/29 Hallmark polish 54: 제목 위 작은 글은 눈썹처럼 읽힘)
+const Section = ({ block, aside = [] }) => (
   <div className={`project-section${aside.length > 0 ? ' project-section--aside' : ''}`}>
     <div className="project-section__head">
-      <span className="project-section__num">{String(number).padStart(2, '0')}</span>
       <h2 className="project-section__title">{block.title}</h2>
     </div>
     <div className="project-section__body">
@@ -230,7 +234,6 @@ const sectionStyle = (block, prev) => {
 
 const ProjectBlocks = ({ project }) => {
   const sections = [];
-  let sectionCount = 0;
 
   // side: true 인 사진 · 카드는 바로 앞 글 섹션의 오른쪽 칸으로 옮긴다 (연달아 여러 개면 위아래로)
   const attached = new Set();
@@ -255,8 +258,7 @@ const ProjectBlocks = ({ project }) => {
     let body;
     switch (block.type) {
       case 'section':
-        sectionCount += 1;
-        body = <Section block={block} number={sectionCount} aside={asides[i]} />;
+        body = <Section block={block} aside={asides[i]} />;
         break;
       case 'gallery':
         body = <Gallery block={block} projectDir={project.dir} />;

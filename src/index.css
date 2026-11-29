@@ -1,3 +1,7 @@
+/* Hallmark · checked: 2026-11-29 · genre: editorial (inferred, portfolio)
+ * floor: 3 left (62 x2 misread: shown by CSS :hover/:focus-visible, no script; 44d marquee full-bleed by design) · fixed: 14
+ * structural: 9, 42, 44b, 44d, 58, 79 · waived: 26b (no disabled controls), 24b (3px photo grid by request), 78 (small heads by choice)
+ * built: the project · redesign: polish · v2.0.0 */
 /* 글꼴: 영문 · 한글 모두 Pretendard 하나 (같은 글꼴이라 두께감이 자동으로 맞음).
    dynamic-subset = 화면에 쓰인 글자 묶음만 내려받아 가벼움.
    크기 · 자간 · 색은 레퍼런스(seoyeong-hwang.com) 값을 따름 */
@@ -14,8 +18,8 @@
   --accent-color: #1a1a1a;
   --secondary-text: #1a1a1a9e;   /* muted */
   --inactive: #1a1a1a57;         /* 비활성 메뉴 */
-  --on-photo-text: #ffffff;      /* 사진 위 글씨 (라이트 · 다크 공통, 첫 페이지 캡션) */
-  --on-photo-shade: #00000099;   /* 사진 위 글씨 뒤 어두운 띠 */
+  --on-photo-text: #fbfaf8;      /* 사진 위 글씨 (라이트 · 다크 공통, 첫 페이지 캡션). 순흰색 대신 아주 살짝 따뜻하게 (11/29 Hallmark polish 7b) */
+  --on-photo-shade: #000000b3;   /* 사진 위 글씨 뒤 어두운 띠 — 밝은 썸네일 위에서도 읽히게 60% → 70%, 띠도 아래쪽을 더 진하게 (11/29 Hallmark polish 40) */
   --lightbox-bg: #0a0a0af2;      /* 사진 크게 보기 배경 (라이트 · 다크 공통) */
   --thumb-outline: transparent;  /* 어두운 썸네일 외곽선: 라이트 모드엔 없음 */
   color-scheme: light;
@@ -44,11 +48,13 @@
 /* 스크롤바 자리를 항상 확보: 짧은 페이지 ↔ 긴 페이지로 옮길 때 화면 폭이 바뀌어
    가운데 정렬된 상단 메뉴가 옆으로 밀리는 것을 막음 (레퍼런스와 같은 방식) */
 html {
+  overflow-x: clip; /* 가로 넘침은 자르기만, 스크롤 상자를 만들지 않음 (11/29 Hallmark polish 34) */
   overflow-y: scroll;
   scrollbar-gutter: stable; /* 첫 페이지처럼 스크롤을 막아도 같은 자리 확보 */
 }
 
 body {
+  overflow-x: clip;
   font-family: var(--font-body);
   word-break: keep-all;
   overflow-wrap: break-word;
@@ -95,6 +101,7 @@ main {
 h1, h2, h3, h4 {
   font-weight: 500;
   margin-bottom: 1rem;
+  text-wrap: balance; /* 여러 줄 제목의 줄 길이를 고르게 (11/29 Hallmark polish F3) */
 }
 
 h1 { font-size: 1.75rem; line-height: 2.25rem; font-weight: 400; letter-spacing: -0.02em; }
@@ -159,7 +166,9 @@ li { margin-bottom: 0.5rem; }
   position: absolute;
   left: 0;
   bottom: -0.45rem;
+  width: 100px; /* 고정 폭, 실제 폭은 Navbar.jsx 가 scaleX 로 (11/29 Hallmark polish 10a) */
   height: 1.5px;
+  transform-origin: left center;
   background-color: var(--text-color);
   pointer-events: none;
 }
@@ -167,7 +176,6 @@ li { margin-bottom: 0.5rem; }
 .nav-indicator--slide {
   transition:
     transform 0.45s cubic-bezier(0.65, 0, 0.35, 1),
-    width 0.45s cubic-bezier(0.65, 0, 0.35, 1),
     opacity 0.3s ease,
     background-color 0.2s ease;
 }
@@ -542,11 +550,6 @@ li { margin-bottom: 0.5rem; }
   color: var(--secondary-text);
 }
 
-.project-card-tags__bar,
-.project-card-tags__dot {
-  color: var(--inactive);
-}
-
 .project-card--dense .project-card-tags {
   font-size: 0.75rem;
 }
@@ -563,14 +566,6 @@ li { margin-bottom: 0.5rem; }
   height: 100%;
   object-fit: cover;
   display: block;
-}
-
-.project-card-category {
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--secondary-text);
-  margin-bottom: 1rem;
 }
 
 .project-card-summary {
@@ -684,12 +679,6 @@ li { margin-bottom: 0.5rem; }
   max-width: 46rem;
 }
 
-.project-section__num {
-  font-size: 0.85rem;
-  color: var(--secondary-text);
-  font-variant-numeric: tabular-nums;
-}
-
 .project-section__title {
   margin: 0;
   font-size: 1.3rem;
@@ -725,6 +714,7 @@ li { margin-bottom: 0.5rem; }
 }
 
 .project-stat__value {
+  font-variant-numeric: tabular-nums; /* 11/29 Hallmark polish F6 */
   font-size: 1.9rem;
   line-height: 1.1;
   font-weight: 500;
@@ -1235,7 +1225,7 @@ li { margin-bottom: 0.5rem; }
 /* 첫 페이지: 화면 가운데 이름 (상단 바 · 아래 여백을 뺀 높이를 꽉 채움) */
 /* 첫 페이지: 화면 한 장에 딱 맞추고 스크롤 없음 (Landing.jsx 가 html 에 is-landing 을 붙임) */
 html.is-landing {
-  overflow: hidden;
+  overflow: clip; /* hidden → clip (11/29 Hallmark polish 34) */
 }
 
 html.is-landing .app-container {
@@ -1318,7 +1308,7 @@ html.is-landing main {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease, filter 0.35s ease;
+  transition: opacity 0.35s ease, filter 0.35s ease; /* 사진은 호버로 커지지 않음 (11/29 Hallmark polish 11) */
 }
 
 /* 기간 · 제목: 마우스를 올리면 사진 아래쪽에 나타남 (사진이 어두워지는 띠 위) */
@@ -1332,7 +1322,7 @@ html.is-landing main {
   padding: 2.5rem 0.9rem 0.75rem;
   text-align: left;
   color: var(--on-photo-text);
-  background: linear-gradient(to top, var(--on-photo-shade), transparent);
+  background: linear-gradient(to top, var(--on-photo-shade) 0%, var(--on-photo-shade) 45%, transparent 100%);
   opacity: 0;
   transform: translateY(6px);
   transition: opacity 0.3s ease, transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
@@ -1357,10 +1347,6 @@ html.is-landing main {
   .landing-item:focus-visible .landing-caption {
     opacity: 1;
     transform: translateY(0);
-  }
-
-  .landing-item:hover img {
-    transform: scale(1.04);
   }
 
   /* 한 사진에 마우스를 올리면 나머지는 흑백으로 흐리게 (연표와 같은 방식) */
@@ -1530,7 +1516,7 @@ html.theme-fading *::after {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease, filter 0.35s ease;
+  transition: opacity 0.35s ease, filter 0.35s ease; /* 사진은 호버로 커지지 않음 (11/29 Hallmark polish 11) */
 }
 
 .timeline-thumb-empty {
@@ -1656,10 +1642,6 @@ html.theme-fading *::after {
     opacity: 1;
     filter: blur(0);
     transform: translate(0, -50%);
-  }
-
-  .timeline-card:hover .timeline-thumb img {
-    transform: scale(1.05);
   }
 
   .timeline-card:hover .timeline-stem {

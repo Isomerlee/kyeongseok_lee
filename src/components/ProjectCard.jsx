@@ -47,7 +47,7 @@ const averageColor = (src) =>
 // 카드 글: 기간(2026.06 – 2026.11) / 제목 / 태그 줄 (레퍼런스처럼 제목 아래)
 // 태그 줄 = project.yaml tags (Research · Course Project · Performance …). 카테고리 이름은 쓰지 않는다
 // dense: All Work 의 작은 카드 (6열)
-const ProjectCard = ({ project, dense = false }) => {
+const ProjectCard = ({ project, dense = false, priority = false }) => {
   const [fill, setFill] = useState(null);
 
   useEffect(() => {
@@ -73,7 +73,14 @@ const ProjectCard = ({ project, dense = false }) => {
     <Link to={`/project/${project.id}`} className={dense ? 'project-card project-card--dense' : 'project-card'} style={style}>
       {project.thumbnailSrc ? (
         <div className={project.thumbnailOutline ? 'project-thumbnail thumb-outline' : 'project-thumbnail'}>
-          <img src={project.thumbnailSrc} alt={`${project.title} thumbnail`} loading="lazy" decoding="async" style={{ objectPosition: project.thumbnailPosition }} />
+          <img
+            src={project.thumbnailSrc}
+            alt={`${project.title} thumbnail`}
+            loading={priority ? 'eager' : 'lazy'}
+            fetchPriority={priority ? 'high' : undefined}
+            decoding="async"
+            style={{ objectPosition: project.thumbnailPosition }}
+          />
         </div>
       ) : (
         <Placeholder type="card" text={dense ? '' : 'Project Thumbnail'} filename={dense ? undefined : `${project.id}_thumbnail`} />
@@ -83,12 +90,8 @@ const ProjectCard = ({ project, dense = false }) => {
         <h3 className="project-card-title">{project.title}</h3>
         {project.tags.length > 0 && (
           <p className="project-card-tags">
-            {project.tags.map((tag, i) => (
-              <React.Fragment key={tag}>
-                {i > 0 && <span className="project-card-tags__dot" aria-hidden="true">·</span>}
-                <span>{tag}</span>
-              </React.Fragment>
-            ))}
+            {/* 태그는 쉼표로 잇는다 (가운뎃점으로 잇지 않음, 11/29 Hallmark polish 63) */}
+            {project.tags.join(', ')}
           </p>
         )}
       </div>

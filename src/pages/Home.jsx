@@ -27,8 +27,9 @@ const Home = () => {
       <section className="projects-section">
         <h2 className="projects-section-title">{category.title}</h2>
         <div className="projects-grid">
-          {category.projects.map((project) => (
-            <ProjectCard key={project.id} project={project} />
+          {category.projects.map((project, i) => (
+            // 첫 카드 사진은 화면에 바로 보여서 먼저 받음 (11/29 Hallmark polish 28a)
+            <ProjectCard key={project.id} project={project} priority={i === 0} />
           ))}
         </div>
       </section>

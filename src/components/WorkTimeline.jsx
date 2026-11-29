@@ -220,7 +220,8 @@ const WorkTimeline = () => {
                       <img
                         src={project.thumbnailSrc}
                         alt=""
-                        loading="lazy"
+                        loading={project.id === projects[0]?.id ? 'eager' : 'lazy'}
+                        fetchPriority={project.id === projects[0]?.id ? 'high' : undefined}
                         decoding="async"
                         style={{ objectPosition: project.thumbnailPosition }}
                       />

@@ -89,7 +89,8 @@ const useNavIndicator = (navRef, activeKey, lang) => {
 
   let className = 'nav-indicator';
   if (ready) className += pos.jump ? ' nav-indicator--fade' : ' nav-indicator--slide';
-  const style = { transform: `translateX(${pos.x}px)`, width: `${pos.w}px`, opacity: pos.visible ? 1 : 0 };
+  // 폭은 100px 고정 막대를 scaleX 로 늘리고 줄인다 (width 를 움직이지 않게, 2026-11-29 Hallmark polish 10a)
+  const style = { transform: `translateX(${pos.x}px) scaleX(${pos.w / 100})`, opacity: pos.visible ? 1 : 0 };
   return { className, style };
 };
 

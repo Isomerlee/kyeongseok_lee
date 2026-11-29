@@ -29,10 +29,10 @@ blocks:
 ko:
   tags: [공연]
   title: Industrial City
-  subtitle: DJ · 비주얼 디렉터
+  subtitle: DJ, 비주얼 디렉터
   meta:
     유형: 공연
-    역할: DJ · 비주얼 디렉터
+    역할: DJ, 비주얼 디렉터
     팀: "이경석, 변종훈, 부민성"
     기간: 2024.11, 2025.01
     도구: Midjourney, Kling AI, Premiere Pro, After Effects, rekordbox

@@ -12,7 +12,7 @@ meta:
   # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명
   Team: "Personal project"
   Period: Nov 2026
-  Venue: Awesome Q Skatepark (Ulsan), Clubnasub · Panoroom (Busan)
+  Venue: Awesome Q Skatepark (Ulsan), Clubnasub, Panoroom (Busan)
 
 # 사실 근거: PROJ_With215/5차 (1026-1031)/Plan_상세기록.md, 정리 1109~/공식_게시물_캡션.md (11/22 정리)
 # 11/25 다시 씀: "머리글자가 모두 USB" 설명은 뺌 (사용자: 짜침), 지역 스트릿 문화 이야기로.
@@ -57,13 +57,13 @@ blocks:
 ko:
   tags: [로컬 이벤트]
   title: USB
-  subtitle: 215-SST 초청 울산 · 부산 스트릿 컬처 프로젝트
+  subtitle: 215-SST 초청 울산·부산 스트릿 컬처 프로젝트
   meta:
     유형: 로컬 이벤트
     역할: 총괄 디렉터, DJ
     팀: "개인 프로젝트"
     기간: 2026.11
-    장소: 어썸큐 스케이트 파크 (울산), 클럽 나수브 · 파노룸 (부산)
+    장소: 어썸큐 스케이트 파크 (울산), 클럽 나수브, 파노룸 (부산)
   description: |
     USB는 서울의 퍼포먼스 팀 215-SST(김한, BOJVCK)를 초청해 울산과 부산에서 하루 동안 연 스트릿 컬처 행사입니다. 낮에는 울산의 스케이트 파크, 밤에는 부산의 클럽에서 두 도시의 스케이터와 DJ, 이 문화를 좋아하는 사람들이 한자리에 모였습니다.
 
