@@ -21,7 +21,7 @@ const MarqueeRow = ({ items, secondsPerItem }) => {
             <Link
               key={`${copy}-${i}`}
               to={`/project/${project.id}`}
-              className="landing-item"
+              className={project.thumbnailOutline ? 'landing-item thumb-outline' : 'landing-item'}
               aria-hidden={copy === 1 ? 'true' : undefined}
               tabIndex={copy === 1 ? -1 : undefined}
             >

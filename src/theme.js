@@ -1,35 +1,15 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { flushSync } from 'react-dom';
 
 // 라이트 / 다크 테마. 처음 값은 index.html 의 인라인 스크립트가 화면 그리기 전에 정한다
-// (지난번 선택 → 없으면 기기 설정). 여기서는 전환과 저장만 한다.
+// (지난번 선택 → 없으면 라이트. 2026-11-29 사용자 요청으로 기본 라이트, 전엔 기기 설정을 따르고 기기 설정이 바뀌면 같이 바뀌었음).
+// 여기서는 전환과 저장만 한다.
 const STORAGE_KEY = 'theme';
 
 const current = () => (document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
 
-const readSaved = () => {
-  try {
-    return window.localStorage.getItem(STORAGE_KEY);
-  } catch {
-    return null;
-  }
-};
-
 export const useTheme = () => {
   const [theme, setThemeState] = useState(current);
-
-  // 직접 고른 적이 없으면 기기 설정이 바뀔 때 따라간다
-  useEffect(() => {
-    const media = window.matchMedia('(prefers-color-scheme: dark)');
-    const onChange = (e) => {
-      if (readSaved()) return;
-      const next = e.matches ? 'dark' : 'light';
-      document.documentElement.dataset.theme = next;
-      setThemeState(next);
-    };
-    media.addEventListener('change', onChange);
-    return () => media.removeEventListener('change', onChange);
-  }, []);
 
   const toggleTheme = () => {
     const next = theme === 'dark' ? 'light' : 'dark';

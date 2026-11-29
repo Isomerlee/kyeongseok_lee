@@ -37,14 +37,15 @@ content/
 - 섹션 추가: `sections:` 아래에 `- title: ...` 와 `items:` 를 추가
 - 항목: `title`(필수), `date`, `role`
 - 숫자만 있는 날짜는 따옴표로 감싼다: `date: '2024'`
-- 포트폴리오 PDF 다운로드 버튼은 `public/portfolio.pdf` 파일을 가리킨다.
+- 포트폴리오 PDF 다운로드 버튼은 `portfolio_pdf: 파일이름`(`public/` 안 파일)이 있을 때만 보인다. 2026-11-23부터 뺀 상태 (옛 PDF라서).
 
 ## 프로젝트 추가하기
 
 1. `projects/design/` 또는 `projects/planning/` 안에 새 폴더 (영문 소문자 · 하이픈, 예: `u-bus`)
 2. `images/`에 썸네일 `<폴더이름>_thumbnail.jpg` 와 갤러리 이미지 (`final1.jpg`, `final2.jpg` …)
 3. 다른 프로젝트의 `project.yaml`을 복사해서 고치기
-4. **`npm run images`** — 새 사진을 긴 변 2400px · WebP로 줄인다 (원본은 `PROJ_Career/98_Source/Website_Originals/`로 옮겨짐). 고화질 원본을 그대로 두면 사이트 로딩이 느려진다. 이미 줄인 사진은 건너뛴다
+4. **`npm run images`** — 새 사진을 긴 변 2400px · WebP로 줄인다 (원본은 `PROJ_Career/3_Website/source/<카테고리>/<id>/`로 옮겨짐). 고화질 원본을 그대로 두면 사이트 로딩이 느려진다. 이미 줄인 사진은 건너뛴다
+5. 행사 사진처럼 **수십 장을 바둑판으로** 보여 줄 때: 원본을 `PROJ_Career/3_Website/source/<카테고리>/<id>/<이름>/`에 넣고 **`npm run grid -- <카테고리>/<id> <이름>`** (예: `npm run grid -- planning/usb event`). `images/<이름>/`에 크게 볼 사진(긴 변 1600px), `images/<이름>/thumbs/`에 칸 사진(저화질)이 생긴다. 원본에 사진을 더 넣거나 빼고 다시 돌리면 그만큼만 바뀐다. 그다음 project.yaml에 `- grid: <이름>`
 
 ## project.yaml 항목
 
@@ -57,25 +58,58 @@ start: '2026-03'    # 시작한 달 (없으면 카드에 date 한 달만). 카�
 ongoing: true       # 진행 중이면 끝 날짜 대신 Present / 현재 (date 는 정렬용 예정 종료월)
 tags: [Course Project, LG Electronics Collaboration]   # 카드 제목 아래 줄. 수업 · 개인 · 연구 · 논문 발표 · 실무 · 인턴 등
                     # 한국어는 ko: 아래 tags 로 따로. 첫 항목은 Research · Course Project 처럼 종류 (카테고리 이름은 붙이지 않음)
-order: 1            # 섹션(Design / Planning) 안 순서 (작을수록 앞)
+order: 1            # 같은 달(date)에 끝난 프로젝트끼리의 순서 (작을수록 앞). Design / Planning 목록도 끝난 달이 늦을수록 앞 (2026-11-26부터, 전엔 order 만)
 hidden: true        # (선택) 목록에서 숨기기
+local_only: true    # (선택) 배포본에서만 빼기: 로컬 서버(npm run dev)에선 보이고, 빌드 · 배포 때 이 프로젝트의 글 · 사진 · PDF를 배포 파일에 아예 넣지 않음 (vite.config.js). 공개할 때 이 줄을 지우고 배포 (2026-11-29, 지금 Along · 리부트 남구)
 thumbnail_position: top   # (선택) 썸네일 잘리는 위치
+thumbnail_outline: true   # (선택) 썸네일이 아주 어두워 다크 모드 배경에 묻히면: 다크 모드에서만 얇은 흰 외곽선 (연표 · 카드 · 첫 페이지 · 상세 대표 사진). 예: industrial-city
 summary: 한두 문장 요약    # (선택) 썸네일에 마우스 올리면 뜨는 설명. 없으면 description 첫 문단
 hover_color: '#86b8d8'    # (선택) 마우스 올렸을 때 카드 색. 없으면 썸네일 평균색 자동
+follows: u-bus      # (선택) 이 프로젝트가 이어받은 앞 프로젝트 id. All Work 연표에서 둘 중 하나에 마우스를 올리면 두 사진이 점선으로 이어지고 짝 사진은 색이 남음 (같은 쪽끼리만, 예: along)
 
-meta:               # 순서대로 "Type: ..." 줄로 표시. 항목 이름은 자유
+meta:               # 상세 페이지 왼쪽 칸: 항목 이름(진하게) 아래 값. 순서대로, 항목 이름은 자유
   Type: Personal Project
   Role: ...
   Period: ...
-  Tools: ...
+  Tools: ...          # 값이 '-'면 그 항목은 안 보임
+  Team: [이름 (역할), 이름 (역할)]   # (선택) 목록으로 쓰면 한 줄에 하나씩
 
-description: |      # 줄바꿈 그대로 표시, 빈 줄 = 문단 간격, **굵게**
+description: |      # 상세 페이지 오른쪽 칸 "Overview / 개요" 아래. 줄바꿈 그대로 표시, 빈 줄 = 문단 간격, **굵게**
   첫 문단
 
   둘째 문단
 
 blocks:             # 설명 아래에 위에서부터 차례로 표시
-  - gallery: final             # images/final1, final2 … 슬라이드
+  - section: Problem           # 글 섹션 (케이스 스터디용): 왼쪽 번호(01, 02 … 자동) · 제목 / 오른쪽 글. 예시는 u-bus
+    stats:                     # (선택) 큰 숫자 줄
+      - value: 41 min
+        label: Median weekday headway
+    text: |                    # (선택) 본문. 빈 줄 = 문단, **굵게**
+      ...
+    points:                    # (선택) 항목: 굵은 제목 + 설명 (발견 · 단계 · 참여자별 결과 등)
+      - title: 1. ...
+        text: ...
+    text_after: |              # (선택) 항목 뒤에 이어지는 글
+      ...
+    quote_label: Research question   # (선택) 인용 위 작은 이름
+    quote: ...                 # (선택) 왼쪽 선 있는 인용 (연구 질문 등)
+    note: ...                  # (선택) 작은 글씨 메모 (출처 · 한계)
+    ko:                        # 블록 안 ko: = 이 블록만 한국어로 (프로젝트 ko: 에 blocks 전체를 다시 쓰지 않아도 됨)
+      section: 문제
+      text: |
+        ...
+  - image: screens1            # 사진 한 장을 원래 비율 그대로 전체 폭 (images/screens1). 넘기는 갤러리가 필요 없을 때
+    width: 36rem               # (선택) 폭 제한 + 가운데 (세로로 긴 포스터 등)
+    side: true                 # (선택) 크게 볼 필요 없는 사진(현장 사진 · 포스터)은 바로 위 section 글 오른쪽 칸에 작게 → 글 | 사진 2열. media 블록에도 쓸 수 있음. 예시는 u-bus pilot1 · 포스터, cortisol poster1
+    caption: ...               # (선택) 아래 설명 한 줄
+  - grid: event                # 바둑판 사진: images/event/ 사진을 이름순으로 작게 촘촘히 (8칸 · 태블릿 6칸 · 휴대폰 4칸), 누르면 크게 + ← → 로 넘김. npm run grid 로 만든다 (위 5번). 예시는 usb
+    caption: ...               # (선택) 아래 설명 한 줄
+  - grid: [photo1, photo2]     # images/ 안 사진 이름을 골라 바둑판으로 (예: usb 포스터 2장)
+    columns: 2                 # (선택) 칸 수 고정
+    crop: false                # (선택) 칸을 3:2로 자르지 않고 사진 비율 그대로 (세로 포스터 등)
+    width: 40rem               # (선택) 폭 제한 + 가운데
+  - gallery: final             # images/final1, final2 … 슬라이드 (아래 줄은 사진마다 한 칸, 5장 넘으면 옆으로 스크롤)
+    caption: ...               # (선택) 갤러리 아래 설명 한 줄. 한국어는 블록 안 ko: caption
   - gallery: process
     divider: true              # (선택) 위에 구분선
     fit: contain               # (선택) 세로로 긴 이미지(휴대폰 화면 등)를 자르지 않고 전체 표시
@@ -99,4 +133,4 @@ YouTube 영상 ID = 주소 `youtube.com/watch?v=` 뒤의 11자리.
 
 ## 기타
 
-- 사이트에 안 쓰는 사진은 여기 두지 말고 `PROJ_Career/98_Source/Website_Originals/`에 둔다 (git 저장소가 공개라 커밋되면 누구나 볼 수 있음). 예: Why Design 안 쓰는 전시 사진 → `98_Source/Website_Originals/planning/why-design/unused/`
+- 사이트에 안 쓰는 사진은 여기 두지 말고 `PROJ_Career/3_Website/source/<카테고리>/<id>/`에 둔다 (git 저장소가 공개라 커밋되면 누구나 볼 수 있음). 예: Why Design 안 쓰는 전시 사진 → `3_Website/source/planning/why-design/unused/`

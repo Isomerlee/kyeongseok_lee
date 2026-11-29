@@ -41,6 +41,16 @@ const Profile = () => {
               ))}
             </span>
           )}
+          {cv.cv_pdf && (
+            <a
+              className="profile-download"
+              href={`${import.meta.env.BASE_URL}${cv.cv_pdf}`}
+              download={cv.cv_pdf}
+            >
+              <DownloadIcon />
+              {t('cvPdf')}
+            </a>
+          )}
           {cv.portfolio_pdf && (
             <a
               className="profile-download"

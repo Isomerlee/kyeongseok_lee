@@ -4,12 +4,14 @@ year: 2025
 date: '2025-03'      # 추정 — 실제 마지막 달 확인 필요
 start: '2024'
 tags: [Performance, DJ Mix Series]
-order: 6
+order: 7
 hero_text: Sauce Radio Thumbnail or Video
 
 meta:
   Type: Performance
   Role: DJ, Visual Director
+  # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명
+  Team: "Jonghoon Byun, Minsung Bu, Taejung Shin, Kyeongseok Lee (directed by RUDIMENT)"
   Period: 2024 - 2025
   Tools: rekordbox, Premiere Pro, After Effects
 
@@ -22,7 +24,7 @@ description: |
   MIRA @plzsmi1e
   HELI @helibeat
   TAFF @taff_yo
-  Somerlee @isomerlee
+  SOMERLEE @isomerlee
 
 blocks:
   - video_groups:
@@ -46,6 +48,7 @@ ko:
   meta:
     유형: 공연
     역할: DJ · 비주얼 디렉터
+    팀: "변종훈, 부민성, 신태정, 이경석 (기획 RUDIMENT)"
     기간: 2024 - 2025
     도구: rekordbox, Premiere Pro, After Effects
   description: |
@@ -57,4 +60,4 @@ ko:
     MIRA @plzsmi1e
     HELI @helibeat
     TAFF @taff_yo
-    Somerlee @isomerlee
+    SOMERLEE @isomerlee

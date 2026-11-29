@@ -5,12 +5,15 @@ date: '2026-11'
 start: '2026-06'
 tags: [Research, Publication]
 order: 1
-thumbnail_position: top
 hero_text: Main Project Image
+# 카드에 마우스를 올리면 뜨는 설명 (11/25 사용자 요청: 문제만 말고 무엇을 했는지까지, 짧게. 오음 길이 정도)
+summary: "In Ulsan, where the median bus headway is 41 minutes, missing one transfer can mean a 30-minute wait. U-BUS is a transit assistant web app that follows the trip and suggests an earlier stop, a detour, or a café to wait in. Interviews with 7 riders and a 3-person field pilot showed when and how it should step in."
 
 meta:
   Type: Research Project (2026 KSDS Undergraduate Design Conference, Poster)
   Role: Researcher, UX Designer & Developer
+  # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명
+  Team: "Personal project"
   Period: Jun 2026 - Nov 2026
   Tools: Figma, React, Node.js, Python, Claude Code
   Advisor: Prof. Kyungho Lee, Expressive Computing Lab, UNIST
@@ -20,23 +23,186 @@ description: |
 
   U-BUS is a transit assistant agent that follows the trip in real time and steps in before the plan breaks — suggesting an earlier stop, a detour route, or a nearby café to wait in. Through interviews with 7 riders and a field pilot in which 3 participants used the deployed web app on their real trips, we derived design directions for **when and how a transit agent should intervene**.
 
+# 연구 흐름 (2026-11-23): PROJ_UBUS 최종 포스터(2026-11-02 PDF) 내용을 섹션으로 나눔.
+# section 블록은 블록 안 ko: 로 한국어를 따로 쓴다 (README "section" 참고)
 blocks:
-  - gallery: final
-    fit: contain      # 세로로 긴 휴대폰 화면 → 잘리지 않게
-  - media:
+  - section: Problem
+    stats:
+      - value: 41 min
+        label: Median weekday headway
+      - value: 72%
+        label: Routes with headways of 30 min or more
+      - value: 33%
+        label: Routes with headways of 60 min or more
+    text: |
+      Ulsan has no urban rail, so getting around the city depends entirely on buses, and those buses are far apart. In Seoul a missed bus usually means a short wait, but in Ulsan missing a single transfer often means waiting over 30 minutes or taking a taxi.
+    quote_label: Research question
+    quote: What cognitive and decision-making burden do riders face when transferring in a city with long headways, and how should a transit agent's proactive intervention be designed to ease it?
+    note: "Source: Ulsan BIS timetables, 201 routes (by route number), weekdays 07–20h."
+    ko:
+      section: 문제
+      stats:
+        - value: 41분
+          label: 평일 주간 배차간격 중앙값
+        - value: 72%
+          label: 배차간격 30분 이상 노선
+        - value: 33%
+          label: 배차간격 60분 이상 노선
+      text: |
+        울산은 도시철도가 없어 시내 이동을 버스에만 의존하는데, 그 버스마저 배차간격이 깁니다. 서울에서는 버스를 놓쳐도 조금 기다리면 되지만, 울산에서는 환승 하나를 놓치면 30분 넘게 기다리거나 택시를 타야 합니다.
+      quote_label: 연구 질문
+      quote: 배차간격이 긴 지방도시의 대중교통 환승 과정에서 이용자는 어떤 인지적, 의사결정적 부담을 겪으며, 이를 줄이기 위한 교통 비서 에이전트의 선제적 개입은 어떻게 설계되어야 하는가?
+      note: "출처: 울산시 BIS 시간표 공개 201개 노선(노선 번호 기준), 평일 07–20시"
+
+  - section: Approach
+    text: |
+      An exploratory study: rather than proving an effect, the goal was to lay groundwork for transfer support and find where it could go.
+
+      **Pre-interviews (7 riders, 25–30 min) → Working prototype → Field pilot (3 riders) and follow-up interviews 2–5 days later → Final design**
+
+      Participants were riders in their late teens and 20s who travel from Ulsan's outskirts (Ulju-gun, Dong-gu, Buk-gu) to the city center or another outskirt with at least one transfer, and who use Naver Map, KakaoMap, or Ulsan Bus Info.
+    ko:
+      section: 연구 방법
+      text: |
+        선제적 개입의 효과를 검증하기보다, 환승 지원 시스템의 기반을 마련하고 발전 가능성을 찾는 탐색적 연구로 진행했습니다.
+
+        **사전 인터뷰(7명, 25–30분) → 프로토타입 개발 → 실사용 파일럿(3명)과 2–5일 뒤 사후 인터뷰 → 최종 디자인**
+
+        참여자는 울산 외곽(울주군, 동구, 북구)에서 중심지나 다른 외곽으로 이동하며 환승이 1회 이상 생기고, 네이버지도, 카카오맵, 울산버스정보 중 하나 이상을 쓰는 10–20대입니다.
+
+  - section: Pre-interviews (n=7)
+    points:
+      - title: 1. Riders keep checking whether the plan still holds
+        text: All seven rated transfer pressure 7–9 out of 10. The burden split into constant monitoring, re-planning in a crisis, and regret over their own decisions.
+      - title: 2. Changing plans mid-trip takes more trust
+        text: Everyone welcomed proactive suggestions, but since getting off at the wrong stop is costly, they wanted a track record of success and comparisons they could read at a glance, like "15 min faster".
+      - title: 3. The riders who need alerts are the ones whose confidence outruns their actions
+        text: Confident riders found alerts unnecessary, yet one rider who skipped navigation because they knew the way often missed their stop.
+      - title: 4. Whether to rest or move depends on the time gap
+        text: With 5–10 minutes to spare riders rest, and with 15 or more they move. One rider had a meal after missing a transfer and then searched again, so making use of the wait already happens without any system.
+    ko:
+      section: 사전 인터뷰 (7명)
+      points:
+        - title: 1. 계획이 유효한지 계속 직접 확인해야 하는 부담
+          text: 7명 모두 환승 압박을 10점 만점에 7–9점으로 답했습니다. 부담은 계속 지켜보기, 위기 때 다시 계산하기, 자기 판단에 대한 후회로 나뉘었습니다.
+        - title: 2. 이동 중 계획을 바꾸려면 더 큰 신뢰가 필요
+          text: 먼저 제안해 주는 것은 모두 반겼지만, 한 번 잘못 내리면 큰일이라 성공 경험이 쌓이고 "15분 단축"처럼 바로 읽히는 비교가 있어야 따르겠다고 했습니다.
+        - title: 3. 알림이 필요한 사람은 판단과 실제 행동이 어긋나는 사람
+          text: 판단에 자신 있는 참여자는 알림이 필요 없다고 했지만, 길을 안다며 길찾기를 쓰지 않던 참여자는 내릴 정류장을 자주 지나쳤습니다.
+        - title: 4. 쉴지 움직일지는 시간 차이에 따라 갈림
+          text: 남는 시간이 5–10분이면 쉬고 15분이 넘으면 움직였습니다. 환승을 놓친 뒤 혼자 밥을 먹고 다시 검색한 사례처럼, 기다리는 시간을 쓰는 일은 시스템 없이도 일어납니다.
+
+  - section: Prototype
+    text: |
+      I built a working web app (React, Node.js, and a Python route engine) that combines TAGO real-time arrivals with Ulsan's published timetables, so waits are calculated from the actual next bus rather than the average headway. It supports three stages of a transfer.
+    points:
+      - title: Before departure
+        text: Compares routes by time, transfers, and fare using actual next-bus times, and the rider picks one.
+      - title: In transit
+        text: Re-plans from the live location and suggests a change when a bus is missed or another route is 5+ minutes better, including getting off early.
+      - title: While waiting
+        text: For waits of 20+ minutes, suggests a café with time to spare after the round trip. For walks of 10+ minutes, suggests a place to rest.
+    ko:
+      section: 프로토타입
+      text: |
+        웹 프로토타입(React, Node.js, Python 경로 엔진)을 직접 만들었습니다. TAGO 실시간 도착 정보와 울산시 시간표를 합쳐, 평균 배차간격이 아니라 실제 다음 차 시각으로 대기 시간을 계산합니다. 환승 과정을 세 단계로 나눠 돕습니다.
+      points:
+        - title: 출발 전
+          text: 실제 다음 차 시각으로 최소 시간, 환승, 금액 경로를 비교하고 이용자가 고릅니다.
+        - title: 이동 중
+          text: 실시간 위치에서 주기적으로 다시 탐색해, 버스를 놓쳤거나 5분 이상 나은 경로가 있으면 변경을 제안합니다(탑승 중이면 조기 하차).
+        - title: 대기 중
+          text: 20분 이상 기다리면 왕복 도보를 빼고도 여유 있는 카페를, 10분 이상 걷는 구간에서는 쉴 곳을 제안합니다.
+  - image: prototype1     # 프로토타입 4화면 아이폰 목업 한 장 (만든 HTML: 3_Website/source/design/u-bus/prototype1_row.html)
+    caption: "Prototype screens used in the pilot: route guide, live tracking, missed-bus alert, café suggestion"
+    ko:
+      caption: "파일럿에 쓴 프로토타입 화면: 경로 안내, 실시간 추적, 버스 놓침 알림, 카페 제안"
+
+  - section: Field pilot (n=3)
+    text: |
+      Three participants used the deployed app on their own trips, and I interviewed each of them 2–5 days later.
+    points:
+      - title: "P2: Arrived as planned"
+        text: Declined the re-route and rest suggestions, as well as a false missed-bus alert. P2 named re-recommendations based on the stop to get off at as the difference from other apps, and said a progress gauge would make the map unnecessary.
+      - title: "P7: Re-routed automatically and arrived"
+        text: After P7 missed the first bus, the app switched to a new route (918 → 713) and P7 arrived at 19:11 against an expected 19:03. Being told the next step right away helped, but the route changing without consent felt coercive, and P7 checked another app to confirm the bus really existed.
+      - title: "P5: Closed the app after repeated errors"
+        text: After missing a transfer, P5 declined a suggestion because of the fare. Then a wrong stop coordinate in TAGO sent P5 to the wrong boarding spot, and the app went on to recommend a village bus that had already stopped running. P5 closed the app and found the way home alone. The missed-bus alert had also come only one stop ahead, too late to act.
+    text_after: |
+      The automatic switch changed the route without the rider's choice and without showing why, breaking both conditions of a nudge: it can be declined, and its reason is visible. Once the guidance was wrong, trust fell apart quickly.
+    ko:
+      section: 실사용 파일럿 (3명)
+      text: |
+        배포한 웹앱을 참여자 3명이 실제 이동에 쓰고, 2–5일 뒤 각각 인터뷰했습니다.
+      points:
+        - title: "P2: 계획대로 도착"
+          text: 다시 찾기, 쉬어 가기 제안과 잘못 울린 놓침 알림을 모두 거절했습니다. 내릴 정류장 기준으로 다시 추천해 주는 점을 다른 앱과의 차이로 꼽았고, 진행 게이지가 있으면 지도를 안 봐도 된다고 했습니다.
+        - title: "P7: 자동으로 바뀐 경로로 도착"
+          text: 첫 버스를 놓치자 앱이 경로를 자동으로 바꿨고(918 → 713), 예상 19:03, 실제 19:11에 도착했습니다. 다음 단계를 바로 알려 준 점은 좋았지만 수락 없이 경로가 바뀌어 강압적으로 느꼈고, 버스가 실제로 있는지 다른 앱으로 확인했습니다.
+        - title: "P5: 잘못된 안내가 반복되자 앱을 끔"
+          text: 환승을 놓친 뒤 요금 때문에 제안을 거절했습니다. 이어 TAGO 정류장 좌표 오류로 승차 위치를 잘못 안내해 버스를 놓쳤고, 이미 운행이 끝난 마을버스까지 추천되자 앱을 끄고 스스로 경로를 찾았습니다. 놓침 알림도 한 정거장 전에 와서 대처할 시간이 부족했습니다.
+      text_after: |
+        자동 전환은 이용자의 선택 없이 경로를 바꿨고 이유도 보여 주지 않아, 넛지의 두 조건(거절할 수 있음, 근거가 드러남)에서 모두 벗어났습니다. 안내가 한 번 틀리자 신뢰는 빠르게 무너졌습니다.
+  - image: pilot1
+    side: true             # 크게 볼 사진이 아니라 위 섹션 글 오른쪽에 작게 (11/25)
+    caption: P2 using the prototype on bus 318
+    ko:
+      caption: 318번 버스에서 프로토타입을 쓰는 참여자(P2)
+
+  - section: Final design
+    text: |
+      I redesigned four screens around what the pilot showed.
+    points:
+      - title: Before departure
+        text: Riders set their own transfer and walking limits, then compare one recommendation with two alternatives by +N min and fare. The prototype had recommended a 50-minute walk just to minimize transfers.
+      - title: In transit
+        text: A progress gauge to the stop sits at the center so the map isn't needed, each wait is marked as real-time or timetable-based, and a small alert arrives two stops before getting off.
+      - title: Missed bus
+        text: The reason comes first, and the rider chooses between the recommended route, an alternative, or keeping the original, compared by time and fare.
+      - title: Waiting
+        text: The app calculates how long there is to rest and when to leave, and offers simply waiting as an equal choice. P7 hadn't gone anywhere nearby because it was unclear whether there was enough time.
+    ko:
+      section: 최종 디자인
+      text: |
+        파일럿에서 본 것을 반영해 네 화면을 다시 디자인했습니다.
+      points:
+        - title: 출발 전
+          text: 환승, 도보 한도를 이용자가 정하고, 추천 1개와 후보 2개를 +N분과 요금으로 비교합니다. 프로토타입은 환승을 줄이려고 50분 도보 경로를 추천했습니다.
+        - title: 이동 중
+          text: 하차까지의 게이지를 가운데 두어 지도를 안 봐도 되게 하고, 대기 시간마다 실시간인지 시간표 기준인지 표시하며, 하차 두 정거장 전에 작은 알림을 보냅니다.
+        - title: 버스를 놓쳤을 때
+          text: 바뀐 이유와 근거를 먼저 알리고, 추천, 대안, 기존 경로 유지 중 하나를 시간과 요금으로 비교해 이용자가 고릅니다.
+        - title: 기다릴 때
+          text: 쉴 수 있는 시간과 나갈 시각을 계산해 제안하고, 그냥 기다리기도 같은 선택지로 둡니다. P7은 다녀올 시간이 되는지 몰라 주변에 가지 않았습니다.
+  - image: screens1      # 최종 4화면 아이폰 목업 한 장 (만든 HTML: 3_Website/source/design/u-bus/screens1_row.html)
+    caption: "Final design: before departure, in transit, missed bus, waiting"
+    ko:
+      caption: "최종 디자인: 출발 전, 이동 중, 버스를 놓쳤을 때, 기다릴 때"
+
+  - section: Outcome
+    text: |
+      The design direction this study proposes is to present proactive interventions as nudges that can be declined and that show their reasons. The system takes over monitoring and recalculation, and the rider makes the decision. The study was written up as a poster for the 2026 KSDS Undergraduate Design Conference.
+    note: "Limitations: an exploratory study of 7 and 3 riders in Ulsan, mostly in their 20s and recruited through convenience sampling. P5's trip could not be completed because of data errors, and the final design's usability was not evaluated, so the effect of proactive intervention remains open. Follow-up work should include older riders and other cities with similar conditions."
+    ko:
+      section: 결론
+      text: |
+        선제적 개입을 거절할 수 있고 근거가 드러나는 제안(넛지)으로 두어, 지켜보기와 다시 계산하기는 시스템이 맡고 판단은 이용자가 하도록 나누는 것이 이 연구가 제시하는 설계 방향입니다. 2026 한국디자인학회 대학생 디자인 학술발표대회 포스터로 정리했습니다.
+      note: "한계: 편의 표집한 20대 중심 7명, 3명의 울산 사례 탐색 결과입니다. P5는 데이터 오류로 끝까지 이어지지 못했고 최종 디자인의 사용성은 평가하지 않아, 선제적 개입의 효과를 판단하기에는 부족합니다. 고령층 등 다른 이용자와 비슷한 조건의 도시를 포함한 후속 연구가 필요합니다."
+  - side: true             # 포스터 다운로드 카드를 결론 글 오른쪽에 (11/25)
+    media:
       - file: U-BUS_KSDS2026_Poster.pdf
+        thumbnail: poster_thumb   # images/poster_thumb (포스터 첫 장, 원본은 3_Website/source/design/u-bus/)
         label: Poster
-  - gallery: process
-    fit: contain
-    divider: true
 
 ko:
+  summary: "배차간격 중앙값이 41분인 울산에서는 환승 하나를 놓치면 30분 넘게 기다려야 합니다. 이동을 실시간으로 따라가며 조기 하차, 우회 경로, 근처 카페를 먼저 제안하는 교통 비서 웹앱을 만들고, 7명 인터뷰와 3명 실사용 파일럿으로 언제, 어떻게 개입해야 하는지 찾았습니다."
   tags: [연구, 논문 발표]
   title: U-BUS
   subtitle: 지방도시 대중교통 환승 부담 완화를 위한 선제적 넛지 기반 교통 비서 에이전트
   meta:
     유형: 연구 프로젝트 (2026 한국디자인학회 대학생 디자인 학술발표대회, 포스터)
     역할: 연구 · UX 디자인 · 개발
+    팀: "개인 프로젝트"
     기간: 2026.06 - 2026.11
     도구: Figma, React, Node.js, Python, Claude Code
     지도: 이경호 교수, UNIST Expressive Computing Lab

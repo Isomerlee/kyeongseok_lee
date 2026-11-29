@@ -4,12 +4,15 @@ year: 2024
 date: '2025-01'
 start: '2024-11'
 tags: [Performance]
-order: 7
+order: 8
+thumbnail_outline: true   # 썸네일이 아주 어두워 다크 모드에서만 얇은 흰 외곽선 (11/25 사용자 요청)
 hero_text: Main Project Image
 
 meta:
   Type: Performance
   Role: DJ, Visual Director
+  # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명
+  Team: "Kyeongseok Lee, Jonghoon Byun, Minsung Bu"
   Period: Nov 2024, Jan 2025
   Tools: Midjourney, Kling AI, Premiere Pro, After Effects, rekordbox
 
@@ -30,6 +33,7 @@ ko:
   meta:
     유형: 공연
     역할: DJ · 비주얼 디렉터
+    팀: "이경석, 변종훈, 부민성"
     기간: 2024.11, 2025.01
     도구: Midjourney, Kling AI, Premiere Pro, After Effects, rekordbox
   description: |

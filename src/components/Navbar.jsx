@@ -3,6 +3,8 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useLang, LANGS } from '../i18n';
 import { useTheme } from '../theme';
 import { getCategories, getProject } from '../content';
+// 로고 (11/25, 원본 3_Website/source/logo/Frame 5 · Frame 56): 모양만 오려 낸 그림을 글자색으로 칠함 → 라이트 검정 · 다크 흰색
+import logoMark from '../assets/logo-mark.png';
 
 // 레퍼런스: seoyeong-hwang.com 상단 바
 // 왼쪽 이름 · 가운데 메뉴 · 오른쪽 EN / KO | 테마 전환 / 모바일은 햄버거 메뉴
@@ -116,7 +118,8 @@ const Controls = ({ lang, setLang, theme, toggleTheme, t }) => (
       aria-label={theme === 'dark' ? t('lightMode') : t('darkMode')}
       title={theme === 'dark' ? t('lightMode') : t('darkMode')}
     >
-      {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
+      {/* 아이콘 = 지금 모드 (다크면 달, 라이트면 해). 2026-11-29 사용자 요청, 전엔 누르면 바뀔 모드를 보여 줬음. 설명(aria · title)은 바꿀 모드 그대로 */}
+      {theme === 'dark' ? <MoonIcon /> : <SunIcon />}
     </button>
   </div>
 );
@@ -148,7 +151,10 @@ const Navbar = () => {
     <header className="navbar">
       <div className="nav-inner">
         <div className="nav-brand">
-          <NavLink to="/">{lang === 'ko' ? '이경석' : 'Kyeongseok Lee'}</NavLink>
+          <NavLink to="/">
+            <span className="nav-logo" aria-hidden="true" style={{ '--logo-src': `url(${logoMark})` }} />
+            {lang === 'ko' ? '이경석' : 'Kyeongseok Lee'}
+          </NavLink>
         </div>
 
         <nav className="nav-center" aria-label="Main" ref={navRef}>

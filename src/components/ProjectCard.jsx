@@ -72,7 +72,7 @@ const ProjectCard = ({ project, dense = false }) => {
   return (
     <Link to={`/project/${project.id}`} className={dense ? 'project-card project-card--dense' : 'project-card'} style={style}>
       {project.thumbnailSrc ? (
-        <div className="project-thumbnail">
+        <div className={project.thumbnailOutline ? 'project-thumbnail thumb-outline' : 'project-thumbnail'}>
           <img src={project.thumbnailSrc} alt={`${project.title} thumbnail`} loading="lazy" decoding="async" style={{ objectPosition: project.thumbnailPosition }} />
         </div>
       ) : (

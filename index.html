@@ -1,17 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- 탭 아이콘 (11/25, 원본 3_Website/source/logo): PNG 는 SVG 를 못 쓰는 브라우저용, SVG 는 탭이 어두우면 흰 로고로 바뀜
+         파일 이름을 옛 Vite 아이콘(favicon.svg)과 다르게 둬서, 예전 아이콘을 기억하던 브라우저도 새로 받는다. 아이콘을 또 바꾸면 이름도 바꿀 것 -->
+    <link rel="icon" type="image/png" sizes="48x48" href="/logo-icon-48.png" />
+    <link rel="icon" type="image/svg+xml" href="/logo-icon.svg" />
+    <link rel="apple-touch-icon" href="/logo-apple-touch.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kyeongseok Lee Portfolio</title>
     <script>
-      // 화면을 그리기 전에 테마를 정해서 깜빡임을 막는다: 지난번 선택 → 없으면 기기 설정
+      // 화면을 그리기 전에 테마를 정해서 깜빡임을 막는다: 지난번 선택 → 없으면 라이트
+      // (2026-11-29 사용자 요청으로 기본 라이트, 전엔 기기 설정을 따랐음)
       (function () {
         var theme = null;
         try { theme = localStorage.getItem('theme'); } catch (e) {}
         if (theme !== 'dark' && theme !== 'light') {
-          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          theme = 'light';
         }
         document.documentElement.dataset.theme = theme;
       })();

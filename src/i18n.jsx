@@ -15,6 +15,12 @@ const UI = {
     darkMode: 'Dark mode',
     lightMode: 'Light mode',
     contact: 'Contact',
+    overview: 'Overview',
+    cvPdf: 'CV (Korean)', // CV PDF는 한국어판 (11/23)
+    openPhoto: 'View photo', // 바둑판 사진 · 크게 보기 (11/25)
+    closePhoto: 'Close',
+    prevPhoto: 'Previous photo',
+    nextPhoto: 'Next photo',
   },
   ko: {
     profile: 'Profile',
@@ -28,25 +34,34 @@ const UI = {
     darkMode: '다크 모드',
     lightMode: '라이트 모드',
     contact: '연락처',
+    overview: '개요',
+    cvPdf: 'CV',
+    openPhoto: '사진 크게 보기',
+    closePhoto: '닫기',
+    prevPhoto: '이전 사진',
+    nextPhoto: '다음 사진',
   },
 };
 
-export const LANGS = ['en', 'ko'];
-const STORAGE_KEY = 'lang';
+// 순서 = 상단 바 버튼 순서 (KO / EN). 기본은 한국어 (11/25 사용자 요청, 전엔 영어 · EN / KO)
+export const LANGS = ['ko', 'en'];
+export const DEFAULT_LANG = 'ko';
+// 저장 이름을 바꿔서 (전엔 'lang') 예전에 영어를 눌러 둔 브라우저도 한 번은 새 기본값(한국어)으로 열린다. 이후 고른 언어는 기억
+const STORAGE_KEY = 'site-lang';
 
-// 우선순위: 주소의 ?lang=ko → 지난번 선택 → 영어
+// 우선순위: 주소의 ?lang=en → 지난번 선택 → 한국어
 const readSaved = () => {
   const fromUrl = new URLSearchParams(window.location.search).get('lang');
   if (LANGS.includes(fromUrl)) return fromUrl;
   try {
     const saved = window.localStorage.getItem(STORAGE_KEY);
-    return LANGS.includes(saved) ? saved : 'en';
+    return LANGS.includes(saved) ? saved : DEFAULT_LANG;
   } catch {
-    return 'en';
+    return DEFAULT_LANG;
   }
 };
 
-const LanguageContext = createContext({ lang: 'en', setLang: () => {}, t: (key) => UI.en[key] || key });
+const LanguageContext = createContext({ lang: DEFAULT_LANG, setLang: () => {}, t: (key) => UI[DEFAULT_LANG][key] || key });
 
 export const LanguageProvider = ({ children }) => {
   const [lang, setLangState] = useState(readSaved);

@@ -5,6 +5,7 @@ import RichText from '../components/RichText';
 import ProjectBlocks from '../components/ProjectBlocks';
 import { getProject } from '../content';
 import { useLang } from '../i18n';
+import { markMyName } from '../myName';
 
 const ProjectPage = () => {
   const { id } = useParams();
@@ -24,7 +25,10 @@ const ProjectPage = () => {
     );
   }
 
-  const metaEntries = Object.entries(project.meta);
+  // 값이 '-'이거나 비어 있으면 그 항목은 빼고, 목록 값(예: Team: [A, B])은 한 줄에 하나씩
+  const metaEntries = Object.entries(project.meta).filter(
+    ([, value]) => value != null && String(value).trim() !== '' && String(value).trim() !== '-'
+  );
 
   // key: 다른 프로젝트로 넘어가면 갤러리 상태를 새로 시작
   return (
@@ -37,17 +41,28 @@ const ProjectPage = () => {
       <HeroImage project={project} />
 
       <div className="project-content">
-        <section>
+        {/* 개요: 왼쪽 역할 · 기간 등 항목 / 오른쪽 개요 글 (레퍼런스 Perry Wang 케이스 스터디, 11/23) */}
+        <section className="project-overview">
           {metaEntries.length > 0 && (
-            <div className="project-metadata" style={{ marginBottom: '1.5rem', color: 'var(--secondary-text)' }}>
+            <dl className="project-overview__meta">
               {metaEntries.map(([label, value]) => (
-                <p key={label} style={{ marginBottom: '0.2rem' }}>
-                  <strong>{label}:</strong> {String(value)}
-                </p>
+                <div key={label} className="project-overview__item">
+                  <dt className="project-overview__label">{label}</dt>
+                  <dd className="project-overview__value">
+                    {Array.isArray(value)
+                      ? value.map((line) => <span key={line}>{markMyName(line)}</span>)
+                      : markMyName(value)}
+                  </dd>
+                </div>
               ))}
+            </dl>
+          )}
+          {project.description && (
+            <div className="project-overview__body">
+              <h2 className="project-overview__title">{t('overview')}</h2>
+              <RichText text={project.description} />
             </div>
           )}
-          <RichText text={project.description} />
         </section>
 
         <ProjectBlocks project={project} />

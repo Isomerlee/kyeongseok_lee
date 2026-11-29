@@ -19,6 +19,15 @@ const imageFiles = import.meta.glob('/content/projects/*/*/images/*.{jpg,jpeg,pn
   eager: true,
   import: 'default',
 });
+// 바둑판 사진 (grid 블록, 11/25): images/<이름>/ 안 크게 볼 사진 + images/<이름>/thumbs/ 칸 사진 (npm run grid 로 만듦)
+const gridFiles = import.meta.glob('/content/projects/*/*/images/*/*.{jpg,jpeg,png,webp,JPG,JPEG,PNG}', {
+  eager: true,
+  import: 'default',
+});
+const gridThumbFiles = import.meta.glob('/content/projects/*/*/images/*/thumbs/*.{jpg,jpeg,png,webp,JPG,JPEG,PNG}', {
+  eager: true,
+  import: 'default',
+});
 const attachmentFiles = import.meta.glob('/content/projects/*/*/*.pdf', {
   eager: true,
   query: '?url',
@@ -49,6 +58,15 @@ const galleryImages = (images, prefix) =>
     .sort((a, b) => Number(a.num) - Number(b.num))
     .map(({ name, src }) => ({ src, alt: name }));
 
+// grid: event → images/event/ 사진을 이름순으로, 칸에는 thumbs/ 의 같은 이름 사진 (없으면 큰 사진)
+const gridImages = (category, id, name) => {
+  const dir = `/content/projects/${category}/${id}/images/${name}/`;
+  return Object.keys(gridFiles)
+    .filter((p) => p.startsWith(dir))
+    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
+    .map((p) => ({ name: baseName(p), src: gridFiles[p], thumb: gridThumbFiles[`${dir}thumbs/${fileName(p)}`] || gridFiles[p] }));
+};
+
 const buildProject = (path, lang) => {
   const id = idFromPath(path);
   const category = categoryFromPath(path);
@@ -63,13 +81,58 @@ const buildProject = (path, lang) => {
       attachments[fileName(p)] = attachmentFiles[p];
     });
 
-  const blocks = (data.blocks || []).map((block) => {
+  // 블록마다 ko: 를 둘 수 있다 (섹션 글 · 갤러리 설명처럼 블록 안 글만 한국어로 바꿀 때)
+  const blocks = (data.blocks || []).map((raw) => {
+    const block = localize(raw, lang);
+    if (block.section) {
+      return {
+        type: 'section',
+        title: String(block.section),
+        text: block.text ? String(block.text).trim() : '',
+        stats: block.stats || [],
+        points: block.points || [],
+        textAfter: block.text_after ? String(block.text_after).trim() : '',
+        quote: block.quote ? String(block.quote).trim() : '',
+        quoteLabel: block.quote_label || '',
+        note: block.note ? String(block.note).trim() : '',
+      };
+    }
     if (block.gallery) {
       return { ...block, type: 'gallery', images: galleryImages(images, block.gallery) };
+    }
+    // 사진 한 장을 원래 비율 그대로 (갤러리처럼 넘기지 않음)
+    if (block.image) {
+      const img = images.find((i) => i.name === String(block.image));
+      return {
+        type: 'image',
+        name: String(block.image),
+        src: img?.src || null,
+        caption: block.caption || '',
+        width: block.width ? String(block.width) : '', // (선택) 폭 제한, 예: 36rem → 가운데 정렬
+        side: Boolean(block.side), // (선택) 바로 위 글 섹션의 오른쪽 칸에 작게 (11/25)
+      };
+    }
+    // 바둑판 사진: grid: event (images/event/ 폴더) 또는 grid: [photo1, photo2] (images/ 안 사진 이름)
+    if (block.grid) {
+      const names = Array.isArray(block.grid) ? block.grid.map(String) : null;
+      return {
+        type: 'grid',
+        images: names
+          ? names
+              .map((n) => images.find((i) => i.name === n))
+              .filter(Boolean)
+              .map((i) => ({ name: i.name, src: i.src, thumb: i.src }))
+          : gridImages(category, id, String(block.grid)),
+        caption: block.caption || '',
+        columns: block.columns ? Number(block.columns) : 0, // (선택) 칸 수 고정. 없으면 화면 폭 따라 8 · 6 · 4
+        crop: block.crop !== false, // crop: false → 칸을 3:2로 자르지 않고 사진 비율 그대로 (포스터 등)
+        width: block.width ? String(block.width) : '', // (선택) 폭 제한 + 가운데
+      };
     }
     if (block.media) {
       return {
         type: 'media',
+        side: Boolean(block.side),
         items: block.media.map((item) => ({
           ...item,
           url: item.file ? attachments[item.file] : undefined,
@@ -99,10 +162,12 @@ const buildProject = (path, lang) => {
     heroText: data.hero_text || 'Main Project Image',
     thumbnailSrc: thumbnail?.src || null,
     thumbnailPosition: data.thumbnail_position || 'center',
+    thumbnailOutline: Boolean(data.thumbnail_outline), // (선택) 아주 어두운 썸네일: 다크 모드에서만 얇은 흰 외곽선 (11/25)
     meta: data.meta || {},
     description: data.description ? String(data.description).trim() : '',
     summary: makeSummary(data),
     hoverColor: data.hover_color || null,
+    follows: data.follows ? String(data.follows) : null, // (선택) 이어지는 앞 프로젝트 id → All Work 연표에서 점선으로 이음 (11/26)
     blocks,
   };
 };
@@ -127,10 +192,15 @@ function makeSummary(data) {
 }
 
 const buildAll = (lang) => {
+  // 빈 project.yaml = 배포 빌드에서 뺀 local_only 프로젝트 (vite.config.js, 11/29) → 건너뜀
   const projects = Object.keys(projectFiles)
+    .filter((path) => String(projectFiles[path] || '').trim())
     .map((path) => buildProject(path, lang))
     .sort((a, b) => a.order - b.order);
   const visible = projects.filter((p) => !p.hidden);
+  // Design / Planning 목록 순서: 끝난 달(date, 진행 중이면 끝날 예정인 달)이 늦을수록 앞, 같은 달이면 order
+  // (11/26 사용자 요청 "끝난 프로젝트가 나중일수록 제일 최신". 전엔 order 만 봤음)
+  const byEnd = (a, b) => b.date.localeCompare(a.date) || a.order - b.order;
 
   // 메인 화면 섹션: 카테고리 폴더마다 하나 (category.yaml 의 title, order)
   const categories = Object.keys(categoryFiles)
@@ -142,7 +212,7 @@ const buildAll = (lang) => {
         title: data.title || key,
         nav: data.nav || data.title || key,
         order: data.order ?? 999,
-        projects: visible.filter((p) => p.category === key),
+        projects: visible.filter((p) => p.category === key).sort(byEnd),
       };
     })
     .filter((c) => c.projects.length > 0)

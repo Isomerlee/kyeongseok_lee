@@ -4,8 +4,11 @@ email: lks020305@gmail.com
 phone: +82 10-7259-3050
 instagram: https://www.instagram.com/isomerlee/
 linkedin: https://www.linkedin.com/in/kyeongseok-lee-84745b369/
-# public/ 폴더 안의 파일. 다운로드 버튼에 연결됨
-portfolio_pdf: portfolio.pdf
+# CV PDF 다운로드 버튼 (public/ 안 파일). 한국어 2쪽 CV, Figma Portfolio-2027 `cv` 페이지에서 내보냄 (2026-11-23)
+#   원본: 98_Source/Personal/KyeongseokLee_CV.pdf — CV를 고치면 두 곳 모두 바꾼다
+cv_pdf: KyeongseokLee_CV.pdf
+# portfolio_pdf: 포트폴리오 PDF 다운로드 버튼 (public/ 안 파일 이름). 2026-11-23 사용자 요청으로 뺌 —
+#   옛 PDF(2026-07, 대학원용)라서. 원본은 98_Source/Portfolio_PDF/. 다시 넣으려면 public/에 파일을 두고 이 줄을 살린다
 
 sections:
   # 11/22: 대학원용 Research Topics 를 빼고 짧은 소개로 바꿈 (학력은 아래 Education 에 있으니 소개엔 안 씀)
@@ -24,11 +27,12 @@ sections:
         date: Sep 2026 – Present
         role: Partner PM
       - title: Expressive Computing Lab, UNIST, Korea
-        date: Dec 2022 – Apr 2023, Jul 2025 – Present
+        date: Jul 2025 – Present   # 11/23: 2022.12–2023.04는 사용자 요청으로 뺌 (연구과제 참여 확인서 기준)
         role: Undergraduate Intern
+      # 11/22: 연구과제 참여 확인서 기준으로 직함 · 기간 고침 (전엔 Part-time Designer, ~Nov 2022)
       - title: OND Lab, UNIST, Korea
-        date: Mar 2022 – Nov 2022
-        role: Part-time Designer
+        date: Mar 2022 – Dec 2022
+        role: Undergraduate Researcher
 
   - title: Awards
     items:
@@ -71,6 +75,9 @@ sections:
       - title: USB – Ulsan Skateboard Basement / Underground Scene Burrowing (with 215-SST)
         date: Nov 2026
         role: Main Director
+      - title: "CORTISOL: Ulsan Coffee Rave"
+        date: Sep 2025
+        role: General Director, DJ
       - title: HURURUK Party
         date: May 2025
         role: Project Director, Lead Designer, Music Director
@@ -96,11 +103,11 @@ ko:
           date: 2026.09 – 현재
           role: 파트너 PM
         - title: Expressive Computing Lab, UNIST
-          date: 2022.12 – 2023.04, 2025.07 – 현재
+          date: 2025.07 – 현재
           role: 학부 연구 인턴
         - title: OND Lab, UNIST
-          date: 2022.03 – 2022.11
-          role: 파트타임 디자이너
+          date: 2022.03 – 2022.12
+          role: 학부연구생
 
     - title: 수상
       items:
@@ -141,6 +148,9 @@ ko:
         - title: USB – Ulsan Skateboard Basement / Underground Scene Burrowing (215-SST 초청)
           date: 2026.11
           role: 총괄 디렉터
+        - title: "코르티솔: 울산 커피 레이브 (CORTISOL)"
+          date: 2025.09
+          role: 총괄 디렉터, DJ
         - title: 후루룩 파티 (HURURUK Party)
           date: 2025.05
           role: 프로젝트 디렉터, 리드 디자이너, 음악 감독

@@ -1,7 +1,10 @@
 import React from 'react';
 import ImageGallery from './ImageGallery';
+import PhotoGrid from './PhotoGrid';
+import RichText from './RichText';
 import YouTube from './YouTube';
 import { useLang } from '../i18n';
+import { markMyName } from '../myName';
 
 const gridStyle = { display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem' };
 const videoBoxStyle = {
@@ -15,7 +18,10 @@ const videoBoxStyle = {
 
 const Gallery = ({ block, projectDir }) =>
   block.images.length > 0 ? (
-    <ImageGallery images={block.images} fit={block.fit} />
+    <>
+      <ImageGallery images={block.images} fit={block.fit} />
+      {block.caption && <p className="block-caption">{block.caption}</p>}
+    </>
   ) : (
     <div className="placeholder-box placeholder-hero" style={{ height: '300px' }}>
       '{projectDir}/images/' 폴더에 {block.gallery}1.jpg ~ {block.gallery}10.jpg 파일을 넣어주시면 갤러리가 나타납니다!
@@ -94,8 +100,9 @@ const PaperCard = ({ item }) => {
   );
 };
 
-const Media = ({ block, title }) => (
-  <div style={gridStyle}>
+// single: 섹션 오른쪽 칸(side)에 넣을 때는 한 줄에 하나씩
+const Media = ({ block, title, single = false }) => (
+  <div style={single ? { ...gridStyle, gridTemplateColumns: 'minmax(0, 1fr)' } : gridStyle}>
     {block.items.map((item, i) => (
       <div key={i}>
         {item.video ? (
@@ -119,7 +126,7 @@ const Credit = ({ block }) => (
         {line.map((seg, si) => (
           <React.Fragment key={si}>
             {si > 0 && <span className="credit-separator">|</span>}
-            <span className="credit-segment">{seg}</span>
+            <span className="credit-segment">{markMyName(seg, `c${li}-${si}`)}</span>
           </React.Fragment>
         ))}
       </React.Fragment>
@@ -144,8 +151,75 @@ const VideoGroups = ({ block, title }) =>
     </div>
   ));
 
+// 글 섹션 (11/23, 케이스 스터디용): 위에 번호 · 제목, 아래 숫자 · 글 · 항목 · 인용 · 작은 메모 (한 칸)
+// aside: 바로 뒤 블록에 side: true 가 있으면 그 사진 · 카드를 글 오른쪽 칸에 작게 (2열, 11/25)
+const Section = ({ block, number, aside = [] }) => (
+  <div className={`project-section${aside.length > 0 ? ' project-section--aside' : ''}`}>
+    <div className="project-section__head">
+      <span className="project-section__num">{String(number).padStart(2, '0')}</span>
+      <h2 className="project-section__title">{block.title}</h2>
+    </div>
+    <div className="project-section__body">
+      {block.stats.length > 0 && (
+        <div className="project-stats">
+          {block.stats.map((s, i) => (
+            <div key={i} className="project-stat">
+              <div className="project-stat__value">{s.value}</div>
+              <div className="project-stat__label">{s.label}</div>
+            </div>
+          ))}
+        </div>
+      )}
+      {block.text && <RichText text={block.text} />}
+      {block.points.length > 0 && (
+        <ul className="project-points">
+          {block.points.map((p, i) => (
+            <li key={i}>
+              {p.title && <span className="project-points__title">{p.title}</span>}
+              {p.text && <RichText text={String(p.text).trim()} />}
+            </li>
+          ))}
+        </ul>
+      )}
+      {block.textAfter && <RichText text={block.textAfter} />}
+      {block.quote && (
+        <blockquote className="project-section__quote">
+          {block.quoteLabel && <span className="project-section__quote-label">{block.quoteLabel}</span>}
+          {block.quote}
+        </blockquote>
+      )}
+      {block.note && <p className="project-section__note">{block.note}</p>}
+    </div>
+    {aside.length > 0 && <div className="project-section__aside">{aside}</div>}
+  </div>
+);
+
+// 사진 한 장 (image 블록): 원래 비율 그대로 전체 폭
+const SingleImage = ({ block, projectDir }) =>
+  block.src ? (
+    <figure
+      className="project-image"
+      style={block.width ? { maxWidth: block.width, marginLeft: 'auto', marginRight: 'auto' } : undefined}
+    >
+      <img src={block.src} alt={block.caption || block.name} loading="lazy" decoding="async" />
+      {block.caption && <figcaption className="block-caption">{block.caption}</figcaption>}
+    </figure>
+  ) : (
+    <div className="placeholder-box placeholder-hero" style={{ height: '300px' }}>
+      '{projectDir}/images/' 폴더에 {block.name} 사진을 넣어주세요
+    </div>
+  );
+
 // 블록 사이 간격: 기존 페이지 레이아웃과 같게 맞춤
 const sectionStyle = (block, prev) => {
+  if (block.type === 'section') return { marginTop: '5rem' };
+  // 바둑판 사진: 영상 바로 뒤면 영상 아래 여백(4rem)으로 충분
+  if (block.type === 'grid') return { marginTop: prev && prev.type === 'video' ? 0 : '3.5rem' };
+  if (block.type === 'video' && prev && prev.type === 'grid') return { marginTop: '4rem' };
+  if (block.type === 'image') return { marginTop: prev && prev.type === 'image' ? '1.5rem' : '2.5rem' };
+  if (prev && prev.type === 'section' && (block.type === 'gallery' || block.type === 'media')) {
+    return { marginTop: '2.5rem', marginBottom: block.type === 'media' ? '4rem' : undefined };
+  }
   if (block.type === 'gallery' && block.divider) {
     return { marginTop: '4rem', paddingTop: '4rem', borderTop: '1px solid var(--border-color)' };
   }
@@ -156,13 +230,42 @@ const sectionStyle = (block, prev) => {
 
 const ProjectBlocks = ({ project }) => {
   const sections = [];
+  let sectionCount = 0;
+
+  // side: true 인 사진 · 카드는 바로 앞 글 섹션의 오른쪽 칸으로 옮긴다 (연달아 여러 개면 위아래로)
+  const attached = new Set();
+  const asides = {};
   project.blocks.forEach((block, i) => {
+    if (block.type !== 'section') return;
+    const list = [];
+    for (let j = i + 1; j < project.blocks.length && project.blocks[j].side; j += 1) {
+      const b = project.blocks[j];
+      if (b.type === 'image') list.push(<SingleImage key={j} block={{ ...b, width: '' }} projectDir={project.dir} />);
+      else if (b.type === 'media') list.push(<Media key={j} block={b} title={project.title} single />);
+      else break;
+      attached.add(j);
+    }
+    asides[i] = list;
+  });
+
+  project.blocks.forEach((block, i) => {
+    if (attached.has(i)) return;
     const prev = project.blocks[i - 1];
     const key = `block-${i}`;
     let body;
     switch (block.type) {
+      case 'section':
+        sectionCount += 1;
+        body = <Section block={block} number={sectionCount} aside={asides[i]} />;
+        break;
       case 'gallery':
         body = <Gallery block={block} projectDir={project.dir} />;
+        break;
+      case 'image':
+        body = <SingleImage block={block} projectDir={project.dir} />;
+        break;
+      case 'grid':
+        body = <PhotoGrid block={block} />;
         break;
       case 'media':
         body = <Media block={block} title={project.title} />;

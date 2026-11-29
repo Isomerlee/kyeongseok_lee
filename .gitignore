@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# 배포본에서 뺀 local_only 프로젝트는 공개 저장소에도 올리지 않음 (2026-11-29). 공개할 때 아래 두 줄을 지우고 커밋
+content/projects/design/along/
+content/projects/planning/reboot-namgu/
