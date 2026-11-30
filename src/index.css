@@ -781,7 +781,8 @@ li { margin-bottom: 0.5rem; }
 }
 
 /* 글 + 오른쪽 사진 2열 (11/25, 블록에 side: true → 바로 위 섹션 오른쪽 칸에 작게)
-   제목은 위에 한 줄로, 아래 왼쪽 글 · 오른쪽 사진. 사진은 글을 읽는 동안 따라 내려옴.
+   제목은 위에 한 줄로, 아래 왼쪽 글 · 오른쪽 사진. 사진은 제자리에 고정
+   (2026-11-30 사용자 "사진이 스크롤 따라 딸려 내려오는 거 별로, 고정이 나음" → sticky 뺌, 전엔 글을 읽는 동안 따라 내려왔음).
    820px 이하는 글 아래로 */
 .project-section--aside {
   display: grid;
@@ -798,8 +799,6 @@ li { margin-bottom: 0.5rem; }
 
 .project-section__aside {
   grid-area: aside;
-  position: sticky;
-  top: 6rem;
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
