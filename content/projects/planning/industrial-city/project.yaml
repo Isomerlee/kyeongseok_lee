@@ -41,11 +41,11 @@ blocks:
       section: 시리즈
       points:
         - title: 테마
-          text: 울산의 산업 풍경을 AI 이미지와 영상 도구로 비주얼로 바꾸고, 음악과 함께 화면에 띄웠습니다.
+          text: AI 이미지와 영상 도구로 울산의 산업 풍경을 비주얼로 만들어, 음악과 함께 화면에 띄웠다.
         - title: "Vol.3: Neo-Ulsan"
-          text: 부산 모먼트에서는 'Neo-Ulsan'을 주제로, 클럽의 VJ들과 여러 하위 주제를 옴니버스 영화처럼 엮은 AI 비주얼라이저가 함께 화면을 채웠습니다.
+          text: 부산 모먼트에서는 'Neo-Ulsan'을 주제로, 여러 하위 주제를 옴니버스 영화처럼 엮은 AI 비주얼라이저가 클럽 VJ들과 함께 화면을 채웠다.
         - title: 두 도시
-          text: 서울과 부산으로 시리즈를 가져가 울산의 작은 언더그라운드 씬을 다른 도시의 크루와 관객과 이었습니다.
+          text: 서울과 부산에서 시리즈를 열어, 울산의 작은 언더그라운드 씬을 다른 도시의 크루, 관객과 이었다.
 
   - section: My role
     points:
@@ -57,9 +57,9 @@ blocks:
       section: 맡은 일
       points:
         - title: 비주얼
-          text: 디제이 뒤 화면에 들어가는 비주얼을 맡아, Midjourney로 이미지를 만들고 Kling AI로 움직임을 더한 뒤 Premiere Pro와 After Effects로 편집했습니다.
+          text: DJ 뒤 화면에 띄울 비주얼을 맡았다. Midjourney로 이미지를 만들고 Kling AI로 움직임을 더한 뒤, Premiere Pro와 After Effects로 편집했다.
         - title: DJ
-          text: 시리즈의 DJ 중 한 명으로 공연했습니다.
+          text: 시리즈의 DJ 중 한 명으로 공연했다.
 
   - videos: [qMlCrYYOgwM, Eu_OP3WM7Q0]
 
@@ -67,7 +67,7 @@ ko:
   tags: [공연]
   title: Industrial City
   subtitle: AI 비주얼과 DJ로 울산을 다시 그리는 파티 시리즈
-  summary: "울산의 산업도시 이미지를 AI 비주얼과 DJ 셋으로 다시 그리는 RUDIMENT의 파티 시리즈로, 서울 SCR과 부산 모먼트에서 열었습니다. 디제이 뒤 화면에 들어가는 비주얼을 만들고 DJ로 공연했습니다."
+  summary: "울산의 산업도시 이미지를 AI 비주얼과 DJ 셋으로 다시 그리는 RUDIMENT의 파티 시리즈이다. 서울 SCR과 부산 모먼트에서 열었다. DJ 뒤 화면에 띄울 비주얼을 만들고, 직접 DJ로도 공연했다."
   meta:
     유형: 공연
     역할: DJ, 비주얼 디렉터
@@ -75,6 +75,6 @@ ko:
     기간: 2024.11, 2025.01
     도구: Midjourney, Kling AI, Premiere Pro, After Effects, rekordbox
   description: |
-    Industrial City는 울산 기반 서브컬처 크루 RUDIMENT의 파티 시리즈입니다. 조선소, 정유 공장, 공단으로 대표되는 울산의 '산업도시' 이미지를 AI 비주얼과 DJ 셋으로 다시 그립니다. 2024년 11월부터 2025년 1월까지 서울 SCR과 부산 클럽 모먼트에서 열었습니다.
+    Industrial City는 울산에서 활동하는 서브컬처 크루 RUDIMENT의 파티 시리즈이다. 조선소, 정유 공장, 공단으로 대표되는 울산의 '산업도시' 이미지를 AI 비주얼과 DJ 셋으로 다시 그린다. 2024년 11월부터 2025년 1월까지 서울 SCR과 부산 클럽 모먼트에서 열었다.
 
-    비주얼 디렉터로 디제이 뒤 화면에 흐르는 비주얼을 만들고, DJ 중 한 명으로 공연했습니다.
+    비주얼 디렉터로 DJ 뒤 화면에 흐르는 비주얼을 만들고, DJ 중 한 명으로도 공연했다.

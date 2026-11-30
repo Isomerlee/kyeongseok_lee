@@ -89,7 +89,7 @@ ko:
   phone: 010-7259-3050
   sections:
     - title: 소개
-      text: 사용자 리서치에서 서비스 기획, 바이브 코딩으로 만든 프로토타입의 현장 테스트까지 해 왔고, 지역에서 공연과 행사를 기획하고 운영합니다.
+      text: 사용자 리서치부터 서비스 기획, 바이브 코딩으로 만든 프로토타입의 현장 테스트까지 해 왔다. 지역에서는 공연과 행사를 기획하고 운영한다.
 
     - title: 학력
       items:
@@ -143,9 +143,9 @@ ko:
           date: 2024 - 2025
           role: DJ, 비주얼 디렉터
 
-    - title: 로컬 이벤트
+    - title: 지역 행사
       items:
-        - title: USB – Ulsan Skateboard Basement / Underground Scene Burrowing (215-SST 초청)
+        - title: USB – Ulsan Skateboard Basement / Underground Scene Burrowing (215-SST를 초청)
           date: 2026.11
           role: 총괄 디렉터
         - title: "코르티솔: 울산 커피 레이브 (CORTISOL)"
