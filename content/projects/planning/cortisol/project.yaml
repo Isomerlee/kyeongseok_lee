@@ -4,7 +4,8 @@
 #   호르몬 네이밍 흐름 → 코르티솔 테마 · 오전 10시, 울산크리에이터살롱 소통 세션, 역할: 부스 견적 · 배치도, 티켓 1만 원 · 사전예매 10시 / 현장 11시,
 #   장비 · 음향 · 리허설, 태화강국가정원 · 아침 · 초록 테마로 포스터 · 부스 구조물 · 현수막 · 레이브 팔찌 · 프리드링크 티켓 · 홍보물, DJ 타임테이블, 3자 역할 분담)
 # DJ 이름은 영어 닉네임만 (문서의 IsomerLee → SOMERLEE, 2026-11-29 사용자)
-# 사진 원본: 3_Website/source/planning/cortisol/ (표지 = 행사 현장, poster1 = 포스터)
+# 사진 원본: 3_Website/source/planning/cortisol/ (poster1 = 포스터, event/ = 2026-11-30 사용자가 넣은 행사 사진 9장 원본)
+# 썸네일(= 상세 맨 위) = event/DSC_1120.jpg (2026-11-30 사용자 "이거 썸네일"), 옛 썸네일 원본은 unused/cortisol_thumbnail_old.jpg
 title: "CORTISOL: Ulsan Coffee Rave"
 subtitle: Coffee Rave & Community Event
 year: 2025
@@ -78,6 +79,13 @@ blocks:
     caption: Event poster
     ko:
       caption: 행사 포스터
+
+  # 행사 사진 8장 (2026-11-30 사용자 추가, 모두 3:2라 바둑판 칸 그대로, 4열 · 누르면 크게)
+  - grid: [event_dj_hands, event_dj2, event_dj3, event_talk1, event_talk2, event_crowd, event_terrace, event_pastry]
+    columns: 4
+    caption: "On the day at BCD Coffee, September 21, 2025"
+    ko:
+      caption: "2025년 9월 21일, BCD 커피의 커피 레이브 현장"
 
   - section: My role
     points:
