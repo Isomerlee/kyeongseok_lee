@@ -591,6 +591,12 @@ li { margin-bottom: 0.5rem; }
   letter-spacing: -0.02em;
 }
 
+/* 한글 글자는 같은 400 에서 영문보다 가늘어 보여서 한 단계만 올림 (2026-11-30 사용자 "한글 쪽 프로젝트 제목 굵기 살짝 더 두껍게").
+   화면 언어가 아니라 글자 기준: 영문 제목은 한/영 화면 모두 400 (ProjectPage.jsx markHangul) */
+.project-header h1 .title-hangul {
+  font-weight: 500;
+}
+
 .project-subtitle {
   font-size: 1rem;
   color: var(--secondary-text);

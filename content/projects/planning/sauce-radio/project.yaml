@@ -1,11 +1,18 @@
+# 2026-11-30 사용자 "나머지 플래닝 워크도 같은 방식으로" → 개요 → 기획 배경 → 시리즈 → 맡은 일 + 카드 설명으로 다시 씀.
+# 사실 근거: PROJ_뉴웨이즈/0_지원/이벤트PM_포트폴리오_이경석.md "3. Sauce Radio" (로컬 브랜드 홍보 통로 부족, DJ 믹스 + 브랜드 소개 영상,
+#   역할: 4곳 개별 컨택 · 촬영 일정, 4인 팀 촬영 · 편집 분담, 장소별 2편 총 8편, 공간마다 다른 장르, 공간 · 기물 · 음식 촬영, 롱폼 · 숏폼 편집),
+#   옛 사이트 99_Record/옛 포트폴리오 사이트 (2026-05)/kyeongseok_lee-main/source_radio.html (장소 소개 한 줄, 장소별 DJ 두 명)
+# DJ 이름은 영어 닉네임만 (옛 사이트의 Isomer Lee → SOMERLEE, 2026-11-29 사용자). 인스타그램 주소는 실제 주소라 그대로
 title: Sauce Radio
-subtitle: Ulsan Location DJ Mix Video
+subtitle: Ulsan Location DJ Mix Video Series
 year: 2025
 date: '2025-03'      # 추정 — 실제 마지막 달 확인 필요
 start: '2024'
 tags: [Performance, DJ Mix Series]
 order: 7
 hero_text: Sauce Radio Thumbnail or Video
+# 카드에 마우스를 올리면 보이는 설명: 프로젝트 설명 + 맡은 일
+summary: "A DJ mix video series filmed at four local shops in Nam-gu, Ulsan: a barbershop, a music bar, a vintage café and pub, and a burger shop. Each place got two mixes in a genre that suits it, eight videos in all, and I coordinated the shops and the team, played sets, and directed the filming."
 
 meta:
   Type: Performance
@@ -16,17 +23,63 @@ meta:
   Tools: rekordbox, Premiere Pro, After Effects
 
 description: |
-  Sauce Radio is a DJ mix series that introduces unique spaces across Ulsan, Korea and provides a curated musical experience through the selections of various DJs. Through this series, listeners can enjoy both the beauty of these spaces and a broad musical spectrum.
+  Sauce Radio is a DJ mix video series filmed inside local shops across Ulsan. Over 2024 and 2025, the four-person team of RUDIMENT visited a barbershop, a music bar, a vintage café and pub, and a burger shop in Nam-gu, and recorded two mixes at each, eight videos in all.
 
-  Directed by RUDIMENT(@rudiment052) based in Ulsan
-
-  **Team Sauce Radio**
-  MIRA @plzsmi1e
-  HELI @helibeat
-  TAFF @taff_yo
-  SOMERLEE @isomerlee
+  The videos show the shop as much as the DJ: the space, the objects in it, and the food. As one of the four, I arranged the shoots with each shop, split filming and editing within the team, played sets, and directed the camera.
 
 blocks:
+  - section: Background
+    text: |
+      Small independent brands in Ulsan have few ways to promote themselves, and there is little content that introduces them. Sauce Radio pairs a local DJ's mix with a portrait of the shop, so each video works as a record of the place and as promotion for it.
+    ko:
+      section: 기획 배경
+      text: |
+        울산의 작은 개인 브랜드는 스스로를 알릴 방법이 많지 않고, 이들을 소개하는 콘텐츠도 드뭅니다. Sauce Radio는 로컬 DJ의 믹스와 가게의 모습을 한 영상에 담아, 영상 한 편이 그 공간의 기록이자 홍보물이 되게 했습니다.
+
+  - section: The series
+    points:
+      - title: Flame Barbershop
+        text: A barbershop that is a hangout for Ulsan's bikers. Mixes by HELI and MIRA.
+      - title: Slofe
+        text: A hangout for music lovers. Mixes by SOMERLEE and KAKAHONG.
+      - title: Old Heritage
+        text: A café and pub with a vintage mood. Mixes by New World and TAFF.
+      - title: Cokafella
+        text: A smashed-burger shop with a hip-hop feel. Mixes by SOMERLEE and MIRA.
+      - title: Music
+        text: The genre changed with each place, from trap, jungle, and drum and bass to jazz house, city pop, soul, and R&B.
+    ko:
+      section: 시리즈
+      points:
+        - title: 플레임 바버샵
+          text: 울산 바이커들의 아지트인 바버샵. HELI와 MIRA의 믹스.
+        - title: 슬로프
+          text: 음악 좋아하는 사람들의 아지트. SOMERLEE와 KAKAHONG의 믹스.
+        - title: 올드헤리티지
+          text: 빈티지 무드의 카페 겸 펍. New World와 TAFF의 믹스.
+        - title: 코카펠라
+          text: 힙합 감성의 수제 스매시 버거 가게. SOMERLEE와 MIRA의 믹스.
+        - title: 음악
+          text: 트랩, 정글, 드럼 앤 베이스부터 재즈 하우스, 시티팝, 소울, R&B까지 공간마다 장르를 바꿨습니다.
+
+  - section: My role
+    points:
+      - title: Producing
+        text: I contacted the four shops one by one to arrange each shoot and its schedule, and managed how the four of us split filming and editing across the eight videos.
+      - title: DJ
+        text: I played sets at Slofe and Cokafella, choosing music to match each space.
+      - title: Video
+        text: I directed the filming so the shop's space, objects, and food came through as much as the DJ, and edited each session into a full-length mix video and short highlight clips.
+    ko:
+      section: 맡은 일
+      points:
+        - title: 운영
+          text: 네 곳에 하나씩 연락해 촬영과 일정을 맞추고, 여덟 편을 만드는 동안 네 명의 촬영과 편집 역할을 나눴습니다.
+        - title: DJ
+          text: 슬로프와 코카펠라에서 공간에 맞춘 선곡으로 믹스를 틀었습니다.
+        - title: 영상
+          text: DJ만이 아니라 가게의 공간과 물건, 음식이 드러나도록 촬영을 이끌고, 믹스 전체를 담은 긴 영상과 짧은 하이라이트 클립으로 나눠 편집했습니다.
+
   - video_groups:
       - name: Flame Barbershop
         address: 11, Wangsaeng-ro 66beon-gil, Nam-gu, Ulsan (@flame_barbershop_us)
@@ -40,11 +93,15 @@ blocks:
       - name: Cokafella
         address: 3, Daegongwon-ro 97beon-gil, Nam-gu, Ulsan (@cokafella)
         videos: [marrOxSQbY4, JlYFxs3L2fE]
+  - credit:
+      - ["Directed by RUDIMENT (@rudiment052)"]
+      - ["Team Sauce Radio: MIRA (@plzsmi1e), HELI (@helibeat), TAFF (@taff_yo), SOMERLEE (@isomerlee)"]   # DJ 이름은 영어 닉네임만
 
 ko:
   tags: [공연, DJ 믹스 시리즈]
   title: Sauce Radio
-  subtitle: 울산 공간 DJ 믹스 영상 시리즈
+  subtitle: 울산 로컬 공간 DJ 믹스 영상 시리즈
+  summary: "울산 남구의 로컬 가게 네 곳, 바버샵과 음악 바, 빈티지 카페 겸 펍, 버거 가게에서 찍은 DJ 믹스 영상 시리즈입니다. 공간마다 어울리는 장르로 두 편씩 모두 여덟 편을 만들었고, 가게와 팀 일정을 맞추고 DJ와 촬영 디렉팅을 맡았습니다."
   meta:
     유형: 공연
     역할: DJ, 비주얼 디렉터
@@ -52,12 +109,6 @@ ko:
     기간: 2024 - 2025
     도구: rekordbox, Premiere Pro, After Effects
   description: |
-    Sauce Radio는 울산 곳곳의 개성 있는 공간을 소개하고, 여러 DJ의 선곡으로 큐레이션한 음악 경험을 전하는 DJ 믹스 시리즈입니다. 공간의 아름다움과 폭넓은 음악을 함께 즐길 수 있습니다.
+    Sauce Radio는 울산 곳곳의 로컬 가게 안에서 찍은 DJ 믹스 영상 시리즈입니다. 2024년부터 2025년까지 RUDIMENT의 네 명이 남구의 바버샵, 음악 바, 빈티지 카페 겸 펍, 버거 가게를 찾아가 한 곳에서 두 편씩, 모두 여덟 편을 만들었습니다.
 
-    울산 기반 RUDIMENT(@rudiment052) 연출
-
-    **Team Sauce Radio**
-    MIRA @plzsmi1e
-    HELI @helibeat
-    TAFF @taff_yo
-    SOMERLEE @isomerlee
+    영상에는 DJ만큼 가게도 담았습니다. 공간과 그 안의 물건, 음식까지 보이게 찍었습니다. 저는 네 명 중 한 명으로 가게마다 촬영을 섭외하고, 팀 안에서 촬영과 편집을 나누고, DJ로 믹스를 틀고, 촬영을 이끌었습니다.

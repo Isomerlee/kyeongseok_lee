@@ -7,6 +7,14 @@ import { getProject } from '../content';
 import { useLang } from '../i18n';
 import { markMyName } from '../myName';
 
+// 제목에서 한글 글자만 한 단계 굵게 (index.css .title-hangul). 화면 언어가 아니라 글자로 나눠서,
+// U-BUS 같은 영문 제목은 한/영 화면 모두 같은 굵기, "오음 (Oum)"은 한글만 굵게 (2026-11-30 사용자)
+const HANGUL_RUN = /([ᄀ-ᇿ㄰-㆏가-힣]+(?:\s+[ᄀ-ᇿ㄰-㆏가-힣]+)*)/;
+const markHangul = (text) =>
+  String(text)
+    .split(HANGUL_RUN)
+    .map((part, i) => (i % 2 ? <span key={i} className="title-hangul">{part}</span> : part));
+
 const ProjectPage = () => {
   const { id } = useParams();
   const { lang, t } = useLang();
@@ -34,7 +42,7 @@ const ProjectPage = () => {
   return (
     <div className="project-detail" key={project.id}>
       <div className="project-header">
-        <h1>{project.title}</h1>
+        <h1>{markHangul(project.title)}</h1>
         <p className="project-subtitle">{project.subtitle}</p>
       </div>
 

@@ -1,3 +1,9 @@
+# 2026-11-30 사용자 "나머지 플래닝 워크도 같은 방식으로" → 개요 → 기획 배경 → 작동 방식 → 맡은 일 + 카드 설명으로 다시 씀.
+# 사실 근거: 98_Source/Portfolio_PDF/포폴 원본.pdf 13–16쪽 (기간 25.04.01–25.11.01, 비모어 예술공간 지원 사업, 배경, 소리 해체 · 실시간 렌더링:
+#   소리 세기 → 프롬프트 가중치, 주파수 대역 → 색 · 마스킹, 시스템 구성: TouchDesigner 패턴 · 7개 주제 무작위 단어 프롬프트 · Ableton Push/Live ·
+#   Stream Diffusion 플러그인 · 프로젝션, 역할 7가지), PROJ_뉴웨이즈/0_지원/이벤트PM_포트폴리오_이경석.md "4. 표류" (공간 도면 갤러리룸/메인라운지,
+#   포스터 · 홍보 문서, VJing, Artist Talk), 옛 사이트 drift.html (2025.11.01 19:00–21:00, 비모어, 패칭 · 시퀀서 설명, 크레딧)
+# DJ · 아티스트 이름은 영어 닉네임 (HELI = 부민성, 옛 이름 IsomerLee → SOMERLEE)
 title: 표류 (drift)
 subtitle: Interactive Audiovisual Electronic Music Performance
 year: 2025
@@ -5,6 +11,8 @@ date: '2025-11'
 tags: [Performance]
 order: 4
 hero_text: Main Project Image or Video
+# 카드에 마우스를 올리면 보이는 설명: 프로젝트 설명 + 맡은 일
+summary: "An interactive audiovisual performance at BEMORE in Ulsan, where HELI took apart his own tracks on a modular synthesizer and AI visuals generated in real time reacted to the sound. I designed the visual system, the space, and the lighting, and ran the visuals live."
 
 meta:
   Type: Performance
@@ -12,12 +20,63 @@ meta:
   # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명
   Team: "Minsung Bu (live performance), Kyeongseok Lee (visual graphics)"
   Period: Nov 2025
+  Venue: BEMORE, Nam-gu, Ulsan
   Tools: TouchDesigner, Ableton Live, Python, Adobe Tools
 
 description: |
-  "표류 (drift)" is a live audiovisual electronic music performance. The performer intentionally deconstructs finished tracks on stage using modular synthesizers, while a generative AI system instantly detects these scattered audio signals and visualizes them as constantly forming and dissolving images in real-time. This highly responsive, low-latency architecture bridges analog sound with generative AI visuals.
+  "표류 (drift)" was an interactive audiovisual performance at BEMORE, an independent cultural space in Nam-gu, Ulsan, on November 1, 2025, from 7 to 9 p.m. The electronic musician HELI took apart his own finished tracks live on a modular synthesizer, and real-time visuals generated with Stream Diffusion reacted to every sound. Selected for the 2025 BEMORE Arts Space Support Program, the project ran from April to November 2025 and closed with the performance and an artist talk.
+
+  I designed the visual and interaction side, from the floor plan and lighting to the AI visual system, and ran the visuals live on the night.
 
 blocks:
+  - section: Background
+    text: |
+      Ulsan has few experimental electronic music performances, and live sound that is taken apart on the spot can be hard to follow for people hearing it for the first time. The idea was to extend that sound into images, so the audience could follow the music through what they see.
+    ko:
+      section: 기획 배경
+      text: |
+        울산에는 실험적인 전자음악 공연이 드물고, 그 자리에서 해체되는 라이브 사운드는 처음 듣는 사람에게 따라가기 어렵습니다. 그래서 소리를 영상으로 넓혀, 관객이 눈으로도 음악을 따라갈 수 있게 했습니다.
+
+  - section: How it works
+    points:
+      - title: Sound that drifts
+        text: HELI started from tracks he had already finished and broke their structure on purpose. Patching on the modular synthesizer layered unpredictable noise over them, and the sequencer's irregular rhythms pulled the music off its set path.
+      - title: Images that drift
+        text: The scattered audio signal went into Stream Diffusion in real time. Loudness set the weight of the prompt, and frequency bands controlled color and the masked areas, so the image never held still.
+      - title: System
+        text: Synthesizer signals ran through Ableton Push and Ableton Live into TouchDesigner. There, pre-made visual patterns and prompts built from words drawn at random across seven topics fed the Stream Diffusion plug-in, and the result was projected as the music played.
+    ko:
+      section: 작동 방식
+      points:
+        - title: 소리의 표류
+          text: HELI는 이미 완성한 곡에서 출발해 그 구조를 일부러 허물었습니다. 모듈러 신시사이저의 패칭으로 예측할 수 없는 노이즈를 겹치고, 시퀀서의 불규칙한 리듬으로 음악이 정해진 길에서 벗어나게 했습니다.
+        - title: 영상의 표류
+          text: 흩어진 오디오 신호는 실시간으로 Stream Diffusion에 들어갔습니다. 소리의 세기가 프롬프트의 가중치를, 주파수 대역이 색과 마스킹 영역을 정해서, 화면은 한순간도 멈추지 않고 바뀌었습니다.
+        - title: 시스템
+          text: 신시사이저 신호는 Ableton Push와 Ableton Live를 거쳐 TouchDesigner로 들어갔습니다. 미리 만든 비주얼 패턴과, 일곱 가지 주제에서 무작위로 뽑은 단어로 만든 프롬프트가 Stream Diffusion 플러그인으로 들어가고, 그 결과를 음악과 함께 프로젝션했습니다.
+
+  - section: My role
+    points:
+      - title: Space and lighting
+        text: I drew the floor plans for the gallery room and the main lounge, and designed the lighting.
+      - title: Visual system
+        text: I designed the visual patterns and AI prompts around seven topics, and built the system that links sound and image in real time.
+      - title: On the night
+        text: I ran the visuals live during the performance and hosted the artist talk.
+      - title: Design
+        text: I designed the poster and the project documents.
+    ko:
+      section: 맡은 일
+      points:
+        - title: 공간과 조명
+          text: 갤러리 룸과 메인 라운지의 공간 도면을 그리고 조명을 설계했습니다.
+        - title: 비주얼 시스템
+          text: 일곱 가지 주제로 비주얼 패턴과 AI 프롬프트를 짜고, 소리와 영상을 실시간으로 잇는 시스템을 만들었습니다.
+        - title: 공연 당일
+          text: 공연 중 비주얼을 직접 운영하고, 아티스트 토크를 진행했습니다.
+        - title: 디자인
+          text: 포스터와 프로젝트 문서를 디자인했습니다.
+
   - gallery: photo
   # 한 줄 = 한 행, 항목 사이에 | 구분선이 들어감
   - credit:
@@ -28,11 +87,15 @@ ko:
   tags: [공연]
   title: 표류 (drift)
   subtitle: 인터랙티브 오디오비주얼 전자음악 공연
+  summary: "울산 비모어에서 연 인터랙티브 오디오비주얼 공연으로, HELI가 모듈러 신시사이저로 자신의 곡을 해체하면 실시간으로 생성되는 AI 영상이 그 소리에 반응했습니다. 비주얼 시스템과 공간, 조명을 설계하고 공연 당일 영상을 운영했습니다."
   meta:
     유형: 공연
     역할: 비주얼 디렉터, 리드 디자이너
     팀: "부민성 (라이브 퍼포먼스), 이경석 (비주얼 그래픽)"
     기간: 2025.11
+    장소: 울산 남구 비모어
     도구: TouchDesigner, Ableton Live, Python, Adobe Tools
   description: |
-    "표류 (drift)"는 라이브 오디오비주얼 전자음악 공연입니다. 공연자는 모듈러 신시사이저로 완성된 곡을 무대 위에서 일부러 해체하고, 생성형 AI 시스템은 흩어진 오디오 신호를 즉시 감지해 끊임없이 생겨나고 사라지는 이미지로 실시간 시각화합니다. 반응이 빠르고 지연이 적은 구조로 아날로그 사운드와 생성형 AI 비주얼을 잇습니다.
+    "표류 (drift)"는 2025년 11월 1일 저녁 7시부터 9시까지 울산 남구의 독립 대안 문화공간 비모어에서 연 인터랙티브 오디오비주얼 공연입니다. 전자음악가 HELI가 자신이 완성한 곡을 모듈러 신시사이저로 무대 위에서 해체하면, Stream Diffusion으로 실시간 생성되는 영상이 그 소리에 맞춰 반응했습니다. 2025 비모어 예술공간 지원 프로그램에 선정되어 4월부터 11월까지 준비했고, 공연과 아티스트 토크로 마무리했습니다.
+
+    공연장 도면과 조명부터 AI 비주얼 시스템까지 시각과 인터랙션 쪽을 설계하고, 공연 당일 비주얼을 직접 운영했습니다.

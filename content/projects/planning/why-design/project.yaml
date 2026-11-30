@@ -1,21 +1,32 @@
+# 2026-11-30 사용자 "why design 한글 설명 너무 이상" → 번역투였던 개요를 다시 씀 (영어도 같은 내용으로 맞춤).
+# 사실 근거: PROJ_디자인과 학생회/26-1 디자인전시회/디자인학과 설명회_기획안.pdf (2026-04-20 학생회: 가제 "Why UNIST Design?",
+#   104동 1층 디자인 쇼룸, 신입생 대상 학과 · 교육 과정 소개, 배경 = 2026 디자인학과 지정 신입생이 없어 새내기 OT 참여 못 함 + 정바융 'Merge' 취소로
+#   1학기 공식 소개 통로 없음, 프로그램 = 수업 결과물 전시(제품 · 서비스 디자인 기초, UXDRM, 시각 디자인 기초) · 선배 멘토링 · 점심 세미나),
+#   같은 폴더 Why DES (EN).pdf (점심 세미나 자료: 학과 소개, 교육 과정, 연구실, 졸업 후 진로), 사이트 갤러리 사진("디자인은 ___이다" 메모 벽, 사진 이벤트).
+# 기획안의 날짜 5/18–5/20과 선배 멘토링은 실제로 그대로 열렸는지 확인 전이라 본문에 안 씀
 title: Why Design
-subtitle: Promoting the Design Department at UNIST
+subtitle: UNIST Department of Design Information Session
 year: 2026
 date: '2026-05'
 tags: ["Exhibition & Seminar"]
 order: 3
 hero_text: Main Project Image
+# 카드에 마우스를 올리면 보이는 설명: 행사 설명 + 맡은 일
+summary: "An information session on the UNIST Department of Design, held by its student council. We exhibited course work in the Design Showroom and ran a lunch seminar and visitor activities, and as student council president I led the planning and the event's design."
 
 meta:
   Type: Exhibition & Seminar
-  Role: Project Leader & Lead Designer
+  Role: Project Leader, Lead Designer
   # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명
   Team: "UNIST Design Student Council 2026: Kyeongseok Lee, Ahyoung Choi, Jaewoo Lee, Eunhoo Kim, Jiye Choe, Junsu Kim, Inhyuk Hwang, Minyong Shin, Jaewon Shin, Eunbin Shin, JunHyeok Song"
-  Period: 2026
+  Period: May 2026
+  Venue: Design Showroom, Building 104, UNIST
   Tools: Illustrator, Photoshop, Figma, InDesign
 
 description: |
-  As a design department within an institute of science and technology (UNIST), many people are unaware of why we exist and what we do. To address this and promote our department, we organized "Why Design" in the format of a major explanation session. The event featured exhibitions of major class results, insightful seminars, and various interactive participation activities to help visitors understand the unique value of our science-integrated design education.
+  Why Design was an information session on the UNIST Department of Design, run by the department's student council in May 2026. This year no freshmen were admitted directly to design, so the department had no slot at freshman orientation, and the annual "Merge" event of the College of Information-Bio Convergence was canceled. That left no official way to introduce the department to first-year students in the spring semester, so the student council held its own session.
+
+  In the Design Showroom on the first floor of Building 104, we exhibited work from Product Design Fundamentals, Service Design Fundamentals, UX Design Research Method, and Visual Communication Design Fundamentals. A lunch seminar open to students of any major introduced the curriculum, the labs, and careers after graduation, and visitors could join in through a "Design is ___" sticky-note wall and a photo event. As student council president, I led the planning and the event's design.
 
 blocks:
   - gallery: photo
@@ -23,12 +34,16 @@ blocks:
 ko:
   tags: [전시 & 세미나]
   title: Why Design
-  subtitle: UNIST 디자인학과 알리기
+  subtitle: UNIST 디자인학과 설명회
+  summary: "UNIST 디자인학과 학생회가 연 학과 설명회입니다. 디자인 쇼룸에서 수업 결과물을 전시하고 점심 세미나와 방문객 참여 활동을 열었으며, 학생회장으로 기획과 행사 디자인을 이끌었습니다."
   meta:
     유형: 전시, 세미나
     역할: 프로젝트 리더, 리드 디자이너
     팀: "2026 디자인학과 학생회: 이경석, 최아영, 이재우, 김은후, 최지예, 김준수, 황인혁, 신민용, 신재원, 신은빈, 송준혁"
-    기간: 2026
+    기간: 2026.05
+    장소: UNIST 104동 1층 디자인 쇼룸
     도구: Illustrator, Photoshop, Figma, InDesign
   description: |
-    과학기술원(UNIST) 안의 디자인학과라 많은 사람이 우리가 왜 있고 무엇을 하는지 잘 모릅니다. 학과를 알리기 위해 전공 설명회 형식으로 "Why Design"을 열었습니다. 전공 수업 결과물 전시, 세미나, 다양한 참여형 활동으로 방문객이 과학과 결합한 디자인 교육의 가치를 이해할 수 있도록 했습니다.
+    Why Design은 UNIST 디자인학과 학생회가 2026년 5월에 연 학과 설명회입니다. 올해는 디자인학과로 바로 입학한 신입생이 없어 새내기 오리엔테이션에서 학과를 소개할 자리가 없었고, 해마다 열리던 정보바이오융합대학 행사 'Merge'도 취소되었습니다. 1학기에 신입생에게 학과를 알릴 공식 통로가 없어져서 학생회가 직접 설명회를 열었습니다.
+
+    104동 1층 디자인 쇼룸에서 제품 디자인 기초, 서비스 디자인 기초, UX 디자인 리서치 방법, 시각 디자인 기초 수업의 결과물을 전시했습니다. 전공과 상관없이 누구나 올 수 있는 점심 세미나에서는 학과의 교육 과정과 연구실, 졸업 후 진로를 소개했고, "디자인은 ___이다" 메모 벽과 사진 이벤트로 방문객이 직접 참여할 수 있게 했습니다. 학생회장으로 기획을 이끌고 행사 디자인을 맡았습니다.

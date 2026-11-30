@@ -1,5 +1,10 @@
+# 2026-11-30 사용자 "나머지 플래닝 워크도 같은 방식으로" → 개요 → 시리즈 → 맡은 일 + 카드 설명으로 다시 씀.
+# 사실 근거 (자료가 적음): 이전 사이트 글 (RUDIMENT 시리즈, 울산의 '산업도시' 정체성, AI 비주얼 아트 + DJ, 부산 클럽 Moment 협업,
+#   vol.3 'Neo-Ulsan' = Moment VJ들과 하위 주제를 옴니버스로 엮는 AI 비주얼라이저), 99_Record/26년 1학기 DPP/Development/excellence_proof_plan.md
+#   (서울 SCR · 부산 모먼트에서 공연, DJ + 배경 시각물 전담 제작, AI 이미지), PROJ_PSSD/99_archive/v0_topic-exploration/designer-profile.md
+# 어느 날짜(2024.11 · 2025.01)가 어느 도시인지는 확인 전이라 안 씀
 title: Industrial City
-subtitle: DJ & Visual Director
+subtitle: AI Visuals and DJ Party Series Reimagining Ulsan
 year: 2024
 date: '2025-01'
 start: '2024-11'
@@ -7,6 +12,8 @@ tags: [Performance]
 order: 8
 thumbnail_outline: true   # 썸네일이 아주 어두워 다크 모드에서만 얇은 흰 외곽선 (11/25 사용자 요청)
 hero_text: Main Project Image
+# 카드에 마우스를 올리면 보이는 설명: 프로젝트 설명 + 맡은 일
+summary: "A RUDIMENT party series that reimagines Ulsan's industrial-city imagery through AI-generated visuals and DJ sets, taken to SCR in Seoul and Moment in Busan. I made the visuals for the screens behind the decks and played as one of the DJs."
 
 meta:
   Type: Performance
@@ -17,19 +24,50 @@ meta:
   Tools: Midjourney, Kling AI, Premiere Pro, After Effects, rekordbox
 
 description: |
-  Ulsan-based subculture brand RUDIMENT continues its project to expand local underground culture by capturing Ulsan's identity as an 'Industrial City'. This project collaborates with Busan's club, Moment, creating a new cultural synergy that connects Ulsan and Busan.
+  Industrial City is a party series by RUDIMENT, a subculture crew based in Ulsan. It starts from the city's best-known image, the industrial city of shipyards, refineries, and factories, and reworks it through AI-generated visuals and DJ sets. Between November 2024 and January 2025, the series traveled to SCR in Seoul and Moment, a club in Busan.
 
-  The 'Industrial City' series is a party that reinterprets Ulsan's industrial imagery by combining AI-driven visual arts and DJing. In vol.3, under the theme of 'Neo-Ulsan', we offer an immersive experience through the collaboration of Moment's VJs and an AI visualizer that weaves various sub-themes in an omnibus format. Participants can experience the moment when industrial elements transform into modern art within this space.
-
-  Through this project, we foster the growth of the local art community and demonstrate that underground culture can bloom even in an industrial city.
+  As visual director, I made the visuals that ran behind the decks, and I played as one of the DJs.
 
 blocks:
+  - section: The series
+    points:
+      - title: Theme
+        text: Ulsan's industrial landscape, turned into visuals made with AI image and video tools and played back alongside the music.
+      - title: "Vol.3: Neo-Ulsan"
+        text: At Moment in Busan, the theme was Neo-Ulsan. The club's VJs worked alongside an AI visualizer that strung several sub-themes together like an omnibus film.
+      - title: Two cities
+        text: Bringing the series to Seoul and Busan connected Ulsan's small underground scene with crews and audiences in other cities.
+    ko:
+      section: 시리즈
+      points:
+        - title: 테마
+          text: 울산의 산업 풍경을 AI 이미지와 영상 도구로 비주얼로 바꾸고, 음악과 함께 화면에 띄웠습니다.
+        - title: "Vol.3: Neo-Ulsan"
+          text: 부산 모먼트에서는 'Neo-Ulsan'을 주제로, 클럽의 VJ들과 여러 하위 주제를 옴니버스 영화처럼 엮은 AI 비주얼라이저가 함께 화면을 채웠습니다.
+        - title: 두 도시
+          text: 서울과 부산으로 시리즈를 가져가 울산의 작은 언더그라운드 씬을 다른 도시의 크루와 관객과 이었습니다.
+
+  - section: My role
+    points:
+      - title: Visuals
+        text: I made the visuals for the screens behind the decks, generating images with Midjourney, animating them with Kling AI, and editing them in Premiere Pro and After Effects.
+      - title: DJ
+        text: I played sets as one of the series' DJs.
+    ko:
+      section: 맡은 일
+      points:
+        - title: 비주얼
+          text: 디제이 뒤 화면에 들어가는 비주얼을 맡아, Midjourney로 이미지를 만들고 Kling AI로 움직임을 더한 뒤 Premiere Pro와 After Effects로 편집했습니다.
+        - title: DJ
+          text: 시리즈의 DJ 중 한 명으로 공연했습니다.
+
   - videos: [qMlCrYYOgwM, Eu_OP3WM7Q0]
 
 ko:
   tags: [공연]
   title: Industrial City
-  subtitle: DJ, 비주얼 디렉터
+  subtitle: AI 비주얼과 DJ로 울산을 다시 그리는 파티 시리즈
+  summary: "울산의 산업도시 이미지를 AI 비주얼과 DJ 셋으로 다시 그리는 RUDIMENT의 파티 시리즈로, 서울 SCR과 부산 모먼트에서 열었습니다. 디제이 뒤 화면에 들어가는 비주얼을 만들고 DJ로 공연했습니다."
   meta:
     유형: 공연
     역할: DJ, 비주얼 디렉터
@@ -37,8 +75,6 @@ ko:
     기간: 2024.11, 2025.01
     도구: Midjourney, Kling AI, Premiere Pro, After Effects, rekordbox
   description: |
-    울산 기반 서브컬처 브랜드 RUDIMENT가 울산의 정체성인 '산업도시'를 담아 로컬 언더그라운드 문화를 넓혀 가는 프로젝트입니다. 부산 클럽 Moment와 협업해 울산과 부산을 잇는 새로운 문화적 시너지를 만듭니다.
+    Industrial City는 울산 기반 서브컬처 크루 RUDIMENT의 파티 시리즈입니다. 조선소, 정유 공장, 공단으로 대표되는 울산의 '산업도시' 이미지를 AI 비주얼과 DJ 셋으로 다시 그립니다. 2024년 11월부터 2025년 1월까지 서울 SCR과 부산 클럽 모먼트에서 열었습니다.
 
-    'Industrial City' 시리즈는 AI 비주얼 아트와 DJ를 결합해 울산의 산업 이미지를 재해석하는 파티입니다. vol.3에서는 'Neo-Ulsan'을 주제로 Moment의 VJ들과 여러 하위 주제를 옴니버스로 엮는 AI 비주얼라이저가 협업해, 산업의 요소가 현대 예술로 바뀌는 순간을 공간 안에서 경험하게 했습니다.
-
-    이 프로젝트로 지역 예술 커뮤니티의 성장을 돕고, 산업도시에서도 언더그라운드 문화가 꽃필 수 있음을 보여 줍니다.
+    비주얼 디렉터로 디제이 뒤 화면에 흐르는 비주얼을 만들고, DJ 중 한 명으로 공연했습니다.
