@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Placeholder from './Placeholder';
 
@@ -65,6 +65,19 @@ const ProjectCard = ({ project, dense = false, priority = false }) => {
     };
   }, [project.hoverColor, project.thumbnailSrc]);
 
+  // 설명이 카드에 다 안 들어갈 때만 아래쪽을 흐리게 (2026-12-01 — 전엔 늘 흐려서 다 들어가도 마지막 줄이 잘린 것처럼 보였음)
+  const summaryRef = useRef(null);
+  const [clipped, setClipped] = useState(false);
+  useEffect(() => {
+    const box = summaryRef.current;
+    if (!box) return undefined;
+    const check = () => setClipped(box.scrollHeight > box.clientHeight + 1);
+    const ro = new ResizeObserver(check);
+    ro.observe(box);
+    if (box.firstElementChild) ro.observe(box.firstElementChild); // 글꼴이 늦게 받아져 글 높이가 바뀔 때
+    return () => ro.disconnect();
+  }, [project.summary]);
+
   const style = fill
     ? { '--card-hover-fill': fill.bg, ...(fill.text ? { '--card-hover-text': fill.text } : {}) }
     : undefined;
@@ -97,7 +110,7 @@ const ProjectCard = ({ project, dense = false, priority = false }) => {
       </div>
       {project.summary && (
         <div className="card-hover-summary" aria-hidden="true">
-          <div className="card-hover-summary__content">
+          <div ref={summaryRef} className={clipped ? 'card-hover-summary__content is-clipped' : 'card-hover-summary__content'}>
             <p>{project.summary}</p>
           </div>
         </div>

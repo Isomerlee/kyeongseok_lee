@@ -28,15 +28,20 @@ const Gallery = ({ block, projectDir }) =>
     </div>
   );
 
+// natural: true (2026-12-01 U-BUS 포스터 실물 사진에 다운로드를 합침) → 16:9 칸 대신 사진 비율 그대로,
+// 마우스가 없어도 받을 수 있는 걸 알게 오른쪽 아래에 작은 "PDF" 표시
 const PaperCard = ({ item }) => {
   const { t } = useLang();
+  const natural = Boolean(item.natural && item.thumbnailSrc);
+  const ext = (item.file || '').split('.').pop().toUpperCase();
   return (
   <a href={item.url} download={item.file} style={{ display: 'block', textDecoration: 'none' }}>
     <div
-      className="placeholder-hero"
+      className={natural ? 'paper-card--natural' : 'placeholder-hero'}
       style={{
         ...videoBoxStyle,
-        marginBottom: '1rem',
+        ...(natural ? { display: 'block' } : {}),
+        marginBottom: natural ? 0 : '1rem',
         backgroundColor: 'var(--hover-bg)',
         border: '1px solid var(--border-color)',
         color: 'var(--text-color)',
@@ -57,8 +62,12 @@ const PaperCard = ({ item }) => {
           className="paper-thumb-img"
           loading="lazy"
           src={item.thumbnailSrc}
-          alt={`${item.label || 'File'} Thumbnail`}
-          style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
+          alt={`${item.label || item.file || 'File'} Thumbnail`}
+          style={
+            natural
+              ? { width: '100%', height: 'auto', display: 'block' }
+              : { width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }
+          }
         />
       ) : (
         <div style={{ padding: '2rem', textAlign: 'center', width: '100%' }}>
@@ -74,6 +83,14 @@ const PaperCard = ({ item }) => {
             </p>
           )}
         </div>
+      )}
+      {natural && (
+        <span className="paper-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M12 4v11M7 10l5 5 5-5M5 20h14" />
+          </svg>
+          {ext}
+        </span>
       )}
       <div
         className="download-overlay"
@@ -105,20 +122,24 @@ const PaperCard = ({ item }) => {
 };
 
 // single: 섹션 오른쪽 칸(side)에 넣을 때는 한 줄에 하나씩
+// label 이 없으면 카드 아래 이름 줄도 없음. caption 은 사진 설명처럼 왼쪽 작은 글씨 (2026-12-01)
 const Media = ({ block, title, single = false }) => (
-  <div style={single ? { ...gridStyle, gridTemplateColumns: 'minmax(0, 1fr)' } : gridStyle}>
-    {block.items.map((item, i) => (
-      <div key={i}>
-        {item.video ? (
-          <div className="placeholder-hero" style={{ ...videoBoxStyle, marginBottom: '1rem' }}>
-            <YouTube id={item.video} title={`${title} ${item.label || 'Video'}`} />
-          </div>
-        ) : (
-          <PaperCard item={item} />
-        )}
-        <p style={{ textAlign: 'center', margin: 0, fontWeight: '400' }}>{item.label}</p>
-      </div>
-    ))}
+  <div>
+    <div style={single ? { ...gridStyle, gridTemplateColumns: 'minmax(0, 1fr)' } : gridStyle}>
+      {block.items.map((item, i) => (
+        <div key={i}>
+          {item.video ? (
+            <div className="placeholder-hero" style={{ ...videoBoxStyle, marginBottom: '1rem' }}>
+              <YouTube id={item.video} title={`${title} ${item.label || 'Video'}`} />
+            </div>
+          ) : (
+            <PaperCard item={item} />
+          )}
+          {item.label && <p style={{ textAlign: 'center', margin: 0, fontWeight: '400' }}>{item.label}</p>}
+        </div>
+      ))}
+    </div>
+    {block.caption && <p className="block-caption">{block.caption}</p>}
   </div>
 );
 
@@ -158,7 +179,8 @@ const VideoGroups = ({ block, title }) =>
 // 글 섹션 (11/23, 케이스 스터디용): 위에 번호 · 제목, 아래 숫자 · 글 · 항목 · 인용 · 작은 메모 (한 칸)
 // aside: 바로 뒤 블록에 side: true 가 있으면 그 사진 · 카드를 글 오른쪽 칸에 작게 (2열, 11/25)
 // 섹션 제목 위 01 · 02 번호는 뺌 (11/29 Hallmark polish 54: 제목 위 작은 글은 눈썹처럼 읽힘)
-const Section = ({ block, aside = [] }) => (
+// below: side: left 인 블록은 왼쪽 글 아래에 작게 (2026-12-01 사용자 "포스터 다운로드를 왼쪽 열로")
+const Section = ({ block, aside = [], below = [] }) => (
   <div className={`project-section${aside.length > 0 ? ' project-section--aside' : ''}`}>
     <div className="project-section__head">
       <h2 className="project-section__title">{block.title}</h2>
@@ -193,6 +215,7 @@ const Section = ({ block, aside = [] }) => (
         </blockquote>
       )}
       {block.note && <p className="project-section__note">{block.note}</p>}
+      {below.length > 0 && <div className="project-section__below">{below}</div>}
     </div>
     {aside.length > 0 && <div className="project-section__aside">{aside}</div>}
   </div>
@@ -236,19 +259,25 @@ const ProjectBlocks = ({ project }) => {
   const sections = [];
 
   // side: true 인 사진 · 카드는 바로 앞 글 섹션의 오른쪽 칸으로 옮긴다 (연달아 여러 개면 위아래로)
+  // side: left 는 같은 섹션의 왼쪽 글 아래로 (2026-12-01)
   const attached = new Set();
   const asides = {};
+  const belows = {};
   project.blocks.forEach((block, i) => {
     if (block.type !== 'section') return;
-    const list = [];
+    const right = [];
+    const left = [];
     for (let j = i + 1; j < project.blocks.length && project.blocks[j].side; j += 1) {
       const b = project.blocks[j];
-      if (b.type === 'image') list.push(<SingleImage key={j} block={{ ...b, width: '' }} projectDir={project.dir} />);
-      else if (b.type === 'media') list.push(<Media key={j} block={b} title={project.title} single />);
+      let el;
+      if (b.type === 'image') el = <SingleImage key={j} block={{ ...b, width: '' }} projectDir={project.dir} />;
+      else if (b.type === 'media') el = <Media key={j} block={b} title={project.title} single />;
       else break;
+      (b.side === 'left' ? left : right).push(el);
       attached.add(j);
     }
-    asides[i] = list;
+    asides[i] = right;
+    belows[i] = left;
   });
 
   project.blocks.forEach((block, i) => {
@@ -258,7 +287,7 @@ const ProjectBlocks = ({ project }) => {
     let body;
     switch (block.type) {
       case 'section':
-        body = <Section block={block} aside={asides[i]} />;
+        body = <Section block={block} aside={asides[i]} below={belows[i]} />;
         break;
       case 'gallery':
         body = <Gallery block={block} projectDir={project.dir} />;

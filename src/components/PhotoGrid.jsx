@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useLang } from '../i18n';
+import { formatCount } from './photoCount';
 
 // 바둑판 사진 (grid 블록, 11/25 사용자 요청): 저화질 칸 사진을 촘촘히 붙이고, 누르면 화면 가득 크게 보기.
 // 크게 보기: ← → 키 · 양옆 버튼 · 밀어서 넘기기, Esc · 바깥 누르면 닫힘. 양옆 사진은 미리 받아 둔다.
@@ -89,9 +90,7 @@ const Lightbox = ({ images, index, onChange, onClose }) => {
           onLoad={(e) => e.currentTarget.classList.add('is-loaded')}
         />
       </div>
-      <div className="lightbox__count">
-        {index + 1} / {count}
-      </div>
+      <div className="lightbox__count">{formatCount(index, count)}</div>
       <button ref={closeRef} type="button" className="lightbox__btn lightbox__close" onClick={onClose} aria-label={t('closePhoto')}>
         <Icon d="M6 6l12 12M18 6L6 18" />
       </button>

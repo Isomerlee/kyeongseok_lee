@@ -181,18 +181,25 @@ blocks:
 
   - section: Outcome
     text: |
-      The design direction this study proposes is to present proactive interventions as nudges that can be declined and that show their reasons. The system takes over monitoring and recalculation, and the rider makes the decision. The study was written up as a poster for the 2026 KSDS Undergraduate Design Conference.
+      The design direction this study proposes is to present proactive interventions as nudges that can be declined and that show their reasons. The system takes over monitoring and recalculation, and the rider makes the decision. The study was presented as a poster at the 2026 KSDS Undergraduate Design Conference.
     note: "Limitations: an exploratory study of 7 and 3 riders in Ulsan, mostly in their 20s and recruited through convenience sampling. P5's trip could not be completed because of data errors, and the final design's usability was not evaluated, so the effect of proactive intervention remains open. Follow-up work should include older riders and other cities with similar conditions."
     ko:
       section: 결론
       text: |
-        이 연구가 제시하는 설계 방향은 이렇다. 선제적 개입은 거절할 수 있고 근거가 드러나는 제안(넛지)으로 두고, 지켜보기와 다시 계산하기는 시스템이, 판단은 이용자가 맡는다. 2026 한국디자인학회 대학생 디자인 학술발표대회 포스터로 정리했다.
+        이 연구가 제시하는 설계 방향은 이렇다. 선제적 개입은 거절할 수 있고 근거가 드러나는 제안(넛지)으로 두고, 지켜보기와 다시 계산하기는 시스템이, 판단은 이용자가 맡는다. 2026 한국디자인학회 대학생 디자인 학술발표대회에서 포스터로 발표했다.
       note: "한계: 편의 표집한 20대 중심의 인터뷰 7명, 파일럿 3명으로 울산 사례를 탐색한 결과이다. P5의 파일럿은 데이터 오류로 끝까지 이어지지 못했고 최종 디자인의 사용성은 평가하지 않아, 선제적 개입의 효과를 판단하기에는 부족하다. 고령층 등 다른 이용자층과, 울산과 조건이 비슷한 다른 도시를 포함한 후속 연구가 필요하다."
-  - side: true             # 포스터 다운로드 카드를 결론 글 오른쪽에 (11/25)
+  # 포스터 실물 사진 = 포스터 PDF 다운로드 카드 (2026-12-01 사용자 "포스터 실물 사진에 다운로드 버튼 합치자").
+  # 사진은 학회 전시 사진(2026-11-28 10:36 촬영, 원본 3_Website/source/design/u-bus/KakaoTalk_20261128_103718548.jpg, 포스터 · 이젤만 3:4로 자름).
+  # natural: true = 16:9로 자르지 않고 사진 비율 그대로 + 오른쪽 아래 "PDF" 표시. 전에 쓰던 썸네일 poster_thumb(포스터 첫 장)은 3_Website/source/design/u-bus/unused/로 옮김
+  - side: true
     media:
       - file: U-BUS_KSDS2026_Poster.pdf
-        thumbnail: poster_thumb   # images/poster_thumb (포스터 첫 장, 원본은 3_Website/source/design/u-bus/)
-        label: Poster
+        thumbnail: poster_exhibit
+        natural: true
+        label: ''
+    caption: Poster on display at the KSDS Undergraduate Design Conference, November 28, 2026
+    ko:
+      caption: 2026년 11월 28일, 한국디자인학회 대학생 디자인 학술발표대회 포스터 전시
 
 ko:
   summary: "배차간격 중앙값이 41분인 울산에서는 환승 하나를 놓치면 30분 넘게 기다려야 한다. 이동을 실시간으로 따라가며 조기 하차, 우회 경로, 근처 카페를 먼저 제안하는 교통 비서 웹앱을 만들었다. 7명 인터뷰와 3명 실사용 파일럿으로 에이전트가 언제, 어떻게 개입해야 하는지 찾았다."

@@ -50,6 +50,9 @@ const imagesOf = (id) =>
     .filter((path) => idFromPath(path) === id)
     .map((path) => ({ name: baseName(path), src: imageFiles[path] }));
 
+// side: true → 바로 위 글 섹션의 오른쪽 칸 (11/25), side: left → 같은 섹션 왼쪽 글 아래에 작게 (2026-12-01 U-BUS 포스터 카드)
+const sideOf = (block) => (block.side === 'left' ? 'left' : Boolean(block.side));
+
 // "final" → final1, final2, ... 순서대로
 const galleryImages = (images, prefix) =>
   images
@@ -97,8 +100,19 @@ const buildProject = (path, lang) => {
         note: block.note ? String(block.note).trim() : '',
       };
     }
+    // 넘기는 갤러리: gallery: final (final1, final2 …) 또는 gallery: [photo1, photo2] (images/ 안 사진 이름, 2026-12-01 리부트 남구)
     if (block.gallery) {
-      return { ...block, type: 'gallery', images: galleryImages(images, block.gallery) };
+      const names = Array.isArray(block.gallery) ? block.gallery.map(String) : null;
+      return {
+        ...block,
+        type: 'gallery',
+        images: names
+          ? names
+              .map((n) => images.find((i) => i.name === n))
+              .filter(Boolean)
+              .map((i) => ({ src: i.src, alt: i.name }))
+          : galleryImages(images, block.gallery),
+      };
     }
     // 사진 한 장을 원래 비율 그대로 (갤러리처럼 넘기지 않음)
     if (block.image) {
@@ -109,7 +123,7 @@ const buildProject = (path, lang) => {
         src: img?.src || null,
         caption: block.caption || '',
         width: block.width ? String(block.width) : '', // (선택) 폭 제한, 예: 36rem → 가운데 정렬
-        side: Boolean(block.side), // (선택) 바로 위 글 섹션의 오른쪽 칸에 작게 (11/25)
+        side: sideOf(block), // (선택) 바로 위 글 섹션의 오른쪽 칸에 작게 (11/25), left 면 글 아래 (2026-12-01)
       };
     }
     // 바둑판 사진: grid: event (images/event/ 폴더) 또는 grid: [photo1, photo2] (images/ 안 사진 이름)
@@ -132,7 +146,8 @@ const buildProject = (path, lang) => {
     if (block.media) {
       return {
         type: 'media',
-        side: Boolean(block.side),
+        side: sideOf(block),
+        caption: block.caption || '', // (선택) 카드 아래 설명 (2026-12-01)
         items: block.media.map((item) => ({
           ...item,
           url: item.file ? attachments[item.file] : undefined,

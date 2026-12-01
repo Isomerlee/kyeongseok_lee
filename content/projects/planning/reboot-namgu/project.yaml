@@ -136,9 +136,10 @@ blocks:
     caption: "Event poster at the venue: \"Voters sell, politicians buy!\" (design: NEWWAYS)"
     ko:
       caption: "행사장에 붙인 포스터: \"유권자가 팔고, 정치인이 산다!\" (디자인 뉴웨이즈)"
-  - grid: [slide_opening, slide_receipt, slide_yajang]
-    columns: 3
-    crop: false
+  # 2026-12-01 사용자 "리부트 남구도 다른 포폴처럼 갤러리 형태로" → 바둑판(grid) 세 묶음을 넘기는 갤러리로 바꿈.
+  # fit: contain = 세로 사진(3:4)도 잘리지 않게 16:9 칸 안에 전체 표시
+  - gallery: [slide_opening, slide_receipt, slide_yajang]
+    fit: contain
     caption: "Event slides: grand opening, how to write a policy receipt, policy yajang (visual design by NEWWAYS)"
     ko:
       caption: "당일 진행 슬라이드: 그랜드 오프닝, 정책 영수증 쓰는 법, 정책 야장 (디자인 뉴웨이즈)"
@@ -148,22 +149,13 @@ blocks:
   # 수평 맞춤 (2026-11-30 사용자 요청, 세로선 기울기로 잼, 돌린 뒤 3:4 그대로 가장자리 조금 자름):
   #   product_cards 시계 3.5° · hall 반시계 1.4° · aisle 반시계 0.75° · booth 반시계 0.6° · team_table 시계 0.5°. 나머지 5장은 0.2° 안팎이라 그대로
   # 고래밥 · 푸드코트 사진은 2026-11-30 사용자 "안 써도 될 듯"으로 뺌 (원본은 workshop/ 에 그대로)
-  - grid: [mart_booth, mart_product_cards]
-    columns: 2
-    crop: false
-    width: 40rem
-    caption: "On the day: the policy and NEWWAYS booths, and proposals displayed as product cards"
-    ko:
-      caption: "당일 모습: 정책 상품 부스와 뉴웨이즈 부스, 상품 카드로 진열한 정책"
   # 조별 정책 피칭 (2026-11-30 사용자 추가, 원본 workshop/KakaoTalk_20261130_142247646_02.jpg, 기울기 0°라 그대로).
-  # 위 리셉션 줄과 같은 폭 · 설명 가운데 · 누르면 크게가 되도록 image 대신 한 장짜리 grid
-  - grid: [mart_pitch]
-    columns: 1
-    crop: false
-    width: 40rem
-    caption: "A team pitching its policy proposals"
+  # 2026-12-01 리셉션 2장(전엔 2열 grid)과 피칭 1장(전엔 한 장짜리 grid)을 한 갤러리로 합침
+  - gallery: [mart_booth, mart_product_cards, mart_pitch]
+    fit: contain
+    caption: "On the day: the policy and NEWWAYS booths, proposals displayed as product cards, and a team pitching its policy proposals"
     ko:
-      caption: "조별 정책 피칭"
+      caption: "당일 모습: 정책 상품 부스와 뉴웨이즈 부스, 상품 카드로 진열한 정책, 조별 정책 피칭"
 
   - section: "Politics Mart: Space and operations"
     text: |
@@ -188,9 +180,8 @@ blocks:
           text: 오전 8시 40분 현수막 설치부터 저녁 8시 철수까지 이어지는 큐시트의 초안을 썼다. 당일에는 테이블 배치를 이끌고 무대 화면과 마이크를 세팅했다. 케이터링 업체는 정문에서 맞이했고, 음료 부스도 맡았다.
   # 배치도 이미지는 2026-11-29 사용자 "도면 같은 건 필요없을 듯"으로 뺌 (원본 3_Website/source/planning/reboot-namgu/layout/)
   # 당일 대강당 사진 (2026-11-30 임시, 위 리셉션 사진과 같은 출처)
-  - grid: [mart_hall, mart_aisle, mart_team_table, mart_stage_props, mart_program, mart_council_intro]
-    columns: 3
-    crop: false
+  - gallery: [mart_hall, mart_aisle, mart_team_table, mart_stage_props, mart_program, mart_council_intro]
+    fit: contain
     caption: "The auditorium on the day: team tables facing the stage, booths along the aisle, a team table, stage props, the program on screen, and the council members' introduction"
     ko:
       caption: "당일 대강당: 무대를 보는 조 테이블, 통로를 따라 놓인 부스, 조 테이블, 무대 소품, 화면에 띄운 진행 순서, 의원 소개"
