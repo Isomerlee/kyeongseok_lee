@@ -172,8 +172,8 @@ blocks:
         label: Premium-experience attributes where our design was preferred
       - value: 6.7 vs 2.1
         label: Average number of attributes each design was chosen for
-      - value: 29 / 36
-        label: Respondents who chose ours on more attributes (sign test, p < .001)
+      - value: 29 / 35
+        label: Respondents who chose ours on more attributes (of 35 complete responses; sign test, p < .001)
     text_after: |
       The compact design still did better on first-time ease and expected everyday use, and purchase intent did not differ significantly. The next step is to keep the richer display calm enough for daily cooking, and to test a working prototype in real kitchens.
     ko:
@@ -185,8 +185,8 @@ blocks:
           label: 우리 디자인을 더 많이 고른 프리미엄 경험 속성
         - value: 6.7 vs 2.1
           label: 각 디자인을 고른 속성 수 평균
-        - value: 29 / 36
-          label: 우리 디자인을 더 많은 속성에서 고른 응답자 (부호 검정, p < .001)
+        - value: 29 / 35
+          label: 우리 디자인을 더 많은 속성에서 고른 응답자 (속성 응답이 온전한 35명 기준, 부호 검정, p < .001)
       text_after: |
         다만 처음 쓰기 쉬운지와 매일 쓸 것 같은지는 작은 디스플레이 쪽이 앞섰고, 구매 의향은 유의미한 차이가 없었습니다. 다음 과제는 넓어진 화면을 매일 봐도 부담스럽지 않게 다듬고, 실제로 동작하는 시제품을 만들어 부엌에서 시험하는 일입니다.
   - media:
