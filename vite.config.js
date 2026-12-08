@@ -63,5 +63,7 @@ const excludeLocalOnly = () => {
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [excludeLocalOnly(), react()],
-  base: '/kyeongseok_lee/',
+  // 2026-12-08 개인 도메인 kyeongseoklee.com (Cloudflare) 연결로 '/kyeongseok_lee/' → '/'.
+  // 도메인은 public/CNAME. 옛 isomerlee.github.io/kyeongseok_lee 주소는 GitHub이 새 주소로 넘겨 줌
+  base: '/',
 })

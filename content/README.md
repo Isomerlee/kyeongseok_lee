@@ -25,7 +25,7 @@ content/
 ## 한국어 / 영어
 
 - 사이트 오른쪽 위 `EN / KO`로 전환. 고른 언어는 브라우저에 기억된다.
-- 한국어 링크 공유: 주소에 `?lang=ko` → `…/kyeongseok_lee/?lang=ko#/profile`
+- 한국어 링크 공유: 주소에 `?lang=ko` → `https://kyeongseoklee.com/?lang=ko#/profile`
 - 각 yaml(cv · project · category) 맨 아래 `ko:` 아래에 한국어 값을 쓴다. 영문과 **같은 이름**의 값을 한국어 화면에서 대신한다.
   `ko:`에 없는 값은 영문 그대로 나온다 (예: 갤러리 · 영상 구성은 한 번만 쓰면 됨).
 - CV의 `ko:`에는 `sections` 전체를 한국어로 다시 쓴다 (섹션 · 항목 순서도 여기서 따로 정해짐).
