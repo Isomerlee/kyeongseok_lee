@@ -21,10 +21,15 @@ meta:
 # 근거: 5차 Plan_상세기록.md 기획 의도, Final 1101-1107/매거진_홍보_요청.md, 정리 1109~/경석 개인 캡션.md
 # 2026-11-30 사용자 "나머지 플래닝 워크도 같은 방식으로" → 11/25 글을 그대로 살려 개요 → 기획 배경 → 행사 → 맡은 일로 나눔.
 #   참석 인원(울산 152명, 부산 150명 넘게)은 2026-11-23 사용자 확인값 (2_Portfolio/네이버_2027동계/지원서.md). 정산 · 예산 이야기는 넣지 않음
+# 2026-12-03 같은 날 사용자 "스폰서라고 보기가 좀 그래" → 본문에서 협찬 · sponsor 말을 빼고 "함께한 · 보탠 · Local Support"로 (공식 게시물 표현과 같게)
+# 2026-12-03 사용자 "몇 명 왔는지, 어떻게 흘러왔는지, 어느 브랜드가 무엇을 협찬했는지 더 자세히" → 준비 과정 · 함께한 브랜드 섹션 추가, 행사 섹션 늘림.
+#   근거: PROJ_With215/5차 (1026-1031)/Plan_상세기록.md (일정 · 기획서 · 답사 · 협찬), 2차) 0906/Proposal_FreiRoasters.md,
+#   Final 1101-1107/울산_CfA_경품.md · 울산_플리마켓_멤버.md · 울산_도어_시간표.md · 매거진_홍보_요청.md, Plan.md, 정리 1109~/공식_게시물_캡션.md · 경석 개인 캡션.md
+#   금액(대관료 · 지원금 · 페이)은 넣지 않음. 입장료 5,000원은 입장 방식이라 넣음
 description: |
-  USB was a one-day street culture event that brought the Seoul performance duo 215-SST (KIM HAN and BOJVCK) to Ulsan and Busan on November 7, 2026. Skaters, DJs, and people who love the culture from both cities came together, at a skatepark in Ulsan by day and a club in Busan by night.
+  USB was a one-day street culture event that brought the Seoul performance duo 215-SST (KIM HAN and BOJVCK) to Ulsan and Busan on November 7, 2026. It ran at a skatepark in Ulsan by day and a club in Busan by night, and drew 152 people in Ulsan and more than 150 in Busan.
 
-  I ran it as a personal project over a year, from planning and booking to the day itself, and played DJ sets in both cities. Many people in Ulsan, Busan, and across the country helped make it happen.
+  I ran it as a personal project over a year, from planning and booking to the day itself, and played DJ sets in both cities. Seven brands supported it with prizes, drinks, and poster design.
 
 # 썸네일 = 단체 사진 (2026-11-25 사용자 선택, 원본 3_Website/source/planning/usb/event/DSC_4870.jpg).
 # 옛 포스터 2장 합성 썸네일 원본은 source/planning/usb/unused/usb_thumbnail_posters.jpg
@@ -37,34 +42,111 @@ blocks:
     ko:
       section: 기획 배경
       text: |
-        서울에서는 스케이트 행사와 언더그라운드 파티가 꾸준히 열리지만 경상도에서는 드물다. 울산은 탈 만한 스팟이 거의 없고 실내 스케이트 파크도 한 곳뿐이다. 부산과 울산의 언더그라운드 DJ 씬도 점점 작아지고 있다. 스케이터와 DJ는 있어도 함께 모일 자리가 드물었다.
+        서울에서는 스케이트 행사와 언더그라운드 파티가 꾸준히 열리지만 경상도에서는 드뭅니다. 울산은 탈 만한 스팟이 거의 없고 실내 스케이트 파크도 한 곳뿐입니다. 부산과 울산의 언더그라운드 DJ 씬도 점점 작아지고 있습니다. 스케이터와 DJ는 있어도 함께 모일 자리가 드물었습니다.
 
-        울산에서 나고 자라며 늘 이 점이 아쉬웠다. 통영에서 우연히 만난 김한과 인연이 이어져, 215-SST가 울산에 가 보고 싶다고 했을 때부터 준비를 시작했다. 서울 팀이 내려오는 날을 계기로 두 도시의 로컬들이 직접 판을 채우고 함께 노는 하루를 만들고 싶었다.
+        울산에서 나고 자라며 늘 이 점이 아쉬웠습니다. 통영에서 우연히 만난 김한과 인연이 이어져, 215-SST가 울산에 가 보고 싶다고 했을 때부터 준비를 시작했습니다. 서울 팀이 내려오는 날을 계기로 두 도시의 로컬들이 직접 판을 채우고 함께 노는 하루를 만들고 싶었습니다.
+
+  - section: How it came together
+    points:
+      - title: "By July: proposals and venues"
+        text: "I wrote a separate proposal for each of 215-SST, Awesome Q Skatepark in Ulsan, and Clubnasub in Busan. Awesome Q let us use both basement floors and offered prizes, and Clubnasub agreed to back the night party."
+      - title: "August 25: site visit"
+        text: "I walked the skatepark with its floor plans and split the two floors: B2 for skating and the live set, B1 for resting and side events. Cash for Anything, where anyone who shows a trick wins a prize, was settled here."
+      - title: "September: brand support"
+        text: "I met the owner of Frei Roasters with the event deck and offered a booth on B1 and logo credits on the posters, social posts, and video in return for drinks for guests. SLOFE, a barbershop and tattoo studio in Ulsan, reached out first and took on the Ulsan poster design."
+      - title: "October: promotion"
+        text: "The Ulsan and Busan posters went up on the event account @usbkeepgoing on October 19 and 20, followed by a promo video with 215-SST. I spread the word in the Ulsan skaters' group chat, on the skateboard community Daily Grind, and in club group chats, and printed 100 more A4 posters to hand out."
+      - title: "The week of the event"
+        text: "BOJVCK got injured and KIM HAN's drum broke just before the day, and the event nearly fell through. It still went ahead on schedule."
+    ko:
+      section: 준비 과정
+      points:
+        - title: "7월까지: 기획서와 공간"
+          text: "215-SST, 울산 어썸큐 스케이트 파크, 부산 클럽 나수브에 기획서를 각각 따로 써서 보냈습니다. 어썸큐는 지하 1, 2층을 모두 쓰게 해 주고 경품도 내놓기로 했습니다. 나수브는 밤 파티를 지원하기로 했습니다."
+        - title: "8월 25일: 현장 답사"
+          text: "어썸큐 도면을 들고 공간을 둘러보며 층을 나눴습니다. 지하 2층은 스케이팅과 공연, 지하 1층은 쉬면서 노는 공간으로 정했습니다. 누구든 트릭을 보여 주면 경품을 주는 'Cash for Anything'도 이때 정했습니다."
+        - title: "9월: 함께할 브랜드"
+          text: "프라이 로스터스 대표를 만나 행사 자료를 보여 줬습니다. 지하 1층 부스 자리와 포스터, SNS, 영상 크레딧의 로고 노출을 제안했고, 입장객에게 줄 음료를 맡아 주기로 했습니다. 울산의 바버샵 겸 타투샵 슬로프는 먼저 연락해 와 울산 포스터 디자인을 맡았습니다."
+        - title: "10월: 홍보"
+          text: "10월 19일과 20일, 행사 계정 @usbkeepgoing에 울산과 부산 포스터를 공개했습니다. 이어서 215-SST와 함께 홍보 영상을 올렸습니다. 울산 스케이터 단톡방과 스케이트보드 커뮤니티 데일리 그라인드, 동아리 단톡방에도 행사를 알렸습니다. 포스터는 A4로 100장을 더 뽑아 나눠 줬습니다."
+        - title: "행사 직전"
+          text: "보잭이 다치고 김한의 북이 고장 나 행사를 못 할 뻔했습니다. 그래도 일정대로 열었습니다."
 
   - section: The event
     points:
+      - title: Entry
+        text: "Skaters who brought a board got in free, and everyone else paid 5,000 won. At the door, guests got a hand stamp and a free-drink coupon for Frei Roasters coffee or a sparkling drink on B1, and as many drinks went out as there were guests. Five people took turns at the door."
       - title: "Ulsan Skateboard Basement, 1 to 5 p.m."
-        text: "The afternoon event took over both basement floors of Awesome Q Skatepark. Skaters got in free, and local skaters built a new box for the day. On B2, free skating to DJ sets led into \"Cash for Anything,\" where anyone could step up, show a trick, and win a prize on the spot, and the afternoon closed with a live set from 215-SST. B1 became a chill zone for drinks, T-shirt and deck tagging, and sticker bombing, with a flea market alongside."
+        text: "On B2, local skaters built a new box for the day. From 1 to 3 p.m. people skated freely to DJ sets by YVNGVASH and DC MINI. From 3 to 4 p.m. JUNGSUNGTAXI hosted Cash for Anything, handing out prizes from local brands on the spot to anyone who showed a trick. The last hour was a live set from 215-SST."
+      # 플리마켓 판매 수는 넣지 않음, 결제 대행 · 가격 공지 문단도 뺌 (2026-12-03 사용자 "2개밖에 안 팔려서 넣는 거 좀 그렇고")
+      - title: "B1: chill zone and flea market"
+        text: "B1 was a chill zone where guests could tag T-shirts and decks or stick stickers over a drink, with a guestbook made from scrap plywood. Five local skaters also brought caps and clothes they no longer used to a small flea market."
       - title: "Underground Scene Burrowing, 10 p.m. to 4 a.m."
-        text: At night the party moved to Clubnasub in Busan. Six local DJs from Ulsan, Busan, and Gyeongnam shared the bill with 215-SST, and two more DJs played at Panoroom, the bar on the first floor of the same building.
+        text: "At night the party moved to Clubnasub in Busan. Six local DJs from Ulsan, Busan, and Gyeongnam and 215-SST played one-hour sets through the night, and two more DJs played at Panoroom, the bar on the first floor of the same building. Guests who signed up through the guest link got in free until 11 p.m."
       - title: Turnout
-        text: 152 people came in Ulsan, and more than 150 in Busan.
+        # 스케이터 비율: 울산 입장료 은행 입금 (사용자 기억 165,000원, 정리 파일엔 163,000원, 플리마켓 돈 아님 — 2026-12-03 사용자 확인) ÷ 5,000원 = 33명이 보드 없이 입장 → 152 − 33 = 119명, 약 78%. 부산 인원은 클럽 집계 (같은 날 사용자)
+        text: "152 people came in Ulsan. 33 of them paid at the door without a board, and the other 119, about 78 percent, were skaters who brought their own. In Busan, the club counted more than 150."
     ko:
       section: 행사
       points:
+        - title: 입장
+          text: "보드를 들고 오면 무료, 보드 없이 오면 5,000원을 받았습니다. 입구에서는 손등에 도장을 찍고 프리 드링크 쿠폰을 한 장씩 나눠 줬습니다. 쿠폰은 지하 1층에서 프라이 로스터스 커피나 스파클링 음료로 바꿀 수 있었고, 음료는 입장객 수만큼 나갔습니다. 입구는 다섯 명이 돌아가며 맡았습니다."
         - title: "Ulsan Skateboard Basement, 13:00–17:00"
-          text: "낮 행사는 어썸큐 스케이트 파크 지하 1, 2층 전체에서 열었다. 스케이터는 무료로 들어올 수 있게 했고, 로컬 스케이터들은 이날을 위해 새 박스를 직접 만들었다. 지하 2층에서는 DJ 음악 속에서 자유롭게 타다가, 누구든 나와 트릭을 보여 주면 그 자리에서 경품을 주는 'Cash for Anything'을 열었다. 마지막은 215-SST의 라이브였다. 지하 1층은 음료를 마시며 티셔츠와 데크에 태깅하고 스티커를 붙이는 쉼터로 꾸몄고, 플리마켓도 함께 열었다."
+          text: "지하 2층에는 로컬 스케이터들이 이날을 위해 새 박스를 직접 만들었습니다. 13시부터 15시까지는 YVNGVASH와 DC MINI의 음악에 맞춰 자유롭게 탔습니다. 15시부터는 JUNGSUNGTAXI의 진행으로 'Cash for Anything'을 열어, 트릭을 보여 준 사람에게 브랜드들이 보탠 경품을 그 자리에서 줬습니다. 마지막 한 시간은 215-SST의 라이브였습니다."
+        - title: "지하 1층: 쉼터와 플리마켓"
+          text: "지하 1층은 쉼터로 꾸몄습니다. 음료를 마시며 티셔츠와 데크에 태깅하거나 스티커를 붙일 수 있었고, 버려진 합판으로 만든 방명록도 두었습니다. 로컬 스케이터 5명이 안 쓰는 모자와 옷을 내놓은 작은 플리마켓도 열었습니다."
         - title: "Underground Scene Burrowing, 22:00–04:00"
-          text: 밤에는 부산 클럽 나수브로 자리를 옮겼다. 울산, 부산, 경남에서 활동하는 로컬 DJ 6명이 215-SST와 함께 무대에 섰고, 같은 건물 1층 바 파노룸에서도 DJ 2명이 음악을 틀었다.
+          text: "밤에는 부산 클럽 나수브로 자리를 옮겼습니다. 울산, 부산, 경남에서 활동하는 로컬 DJ 6명과 215-SST가 한 시간씩 무대를 이어 갔습니다. 같은 건물 1층 바 파노룸에서도 DJ 2명이 음악을 틀었습니다. 게스트 링크로 신청한 사람은 23시까지 무료로 들어왔습니다."
         - title: 모인 사람
-          text: 울산에 152명, 부산에 150명 넘게 왔다.
+          text: "울산에는 152명이 왔습니다. 그중 보드 없이 입장료를 내고 들어온 사람은 33명이었고, 나머지 119명(약 78%)은 보드를 들고 온 스케이터였습니다. 부산에는 클럽 집계로 150명 넘게 왔습니다."
+
+  - section: Local support
+    # 연결 경위 (2026-12-03 사용자): 슬로프는 먼저 연락해 옴, 부머샵 · 배드큑 · 스테이블은 행사 게시물을 보고 후원
+    text: "Seven brands came on board, each giving prizes, drinks, or poster design. Four of them reached out to us first after hearing about the event."
+    points:
+      - title: Awesome Q Skatepark
+        text: Let us use both basement floors for the day and gave a deck and a wheel set as Cash for Anything prizes.
+      - title: Frei Roasters
+        text: Provided the coffee and sparkling drinks behind the free-drink coupons.
+      - title: SLOFE
+        text: A barbershop and tattoo studio in Ulsan that reached out first. Designed the Ulsan poster and gave four barbershop vouchers as prizes.
+      - title: RUDIMENT
+        text: Gave six T-shirts as prizes. We had run the Hururuk Party together in 2025.
+      - title: Stable Skateboards
+        text: Offered support after seeing our posts, and gave four wheel sets and two hoodies as prizes.
+      - title: Boomer Shop
+        text: Offered support after seeing our posts, and gave 15 to 20 T-shirts as prizes.
+      - title: Badcuke
+        text: Offered support after seeing our posts, and gave T-shirts as prizes.
+    text_after: "215-SST also donated three T-shirts of their own. After the event, every brand was tagged under Local Support in the official recap post."
+    ko:
+      section: 함께한 브랜드
+      text: "브랜드 7곳이 모두 함께했습니다. 경품과 음료, 포스터 디자인을 현물로 보탰고, 그중 4곳은 행사 소식을 보고 먼저 연락해 왔습니다."
+      points:
+        - title: 어썸큐 스케이트 파크
+          text: 지하 1, 2층을 하루 동안 모두 쓰게 해 줬고, Cash for Anything 경품으로 덱 1개와 휠 세트 1개를 내놓았습니다.
+        - title: 프라이 로스터스
+          text: 프리 드링크 쿠폰으로 나눠 준 커피와 스파클링 음료를 맡았습니다.
+        - title: 슬로프 (SLOFE)
+          text: 울산의 바버샵 겸 타투샵으로, 먼저 연락해 왔습니다. 울산 포스터를 디자인했고, 경품으로 바버샵 이용권 4장을 냈습니다.
+        - title: 루디먼트 (RUDIMENT)
+          text: 경품으로 반팔 티셔츠 6장을 냈습니다. 2025년 후루룩 파티를 함께 연 팀입니다.
+        - title: 스테이블 스케이트보드
+          text: 행사 게시물을 보고 후원을 제안해 왔습니다. 경품으로 휠 4세트와 후드티 2장을 냈습니다.
+        - title: 부머샵
+          text: 행사 게시물을 보고 후원을 제안해 왔습니다. 경품으로 티셔츠 15–20장을 냈습니다.
+        - title: 배드큑
+          text: 행사 게시물을 보고 후원을 제안해 왔습니다. 경품으로 티셔츠를 냈습니다.
+      text_after: "215-SST도 티셔츠 3장을 따로 내놓았습니다. 행사가 끝난 뒤 공식 게시물에 함께한 브랜드를 모두 'Local Support'로 태그했습니다."
 
   - section: My role
     points:
       - title: Planning and booking
-        text: I planned the event over a year and booked 215-SST and the DJs for both cities.
+        text: I planned the event over a year, wrote a separate proposal for each venue and for 215-SST, and booked 215-SST and the DJs for both cities.
+      - title: Local brands
+        text: I worked out with seven brands what each would bring, and gathered the prizes for Cash for Anything.
       - title: Venues and operations
-        text: I rented the skatepark and the club, prepared the equipment, and ran both sites on the day.
+        text: I rented the skatepark and the club, prepared the equipment, and set up the door shifts. On the day I ran both sites.
       - title: Posters and promotion
         text: I directed the two posters, designing the Busan one myself, and handled the promotion.
       - title: DJ
@@ -73,13 +155,15 @@ blocks:
       section: 맡은 일
       points:
         - title: 기획과 섭외
-          text: 1년 동안 행사를 기획하고, 215-SST와 두 도시의 DJ를 섭외했다.
+          text: 1년 동안 행사를 기획했습니다. 공간 두 곳과 215-SST에 기획서를 따로 써서 보냈고, 215-SST와 두 도시의 DJ를 섭외했습니다.
+        - title: 로컬 브랜드
+          text: 브랜드 7곳과 무엇을 보탤지 정하고, Cash for Anything에 쓸 경품을 모았습니다.
         - title: 공간과 운영
-          text: 스케이트 파크와 클럽을 대관하고 장비를 준비했으며, 당일 두 곳의 현장을 운영했다.
+          text: 스케이트 파크와 클럽을 빌리고 장비를 준비했습니다. 입구 교대표를 짰고, 당일 두 곳의 현장을 운영했습니다.
         - title: 포스터와 홍보
-          text: 포스터 두 장의 방향을 잡고, 그중 부산 포스터는 직접 디자인했다. 홍보도 맡았다.
+          text: 포스터 두 장의 방향을 잡고, 그중 부산 포스터는 직접 디자인했습니다. 홍보도 맡았습니다.
         - title: DJ
-          text: 울산과 부산 두 곳에서 모두 DJ로 공연했다.
+          text: 울산과 부산 두 곳에서 모두 DJ로 공연했습니다.
 
   - grid: [photo1, photo2]   # 울산 · 부산 포스터 2장 나란히 (11/25, 넘기는 갤러리에서 바꿈), 누르면 크게
     columns: 2
@@ -104,7 +188,7 @@ ko:
   tags: [로컬 이벤트]
   title: USB
   subtitle: 215-SST 초청 울산, 부산 스트릿 컬처 프로젝트
-  summary: "서울 퍼포먼스 팀 215-SST를 초청해 하루 동안 울산 스케이트 파크와 부산 클럽에서 연 스트릿 컬처 행사이다. 1년 동안 혼자 기획하며 아티스트와 공간을 섭외했다. 포스터와 홍보, 현장 운영을 맡았고, 두 도시에서 DJ로도 공연했다."
+  summary: "서울 퍼포먼스 팀 215-SST를 초청해 하루 동안 울산 스케이트 파크와 부산 클럽에서 연 스트릿 컬처 행사입니다. 1년 동안 혼자 기획하며 아티스트와 공간을 섭외했습니다. 포스터와 홍보, 현장 운영을 맡았고, 두 도시에서 DJ로도 공연했습니다."
   meta:
     유형: 로컬 이벤트
     역할: 총괄 디렉터, DJ
@@ -112,6 +196,6 @@ ko:
     기간: 2026.11
     장소: 어썸큐 스케이트 파크 (울산), 클럽 나수브, 파노룸 (부산)
   description: |
-    USB는 서울의 퍼포먼스 팀 215-SST(김한, BOJVCK)를 초청해 2026년 11월 7일 하루 동안 울산과 부산에서 연 스트릿 컬처 행사이다. 낮에는 울산의 스케이트 파크에서, 밤에는 부산의 클럽에서 두 도시의 스케이터와 DJ, 스트릿 컬처를 좋아하는 사람들이 함께 모였다.
+    USB는 서울의 퍼포먼스 팀 215-SST(김한, BOJVCK)를 초청해 2026년 11월 7일 하루 동안 울산과 부산에서 연 스트릿 컬처 행사입니다. 낮에는 울산의 스케이트 파크에서, 밤에는 부산의 클럽에서 열었고, 울산에 152명, 부산에 150명 넘게 왔습니다.
 
-    개인 프로젝트로 1년 동안 기획부터 섭외, 당일 운영까지 맡았고, 두 도시 모두에서 DJ로 공연했다. 울산과 부산, 그리고 전국의 많은 사람이 도와준 덕분에 열 수 있었다.
+    개인 프로젝트로 1년 동안 기획부터 섭외, 당일 운영까지 맡았고, 두 도시 모두에서 DJ로 공연했습니다. 브랜드 7곳이 경품과 음료, 포스터 디자인으로 힘을 보탰습니다.

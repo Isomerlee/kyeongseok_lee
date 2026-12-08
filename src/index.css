@@ -1321,6 +1321,22 @@ html.is-landing main {
   letter-spacing: -0.05em;
 }
 
+/* 소개 한 줄 (12/8): 흐르는 줄 위, 가운데. 이름 대신 하는 일을 먼저 보여 줌 (이름은 상단 바에 있음) */
+.landing-intro {
+  flex: none;
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  font-size: clamp(0.9rem, 1.1vw, 1.0625rem);
+  line-height: 1.6;
+  color: var(--secondary-text);
+}
+
+.landing-intro-line {
+  display: block;
+  text-wrap: balance;
+}
+
 .landing-row {
   --landing-gap: clamp(0.5rem, 1.4vh, 1rem);
   flex: none;

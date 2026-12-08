@@ -5,7 +5,7 @@ phone: +82 10-7259-3050
 instagram: https://www.instagram.com/isomerlee/
 linkedin: https://www.linkedin.com/in/kyeongseok-lee-84745b369/
 # CV PDF 다운로드 버튼 (public/ 안 파일). 한국어 2쪽 CV, Figma Portfolio-2027 `cv` 페이지에서 내보냄 (2026-11-23)
-#   원본: 98_Source/Personal/KyeongseokLee_CV.pdf — CV를 고치면 두 곳 모두 바꾼다
+#   원본: 98_Source/Personal/KyeongseokLee_CV.pdf — CV를 고치면 두 곳 모두 바꾼다 (2026-12-08 cv_1208.pdf 로 바꿈)
 cv_pdf: KyeongseokLee_CV.pdf
 # portfolio_pdf: 포트폴리오 PDF 다운로드 버튼 (public/ 안 파일 이름). 2026-11-23 사용자 요청으로 뺌 —
 #   옛 PDF(2026-07, 대학원용)라서. 원본은 98_Source/Portfolio_PDF/. 다시 넣으려면 public/에 파일을 두고 이 줄을 살린다
@@ -36,6 +36,10 @@ sections:
 
   - title: Awards
     items:
+      # 2026-12-03 사용자: AICP 성과발표회 우수상 (Straight Bow 팀, 이경호 교수 연구실, 시상식 2026-12-09). 근거: Pioneers 교육혁신팀 안내 메일, PROJ_AICP
+      - title: 2026 UNIST AI Challengers Program (AICP)
+        date: '2026'
+        role: Excellence Award (5-member team, feedback design for beginner violin practice)
       - title: 2024 Defense Open Data Application Competition
         date: '2024'
         role: Excellence Award in Idea Planning (2nd Place)
@@ -89,7 +93,7 @@ ko:
   phone: 010-7259-3050
   sections:
     - title: 소개
-      text: 사용자 리서치부터 서비스 기획, 바이브 코딩으로 만든 프로토타입의 현장 테스트까지 해 왔다. 지역에서는 공연과 행사를 기획하고 운영한다.
+      text: 사용자 리서치부터 서비스 기획, 바이브 코딩으로 만든 프로토타입의 현장 테스트까지 해 왔습니다. 지역에서는 공연과 행사를 기획하고 운영합니다.
 
     - title: 학력
       items:
@@ -99,7 +103,7 @@ ko:
 
     - title: 경력
       items:
-        - title: 뉴웨이즈 – 리부트 남구 프로젝트, 울산
+        - title: NEWWAYS – 리부트 남구 프로젝트, 울산
           date: 2026.09 – 현재
           role: 파트너 PM
         - title: Expressive Computing Lab, UNIST
@@ -107,10 +111,13 @@ ko:
           role: 학부 연구 인턴
         - title: OND Lab, UNIST
           date: 2022.03 – 2022.12
-          role: 학부연구생
+          role: 학부 연구원
 
     - title: 수상
       items:
+        - title: 2026 UNIST 인공지능 챌린저스 프로그램 (AICP)
+          date: '2026'
+          role: 우수상 (5인 팀, 바이올린 연습 피드백 연구)
         - title: 2024 국방 공공데이터 활용 경진대회
           date: '2024'
           role: 아이디어 기획 부문 우수상 (2위)
