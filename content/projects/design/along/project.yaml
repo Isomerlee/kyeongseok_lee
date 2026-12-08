@@ -1,0 +1,340 @@
+title: Along
+subtitle: Your Personal Transit Guide
+year: 2026
+date: '2026-12'      # 정렬용 (전시 끝나는 달)
+start: '2026-09'
+ongoing: true        # 졸업전시(12/11–12/17) 끝나면 이 줄 지우기
+tags: [Course Project]   # 2026-11-26 사용자: 그냥 수업 프로젝트라고만
+order: 2             # 목록은 끝난 달(date) 순이라 order 는 같은 달일 때만 씀 (2026-11-26)
+follows: u-bus       # U-BUS의 후속 연구 → All Work 연표에서 두 사진을 점선으로 이음 (2026-11-26 사용자 요청)
+hero_text: Main Project Image
+# 썸네일 = images/along_thumbnail.* (PSSD Figma `썸네일` 페이지 788:2, 사용자가 넣음)
+# 카드에 마우스를 올리면 뜨는 설명
+summary: "Taking the bus to several places a day means checking arrival times and recalculating all day. Along is a unit worn on the ear that uses your plans and live bus data to tell you when to leave, which bus to take and where to get off. I did the research, the unit and app design, and a working prototype."
+
+meta:
+  Type: Course Project
+  Role: Research, product and app design, working prototype
+  # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명
+  Team: "Personal project"
+  Period: Sep 2026 - Present   # 2026-11-30 사용자: 9/1부터 진행 중 (전시는 12/17까지), 아직 끝나지 않아 Present
+  Tools: Figma, Rhino, Vizcom, Gemini, Claude Code   # 도구 칸엔 툴만 (2026-11-29 사용자). Vizcom은 2026-12-07 추가 (콘셉트 이미지 · 하루 장면 사진)
+  Advisor: Prof. James Andrew Self, UNIST
+  Exhibition: SIGHT, UNIST Design Graduation Show, Dec 11–17, 2026
+
+# 2026-12-07 다시 짬 (사용자 "PSSD 폴더 읽고 디벨롭, 컨셉보드랑 태블릿 UI 참조" + "옛날 사진 다 날리면 됨"):
+#   순서 = 태블릿 작업 기록 페이지 PROJ_PSSD/03_product-design/prototype/test-rig/web/process.html (01–09장)
+#   그림 = Figma PSSD `Concept Board  fin` (1장 985:3 정류장 사진 · See / Plan / Talk 타일, 2장 985:349 하루 여섯 장면),
+#          태블릿 process.html 의 시스템 도식(#sysmap) · 작동 도식(#flowc) 영어 · 한국어 캡처
+#   사실 = 08_Final Work/00_text-and-colours.md, 07_public_info/13_exhibit_personal-info_261125.md
+#   캡션에 "콘셉트 이미지 · Vizcom 생성 · 생성 이미지 · 콘셉트 보드" 같은 출처 말 쓰지 않음 (2026-12-08 사용자 "굳이 할 필요 없다")
+#   원본 = PROJ_Career/3_Website/source/design/along/ (board · photos · app · process · models, 옛 사진은 unused/)
+# 2026-12-08 점검 (사용자 "Along 내용부터 점검, 디벨롭한 것 기반으로"): 사실은 Chronicle 논문 판
+#   PROJ_PSSD/08_Final Work/08_chronicle/chronicle_en.html · chronicle_ko.html 에 맞춤 →
+#   조사는 U-BUS 연구(8–10월)라고 밝힘, 발견 → 기능 4개는 Chronicle 표 6대로, 대답 시간은 12/4 유료 AI 뒤 1.5–2.9초,
+#   조사 옆 사진은 U-BUS 페이지 pilot1과 같은 사진이라 다른 파일럿 사진(pilot_ubus = 작업 기록 02)으로,
+#   과정 사진 번호 = PSSD 작업 기록 gallery 번호 (11 · 12 = 12/4 카메라 모듈 새로), 모델 버전 줄 그림(models_*) 새로
+# 2026-12-08 밤 (사용자 "앱은 무조건 목업 씌워서" + "AI가 쓴 것 같은 어색한 표현 다 정리, 예: '여기는 늘 UNIST' →
+#   'GPS가 없어서 출발 지점을 UNIST로 고정했다'"): 앱 화면 8장 → PSSD 08_Final Work/03_app/mockups 검은 iPhone 목업
+#   4 x 2 한 장(app_mockups_en / _ko, 라벨 한/영, 원본 source/.../app/mockups/), 한/영 글 전체를 사람이 한 일 · 사실 위주로 다시 씀
+#   (기기를 사람처럼 쓰는 문장, 꾸미는 문장 뺌), 섹션 이름도 배경 · 조사 · 발견과 기능 · … · 시험 결과 · 개발 과정, 한국어 부제는 리플렛대로 "개인용 이동 비서"
+description: |
+  Along is a personal transit assistant for people who take the bus to several places a day. A screen-free unit worn on the ear uses your plans and live bus data to tell you when to leave, which bus to take and where to get off.
+
+  At the stop, the unit's camera checks for your bus. On the bus, its microphone listens to the stop announcements. If you miss a bus, it suggests another one that still gets you to your next plan, and you answer by tapping the touch plate. I designed the unit, the app and the server system that connects them, and built a working prototype that reads bus numbers and answers spoken questions.
+
+blocks:
+  - image: hero_bus-stop
+    caption: "At the stop, the unit's camera checks bus 1115"
+    ko:
+      caption: "정류장에서 유닛 카메라로 1115번 버스를 확인하는 장면"
+  - grid: [board_see, board_plan, board_talk]
+    columns: 3
+    crop: false
+    caption: "See, Plan, Talk"
+    ko:
+      caption: "보기(See), 계획(Plan), 말하기(Talk)"
+
+  - section: Background
+    text: |
+      In Seoul, missing a bus costs a few minutes: the next bus, another route or the subway is close by. Ulsan has no subway, so most trips in the city are by bus. Of the 201 routes with a published timetable, 72% run 30 minutes or more apart on weekdays, and a third run an hour or more apart. Map apps calculate a route once, when you search. If the bus is late or you miss it, you have to search again and make a new plan, and the next bus can pass in the meantime.
+
+      Along follows on from U-BUS, a phone-based transit assistant I built and tested in Ulsan and presented as a poster at KSDS 2026. At the first meeting of this course, the feedback was to take U-BUS into physical AI. After a personal newspaper printer and a clip-on transit card, I moved to a camera headset worn on the ear in early October. It started as CapTour, for visitors, and in mid-November I narrowed it to Along, for people in Ulsan who take the bus to several places a day.
+    ko:
+      section: 배경
+      text: |
+        서울에서는 버스를 한 대 놓쳐도 다음 차나 다른 노선, 지하철로 몇 분 안에 다시 갈 수 있습니다. 울산은 지하철이 없어 시내 이동 대부분을 버스로 합니다. 시간표가 공개된 201개 노선 중 72%는 평일 배차간격이 30분 이상이고, 3분의 1은 1시간 이상입니다. 지도 앱은 검색한 시점에 경로를 한 번 계산합니다. 버스가 늦거나 놓치면 사용자가 다시 검색해 새 계획을 세워야 하고, 그사이 다음 버스까지 놓치기도 합니다.
+
+        Along은 U-BUS의 후속 작업입니다. U-BUS는 울산에서 직접 만들고 시험한 휴대폰 교통 비서로, 한국디자인학회 대학생 디자인 학술발표대회에서 포스터로 발표했습니다. 이 수업의 첫 면담에서 U-BUS를 피지컬 AI로 확장해 보라는 피드백을 받았습니다. 개인 맞춤 신문 프린터와 클립형 교통카드를 거쳐, 10월 초 귀에 거는 카메라 헤드셋으로 방향을 잡았습니다. 처음에는 관광객용(CapTour)이었다가, 11월 중순 하루 여러 곳을 버스로 다니는 울산 사람을 위한 Along으로 좁혔습니다.
+
+  - section: Research
+    stats:
+      - value: 7 bus users
+        label: Interviewed for U-BUS, 3 in pilots on their own trips
+      - value: 41 min
+        label: Median gap between buses, weekday daytime, 201 routes
+      - value: 7 of 7
+        label: Rated transfer stress 7–9 out of 10
+      - value: 2 of 7
+        label: Thought they knew the way, still often missed their stop
+    text: |
+      In the U-BUS study before this course (Aug–Oct 2026), I interviewed seven bus users in Ulsan. Three of them then used the U-BUS prototype on their own trips while thinking aloud, and two to five days later we went over each trip with the screen recording. Participants named three burdens: checking whether a transfer still works, recalculating the route when a plan breaks, and second-guessing the choice afterwards. One said they take a slower direct bus on purpose to avoid all this.
+    quote_label: Design principle
+    quote: The system does the checking and calculating. The person decides.
+    ko:
+      section: 조사
+      stats:
+        - value: 7명
+          label: U-BUS 연구 인터뷰, 그중 3명은 실사용 파일럿
+        - value: 41분
+          label: 평일 낮 배차간격 중앙값, 201개 노선
+        - value: 7 / 7
+          label: 환승 스트레스 10점 중 7–9점
+        - value: 2 / 7
+          label: 길을 안다고 여겼지만 내릴 곳을 자주 놓침
+      text: |
+        이 수업 전에 진행한 U-BUS 연구(2026년 8–10월)에서 울산 버스 이용자 7명을 인터뷰했습니다. 그중 3명은 자신의 실제 이동 경로에서 U-BUS 프로토타입을 쓰며 생각을 소리 내어 말했고, 2–5일 뒤 녹화 화면을 보며 그 이동을 함께 되짚었습니다. 참여자들이 꼽은 부담은 세 가지였습니다. 환승이 되는지 계속 확인하는 일, 계획이 틀어지면 경로를 다시 계산하는 일, 선택한 뒤에도 후회하는 일입니다. 한 참여자는 이런 부담 때문에 더 느린 직행 버스를 일부러 탄다고 했습니다.
+      quote_label: 설계 원칙
+      quote: 확인과 계산은 시스템이 맡고, 결정은 사람이 합니다.
+  - image: pilot_ubus   # U-BUS 페이지 pilot1과 다른 사진 (2026-12-08, 같은 사진 두 번 안 쓰기)
+    side: true
+    caption: "U-BUS pilot: a participant uses the prototype on the bus"
+    ko:
+      caption: "U-BUS 실사용 파일럿: 버스 안에서 프로토타입을 쓰는 참여자"
+
+  - section: Findings and features
+    text: |
+      I set Along's features from the four findings of the U-BUS study. Spoken guidance works best when it is short, so I kept the features few.
+    points:
+      - title: "Transfers need constant checking → Along checks for you"
+        text: The seven people interviewed rated transfer stress 7–9 out of 10.
+      - title: "Mid-trip changes are hard to trust → It explains the change and asks first"
+        text: In a pilot, the route changed without asking. The participant checked it in another map app before following it, called it forceful, and wanted to choose from two to four options.
+      - title: "People who know the way still miss their stop → It always tells you where to get off"
+        text: 2 of 7 thought they knew the way but often went past their stop.
+      - title: "Long gaps mean a break → It works out the break and calls you back"
+        text: After missing a transfer, one participant had a meal during the 20–30 minute wait. Along takes the time to the next bus, subtracts the walk back to the stop, and tells you when to head out.
+    ko:
+      section: 발견과 기능
+      text: |
+        U-BUS 연구의 발견 네 가지에 맞춰 Along의 기능을 정했습니다. 귀로 듣는 안내는 짧을수록 좋아서 기능 수를 일부러 줄였습니다.
+      points:
+        - title: "환승이 되는지 계속 확인해야 한다 → Along이 대신 확인한다"
+          text: 인터뷰한 7명은 환승 스트레스를 10점 중 7–9점으로 답했습니다.
+        - title: "이동 중에 계획이 바뀌면 믿기 어렵다 → 바뀐 이유를 먼저 말하고, 바꾸기 전에 묻는다"
+          text: 실사용 파일럿에서 경로가 수락 없이 바뀌자, 한 참여자는 다른 지도 앱으로 확인한 뒤에야 따랐습니다. 이 참여자는 "강압적인 느낌"이었다며 선택지 2–4개 중에서 직접 고르고 싶다고 했습니다.
+        - title: "길을 안다고 여기는 사람도 내릴 곳을 놓친다 → 내릴 곳은 매번 알려 준다"
+          text: 7명 중 2명은 길을 안다고 생각했지만 내릴 정류장을 자주 지나쳤습니다.
+        - title: "기다리는 시간이 길면 쉬었다 간다 → 쉴 수 있는 시간을 계산해 제때 부른다"
+          text: 한 참여자는 환승을 놓친 뒤 20–30분을 기다리는 동안 식사를 했습니다. Along은 다음 버스까지 남은 시간에서 정류장으로 돌아가는 시간을 빼 머물 수 있는 시간을 계산하고, 출발할 때가 되면 알려 줍니다.
+
+  - section: The unit
+    text: |
+      The unit is worn on the right ear. Its camera faces forward, so it sees whatever direction you turn your head. Sound goes through bone conduction, which leaves the ear open to the bus, the card reader and the announcements. The unit speaks only when something changes, in one sentence. Because the sound comes from one ear, it can't signal left or right with sound, so it gives directions in words.
+    points:
+      - title: Camera
+        text: Faces where you look, and reads bus numbers at the stop.
+      - title: Microphone
+        text: Picks up the bus and the stop announcements.
+      - title: Touch plate
+        text: Tap for yes, hold for no. The matte finish makes it easy to find without looking.
+      - title: Bone conduction
+        text: Sends sound through a pad on the skin side, so the ear stays open.
+    ko:
+      section: 유닛
+      text: |
+        유닛은 오른쪽 귀에 겁니다. 카메라가 정면을 향해 있어 사용자가 고개를 돌린 방향을 비춥니다. 소리는 골전도로 전해 귀를 막지 않으므로, 버스 소리, 단말기 소리, 안내 방송을 그대로 들을 수 있습니다. 유닛은 상황이 바뀔 때만 한 문장으로 안내합니다. 한쪽 귀에서만 소리가 나서 소리로는 좌우를 알려 줄 수 없기 때문에, 방향은 말로 안내합니다.
+      points:
+        - title: 카메라
+          text: 사용자가 보는 방향을 비추고, 정류장에서 버스 번호를 읽습니다.
+        - title: 마이크
+          text: 버스 소리와 정류장 안내 방송을 듣습니다.
+        - title: 터치 판
+          text: 짧게 누르면 예, 길게 누르면 아니요입니다. 무광 마감이라 보지 않고도 손으로 찾을 수 있습니다.
+        - title: 골전도
+          text: 피부 쪽 패드로 소리를 전해 귀를 막지 않습니다.
+  - image: explode
+    side: true
+    caption: "Exploded view: camera, board, battery, bone-conduction driver, touch plate"
+    ko:
+      caption: "분해도: 카메라, 보드, 배터리, 골전도 진동자, 터치 판"
+
+  - section: Ear hook sizes
+    stats:
+      - value: 56 mm
+        label: Ear hook S
+      - value: 60 mm
+        label: Ear hook M
+      - value: 64 mm
+        label: Ear hook L
+    text: |
+      Size M is based on the average ear length of 631 Korean adults (about 65 mm). S and L are 7% smaller and larger. The hooks attach with magnets, one 3 mm × 1.5 mm magnet on each side, and a key stops the hook from turning.
+    ko:
+      section: 고리 크기 세 가지
+      stats:
+        - value: 56 mm
+          label: 고리 S
+        - value: 60 mm
+          label: 고리 M
+        - value: 64 mm
+          label: 고리 L
+      text: |
+        M 고리는 한국 성인 631명의 평균 귀 길이(약 65 mm)에 맞췄고, S와 L은 M보다 7%씩 작고 크게 만들었습니다. 고리는 자석으로 갈아 끼웁니다. 양쪽에 지름 3 mm, 두께 1.5 mm 자석을 하나씩 넣고, 고리가 돌지 않도록 턱을 두었습니다.
+  - image: hooks_tpu
+    side: true
+    caption: "Ear hooks S, M and L in white TPU, from an outside print shop"
+    ko:
+      caption: "출력 업체에서 받은 흰색 TPU 고리 S, M, L"
+
+  - section: The app
+    text: |
+      The unit gives short spoken guidance, and the app holds the details. You enter plans in the app and answer the unit's questions on the touch plate, and the plan updates. At the end of the day, the app shows a summary of your trips.
+    points:
+      - title: Colour
+        text: Black for buses, yellow for my places and plans, coral for anything off plan.
+      - title: Shapes
+        text: The number of shapes matches the real count, so two stops left means two circles. Time bars sit on a real time axis.
+      - title: Times
+        text: Every time is marked as live, estimated or timetable.
+    ko:
+      section: 앱
+      text: |
+        유닛은 음성으로 짧게 안내하고, 자세한 정보는 앱에서 봅니다. 일정은 앱에 입력하고, 유닛의 질문에 터치 판으로 답하면 계획이 바로 바뀝니다. 하루가 끝나면 앱에서 그날의 이동 요약을 볼 수 있습니다.
+      points:
+        - title: 색
+          text: 버스는 검정, 내 장소와 일정은 노랑, 계획에서 벗어난 부분은 코럴로 표시했습니다.
+        - title: 도형
+          text: 도형 수를 실제 개수와 맞췄습니다. 남은 정류장이 두 개면 원도 두 개입니다. 시간 막대는 실제 시간 축 위에 그렸습니다.
+        - title: 시각
+          text: 모든 시각에 실시간, 예상, 시간표 중 어디서 온 정보인지 표시했습니다.
+  - image: app_mockups_en   # 2026-12-08 사용자 "앱은 무조건 목업" → PSSD 검은 iPhone 목업 8장 4 x 2 (scratchpad make_app_mockups.py)
+    width: 52rem
+    caption: "The app's eight screens"
+    ko:
+      image: app_mockups_ko
+      caption: "앱 화면 8개"
+
+  - section: The system
+    text: |
+      Along's AI runs on a server. It takes in transit data from the city, what the unit sees and hears, and the plans you enter in the app. It sends one-sentence guidance to the unit, and routes and options to the app. I also planned a service that gives transit operators the number of users waiting at each stop.
+    ko:
+      section: 시스템
+      text: |
+        Along의 AI는 서버에서 돌아갑니다. 도시의 교통 데이터, 유닛이 보고 들은 정보, 사용자가 앱에 넣은 일정을 받아 처리합니다. 유닛에는 한 문장 안내를, 앱에는 경로와 선택지를 보냅니다. 교통 운영자에게 정류장마다 기다리는 사용자 수를 알려 주는 서비스도 구상했습니다.
+  - image: sysmap_en
+    caption: "System map: the app and the unit share one AI on the server"
+    ko:
+      image: sysmap_ko
+      caption: "시스템 구조: 앱과 유닛이 서버의 AI 하나를 함께 씁니다"
+
+  - section: A day scenario
+    text: |
+      The scenario follows one Friday: a 10:30 design studio at UNIST, a 13:00 dentist appointment in Samsan and an 18:00 part-time job in Seongnam-dong. The unit speaks only when something changes, and each scene uses different parts and data.
+    ko:
+      section: 하루 시나리오
+      text: |
+        시나리오는 금요일 하루입니다. 10:30 UNIST 디자인 스튜디오 수업, 13:00 삼산 치과, 18:00 성남동 아르바이트 일정이 있습니다. 유닛은 상황이 바뀔 때만 안내하고, 장면마다 쓰는 부품과 데이터가 다릅니다.
+  - grid: [day_0928, day_0947, day_1011, day_1221, day_1636, day_2105]
+    columns: 2
+    crop: false
+    caption: "Six scenes from the day: what the unit says, the data it uses, and the app"
+    ko:
+      caption: "하루의 여섯 장면: 유닛의 안내, 쓰는 데이터, 앱 화면"
+
+  - section: Working prototype
+    text: |
+      I built a working prototype to test the idea with real buses and real questions. It is separate from the product model, which shows the final form, and carries the electronics: a XIAO ESP32S3 Sense board with an OV3660 camera and microphone, a small LiPo battery, an antenna and a switch. It streams 640 × 480 video, 1600 × 1200 photos and 16 kHz audio over Wi-Fi to a laptop server.
+
+      On the server, YOLO finds buses in the video. When a bus appears in five frames in a row, Gemini reads the route number from a photo. Gemini also reads signs, listens to announcements and answers questions. Live data comes from TAGO bus arrivals, the U-BUS route engine and the Kakao place search API.
+
+      I made 17 versions of the working model. Version 5 moved the battery behind the ear for balance. After feedback on November 20 that it was heavy and kept falling off, I cut it from about 41 g (v11) to about 21 g (v13).
+    note: The final unit speaks through bone conduction. In this prototype the voice comes from the tablet or a speaker.
+    ko:
+      section: 작동 프로토타입
+      text: |
+        실제 버스와 질문으로 시험하기 위해 작동 프로토타입을 만들었습니다. 겉모습을 보여 주는 제품 모델과 따로, 전자 부품을 넣은 작동모델입니다. XIAO ESP32S3 Sense 보드(OV3660 카메라, 마이크), 소형 리튬폴리머 배터리, 안테나, 스위치를 넣었고, Wi-Fi로 640 × 480 영상, 1600 × 1200 사진, 16 kHz 음성을 노트북 서버에 보냅니다.
+
+        서버에서는 YOLO로 영상 속 버스를 찾고, 다섯 프레임 연속으로 버스가 잡히면 Gemini가 사진에서 노선 번호를 읽습니다. 표지판 읽기, 안내 방송 듣기, 질문 답변도 Gemini가 맡습니다. 실시간 정보는 TAGO 버스 도착 정보, U-BUS 경로 엔진, 카카오 장소 검색 API에서 가져옵니다.
+
+        작동모델은 버전 17까지 만들었습니다. 버전 5에서 배터리를 귀 뒤로 옮겨 무게 중심을 맞췄고, 11월 20일 "무겁고 잘 떨어진다"는 피드백을 받은 뒤 약 41 g(v11)에서 약 21 g(v13)으로 줄였습니다.
+      note: 완성 제품은 골전도로 안내하지만, 이 프로토타입에서는 태블릿이나 스피커로 소리를 냅니다.
+  - image: working_ear
+    side: true
+    caption: "Working model render: the electronics body on the ear"
+    ko:
+      caption: "작동모델 렌더: 전자 부품이 든 몸체를 귀에 건 모습"
+  - image: flowc_en
+    caption: "How it works. Black: unit and tablet, grey: laptop server, yellow: Gemini"
+    ko:
+      image: flowc_ko
+      caption: "작동 구조. 검정은 유닛과 태블릿, 회색은 노트북 서버, 노랑은 Gemini"
+  - image: models_working   # PSSD 09_Images/4_렌더/2_작동모델 w05–w17을 같은 축척으로 한 장에 (2026-12-08, scratchpad make_lineups.py, 원본 source/.../models/)
+    caption: "Working model versions 5–17, rendered at the same scale"
+    ko:
+      caption: "작동모델 버전 5–17, 같은 축척의 렌더"
+
+  - section: Test results
+    stats:
+      - value: 2.3 s
+        label: To find bus 1115 in a photo and read the number
+      - value: 0.4 → 13 fps
+        label: Video, after seating the antenna and using a laptop hotspot
+      - value: 1.5–2.9 s
+        label: To answer, on the paid AI tier from Dec 4 (5–30 s before)
+    text: |
+      I tested it at school and at home by talking to it. Shown a photo of bus 1115 on a phone screen, it found the bus and read the number in 2.3 seconds. Asked "Is there a pharmacy nearby?", it found one 289 m away. Asked how to get from UNIST to Gonguptap, it gave a 45-minute route: bus 1115, then a change to the 1703 at Cheonsang. In English, "How do I get to Ulsan University from here?" returned the 743, 40 minutes.
+
+      There were problems along the way. At first it made up an answer when asked about the weather, so I changed it to say it can't check. On the school Wi-Fi, a loose antenna held the video to 0.4 frames a second. Seated properly it reached 5, and 13 on a laptop hotspot. The free AI tier took 5–30 seconds to answer, close to a minute at busy times, so I moved to the paid tier on December 4. After that it answered in 1.5–2.9 seconds in English and Korean, live transit questions included. The unit has no GPS, so I fixed the starting point to UNIST.
+    ko:
+      section: 시험 결과
+      stats:
+        - value: 2.3초
+          label: 사진 속 1115번 버스를 찾아 번호를 읽기까지
+        - value: 0.4 → 13 fps
+          label: 영상, 안테나를 제대로 끼우고 노트북 핫스팟을 쓴 뒤
+        - value: 1.5–2.9초
+          label: 질문에 답하기까지, 12월 4일 유료 AI로 바꾼 뒤 (전엔 5–30초)
+      text: |
+        학교와 집에서 직접 말을 걸어 시험했습니다. 휴대폰 화면에 띄운 1115번 버스 사진은 2.3초 만에 찾아 번호를 읽었습니다. "근처에 약국 있어?"라고 물으면 289 m 떨어진 약국을 찾았고, UNIST에서 공업탑 가는 길을 물으면 1115번을 타고 천상에서 1703번으로 갈아타는 45분 경로를 안내했습니다. 영어로 "How do I get to Ulsan University from here?"라고 물었을 때는 743번, 40분 경로를 답했습니다.
+
+        문제도 있었습니다. 처음에는 날씨를 물으면 없는 정보를 지어내서, 확인할 수 없는 정보는 확인할 수 없다고 답하도록 고쳤습니다. 학교 Wi-Fi에서는 안테나가 덜 끼워져 영상이 초당 0.4프레임밖에 나오지 않았습니다. 안테나를 제대로 끼우자 5프레임, 노트북 핫스팟에서는 13프레임까지 올라갔습니다. 무료 AI는 답변에 5–30초, 붐빌 때는 1분 가까이 걸려서 12월 4일 유료로 바꿨고, 그 뒤로는 영어와 한국어, 실시간 교통 질문 모두 1.5–2.9초 안에 답했습니다. 유닛에는 GPS가 없어서 출발 지점을 UNIST로 고정했습니다.
+
+  - section: Development
+    text: |
+      I made 18 versions of the product model in four weeks. The first ones followed a band around the head, and version 12 was the first that looked like a product. Version 13 separated the ear hook from the body and made it in three sizes. Version 15 added the magnet joint and a separate touch plate, and version 16 the camera window, mic holes and charging pins. Version 18 went to an outside print shop on November 22.
+
+      Below are photos from October to December: a shop visit to try bone-conduction headsets, ear hook sketches, the first camera test, the product model and the working prototype.
+    note: "This project is still in progress. The show runs Dec 11–17, 2026."
+    ko:
+      section: 개발 과정
+      text: |
+        제품 모델은 4주 동안 18개 버전을 만들었습니다. 처음에는 머리를 감싸는 밴드 형태였고, 버전 12에서 처음으로 제품다운 형태가 나왔습니다. 버전 13에서 고리를 몸체와 분리해 세 가지 크기로 만들었습니다. 이어서 버전 15에 자석 이음과 별도 터치 판을, 버전 16에 카메라 창, 마이크 구멍, 충전 핀을 추가했습니다. 버전 18은 11월 22일 출력 업체에 맡겼습니다.
+
+        아래는 10월부터 12월까지 작업하며 찍은 사진입니다. 골전도 헤드셋 매장 방문, 고리 스케치, 첫 카메라 시험, 제품 모델, 작동 프로토타입 순서입니다.
+      note: "진행 중인 프로젝트입니다. 전시는 2026년 12월 11–17일입니다."
+  - image: models_product   # PSSD 09_Images/4_렌더/3_상용모델 p01–p18을 같은 축척으로 한 장에 (2026-12-08)
+    caption: "Product model versions 1–18, rendered at the same scale"
+    ko:
+      caption: "제품 모델 버전 1–18, 같은 축척의 렌더"
+  - grid: process   # 파일 번호 = PSSD 작업 기록 gallery 번호 (01 · 09는 위에서 따로 씀, 02는 조사 옆 사진 pilot_ubus)
+    caption: "Oct 7 – Dec 4, 2026"
+    ko:
+      caption: "2026년 10월 7일 – 12월 4일"
+
+ko:
+  summary: "버스로 하루 여러 곳을 다니면 도착 시간을 계속 확인하고 다시 계산해야 합니다. Along은 귀에 거는 유닛으로, 그날 일정과 실시간 버스 정보를 바탕으로 언제 나가서 어떤 버스를 타고 어디서 내릴지 말로 알려 줍니다. 리서치부터 유닛과 앱 디자인, 작동 프로토타입까지 혼자 진행했습니다."
+  tags: [수업 프로젝트]
+  title: Along
+  subtitle: 개인용 이동 비서   # 전시 리플렛 확정 글(07_public_info/13_exhibit_personal-info) "개인용 이동 비서"와 같게 (12/8, 전엔 "나만의 이동 비서")
+  meta:
+    유형: 수업 프로젝트
+    역할: 리서치, 제품과 앱 디자인, 작동 프로토타입
+    팀: "개인 프로젝트"
+    기간: 2026.09 - 현재
+    도구: Figma, Rhino, Vizcom, Gemini, Claude Code
+    지도: James Andrew Self 교수, UNIST
+    전시: SIGHT, UNIST 디자인학과 졸업전시, 2026.12.11–12.17
+  description: |
+    Along은 버스로 하루 여러 곳을 다니는 사람을 위한 개인용 이동 비서입니다. 화면 없이 귀에 거는 유닛이 그날 일정과 실시간 버스 정보를 바탕으로 언제 나가서 어떤 버스를 타고 어디서 내릴지 말로 알려 줍니다.
+
+    정류장에서는 유닛의 카메라로 탈 버스를 확인하고, 버스 안에서는 마이크로 안내 방송을 듣습니다. 버스를 놓치면 다음 일정에 늦지 않는 다른 버스를 제안하고, 사용자는 터치 판을 눌러 답합니다. 유닛과 앱, 둘을 잇는 서버 시스템을 디자인했고, 버스 번호를 읽고 말로 한 질문에 답하는 작동 프로토타입을 만들었습니다.
