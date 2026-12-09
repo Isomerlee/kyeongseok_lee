@@ -20,346 +20,346 @@ order: 2
 
 ko:
   title: 기획
-`,yr=`title: Along
-subtitle: Your Personal Transit Guide
-year: 2026
-date: '2026-12'      # 정렬용 (전시 끝나는 달)
-start: '2026-09'
-ongoing: true        # 졸업전시(12/11–12/17) 끝나면 이 줄 지우기
-tags: [Course Project]   # 2026-11-26 사용자: 그냥 수업 프로젝트라고만
-order: 2             # 목록은 끝난 달(date) 순이라 order 는 같은 달일 때만 씀 (2026-11-26)
-follows: u-bus       # U-BUS의 후속 연구 → All Work 연표에서 두 사진을 점선으로 이음 (2026-11-26 사용자 요청)
-hero_text: Main Project Image
-# 썸네일 = images/along_thumbnail.* (PSSD Figma \`썸네일\` 페이지 788:2, 사용자가 넣음)
-# 카드에 마우스를 올리면 뜨는 설명
-summary: "Taking the bus to several places a day means checking arrival times and recalculating all day. Along is a unit worn on the ear that uses your plans and live bus data to tell you when to leave, which bus to take and where to get off. I did the research, the unit and app design, and a working prototype."
-
-meta:
-  Type: Course Project
-  Role: Research, product and app design, working prototype
-  # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명
-  Team: "Personal project"
-  Period: Sep 2026 - Present   # 2026-11-30 사용자: 9/1부터 진행 중 (전시는 12/17까지), 아직 끝나지 않아 Present
-  Tools: Figma, Rhino, Vizcom, Gemini, Claude Code   # 도구 칸엔 툴만 (2026-11-29 사용자). Vizcom은 2026-12-07 추가 (콘셉트 이미지 · 하루 장면 사진)
-  Advisor: Prof. James Andrew Self, UNIST
-  Exhibition: SIGHT, UNIST Design Graduation Show, Dec 11–17, 2026
-
-# 2026-12-07 다시 짬 (사용자 "PSSD 폴더 읽고 디벨롭, 컨셉보드랑 태블릿 UI 참조" + "옛날 사진 다 날리면 됨"):
-#   순서 = 태블릿 작업 기록 페이지 PROJ_PSSD/03_product-design/prototype/test-rig/web/process.html (01–09장)
-#   그림 = Figma PSSD \`Concept Board  fin\` (1장 985:3 정류장 사진 · See / Plan / Talk 타일, 2장 985:349 하루 여섯 장면),
-#          태블릿 process.html 의 시스템 도식(#sysmap) · 작동 도식(#flowc) 영어 · 한국어 캡처
-#   사실 = 08_Final Work/00_text-and-colours.md, 07_public_info/13_exhibit_personal-info_261125.md
-#   캡션에 "콘셉트 이미지 · Vizcom 생성 · 생성 이미지 · 콘셉트 보드" 같은 출처 말 쓰지 않음 (2026-12-08 사용자 "굳이 할 필요 없다")
-#   원본 = PROJ_Career/3_Website/source/design/along/ (board · photos · app · process · models, 옛 사진은 unused/)
-# 2026-12-08 점검 (사용자 "Along 내용부터 점검, 디벨롭한 것 기반으로"): 사실은 Chronicle 논문 판
-#   PROJ_PSSD/08_Final Work/08_chronicle/chronicle_en.html · chronicle_ko.html 에 맞춤 →
-#   조사는 U-BUS 연구(8–10월)라고 밝힘, 발견 → 기능 4개는 Chronicle 표 6대로, 대답 시간은 12/4 유료 AI 뒤 1.5–2.9초,
-#   조사 옆 사진은 U-BUS 페이지 pilot1과 같은 사진이라 다른 파일럿 사진(pilot_ubus = 작업 기록 02)으로,
-#   과정 사진 번호 = PSSD 작업 기록 gallery 번호 (11 · 12 = 12/4 카메라 모듈 새로), 모델 버전 줄 그림(models_*) 새로
-# 2026-12-08 밤 (사용자 "앱은 무조건 목업 씌워서" + "AI가 쓴 것 같은 어색한 표현 다 정리, 예: '여기는 늘 UNIST' →
-#   'GPS가 없어서 출발 지점을 UNIST로 고정했다'"): 앱 화면 8장 → PSSD 08_Final Work/03_app/mockups 검은 iPhone 목업
-#   4 x 2 한 장(app_mockups_en / _ko, 라벨 한/영, 원본 source/.../app/mockups/), 한/영 글 전체를 사람이 한 일 · 사실 위주로 다시 씀
-#   (기기를 사람처럼 쓰는 문장, 꾸미는 문장 뺌), 섹션 이름도 배경 · 조사 · 발견과 기능 · … · 시험 결과 · 개발 과정, 한국어 부제는 리플렛대로 "개인용 이동 비서"
-description: |
-  Along is a personal transit assistant for people who take the bus to several places a day. A screen-free unit worn on the ear uses your plans and live bus data to tell you when to leave, which bus to take and where to get off.
-
-  At the stop, the unit's camera checks for your bus. On the bus, its microphone listens to the stop announcements. If you miss a bus, it suggests another one that still gets you to your next plan, and you answer by tapping the touch plate. I designed the unit, the app and the server system that connects them, and built a working prototype that reads bus numbers and answers spoken questions.
-
-blocks:
-  - image: hero_bus-stop
-    caption: "At the stop, the unit's camera checks bus 1115"
-    ko:
-      caption: "정류장에서 유닛 카메라로 1115번 버스를 확인하는 장면"
-  - grid: [board_see, board_plan, board_talk]
-    columns: 3
-    crop: false
-    caption: "See, Plan, Talk"
-    ko:
-      caption: "보기(See), 계획(Plan), 말하기(Talk)"
-
-  - section: Background
-    text: |
-      In Seoul, missing a bus costs a few minutes: the next bus, another route or the subway is close by. Ulsan has no subway, so most trips in the city are by bus. Of the 201 routes with a published timetable, 72% run 30 minutes or more apart on weekdays, and a third run an hour or more apart. Map apps calculate a route once, when you search. If the bus is late or you miss it, you have to search again and make a new plan, and the next bus can pass in the meantime.
-
-      Along follows on from U-BUS, a phone-based transit assistant I built and tested in Ulsan and presented as a poster at KSDS 2026. At the first meeting of this course, the feedback was to take U-BUS into physical AI. After a personal newspaper printer and a clip-on transit card, I moved to a camera headset worn on the ear in early October. It started as CapTour, for visitors, and in mid-November I narrowed it to Along, for people in Ulsan who take the bus to several places a day.
-    ko:
-      section: 배경
-      text: |
-        서울에서는 버스를 한 대 놓쳐도 다음 차나 다른 노선, 지하철로 몇 분 안에 다시 갈 수 있습니다. 울산은 지하철이 없어 시내 이동 대부분을 버스로 합니다. 시간표가 공개된 201개 노선 중 72%는 평일 배차간격이 30분 이상이고, 3분의 1은 1시간 이상입니다. 지도 앱은 검색한 시점에 경로를 한 번 계산합니다. 버스가 늦거나 놓치면 사용자가 다시 검색해 새 계획을 세워야 하고, 그사이 다음 버스까지 놓치기도 합니다.
-
-        Along은 U-BUS의 후속 작업입니다. U-BUS는 울산에서 직접 만들고 시험한 휴대폰 교통 비서로, 한국디자인학회 대학생 디자인 학술발표대회에서 포스터로 발표했습니다. 이 수업의 첫 면담에서 U-BUS를 피지컬 AI로 확장해 보라는 피드백을 받았습니다. 개인 맞춤 신문 프린터와 클립형 교통카드를 거쳐, 10월 초 귀에 거는 카메라 헤드셋으로 방향을 잡았습니다. 처음에는 관광객용(CapTour)이었다가, 11월 중순 하루 여러 곳을 버스로 다니는 울산 사람을 위한 Along으로 좁혔습니다.
-
-  - section: Research
-    stats:
-      - value: 7 bus users
-        label: Interviewed for U-BUS, 3 in pilots on their own trips
-      - value: 41 min
-        label: Median gap between buses, weekday daytime, 201 routes
-      - value: 7 of 7
-        label: Rated transfer stress 7–9 out of 10
-      - value: 2 of 7
-        label: Thought they knew the way, still often missed their stop
-    text: |
-      In the U-BUS study before this course (Aug–Oct 2026), I interviewed seven bus users in Ulsan. Three of them then used the U-BUS prototype on their own trips while thinking aloud, and two to five days later we went over each trip with the screen recording. Participants named three burdens: checking whether a transfer still works, recalculating the route when a plan breaks, and second-guessing the choice afterwards. One said they take a slower direct bus on purpose to avoid all this.
-    quote_label: Design principle
-    quote: The system does the checking and calculating. The person decides.
-    ko:
-      section: 조사
-      stats:
-        - value: 7명
-          label: U-BUS 연구 인터뷰, 그중 3명은 실사용 파일럿
-        - value: 41분
-          label: 평일 낮 배차간격 중앙값, 201개 노선
-        - value: 7 / 7
-          label: 환승 스트레스 10점 중 7–9점
-        - value: 2 / 7
-          label: 길을 안다고 여겼지만 내릴 곳을 자주 놓침
-      text: |
-        이 수업 전에 진행한 U-BUS 연구(2026년 8–10월)에서 울산 버스 이용자 7명을 인터뷰했습니다. 그중 3명은 자신의 실제 이동 경로에서 U-BUS 프로토타입을 쓰며 생각을 소리 내어 말했고, 2–5일 뒤 녹화 화면을 보며 그 이동을 함께 되짚었습니다. 참여자들이 꼽은 부담은 세 가지였습니다. 환승이 되는지 계속 확인하는 일, 계획이 틀어지면 경로를 다시 계산하는 일, 선택한 뒤에도 후회하는 일입니다. 한 참여자는 이런 부담 때문에 더 느린 직행 버스를 일부러 탄다고 했습니다.
-      quote_label: 설계 원칙
-      quote: 확인과 계산은 시스템이 맡고, 결정은 사람이 합니다.
-  - image: pilot_ubus   # U-BUS 페이지 pilot1과 다른 사진 (2026-12-08, 같은 사진 두 번 안 쓰기)
-    side: true
-    caption: "U-BUS pilot: a participant uses the prototype on the bus"
-    ko:
-      caption: "U-BUS 실사용 파일럿: 버스 안에서 프로토타입을 쓰는 참여자"
-
-  - section: Findings and features
-    text: |
-      I set Along's features from the four findings of the U-BUS study. Spoken guidance works best when it is short, so I kept the features few.
-    points:
-      - title: "Transfers need constant checking → Along checks for you"
-        text: The seven people interviewed rated transfer stress 7–9 out of 10.
-      - title: "Mid-trip changes are hard to trust → It explains the change and asks first"
-        text: In a pilot, the route changed without asking. The participant checked it in another map app before following it, called it forceful, and wanted to choose from two to four options.
-      - title: "People who know the way still miss their stop → It always tells you where to get off"
-        text: 2 of 7 thought they knew the way but often went past their stop.
-      - title: "Long gaps mean a break → It works out the break and calls you back"
-        text: After missing a transfer, one participant had a meal during the 20–30 minute wait. Along takes the time to the next bus, subtracts the walk back to the stop, and tells you when to head out.
-    ko:
-      section: 발견과 기능
-      text: |
-        U-BUS 연구의 발견 네 가지에 맞춰 Along의 기능을 정했습니다. 귀로 듣는 안내는 짧을수록 좋아서 기능 수를 일부러 줄였습니다.
-      points:
-        - title: "환승이 되는지 계속 확인해야 한다 → Along이 대신 확인한다"
-          text: 인터뷰한 7명은 환승 스트레스를 10점 중 7–9점으로 답했습니다.
-        - title: "이동 중에 계획이 바뀌면 믿기 어렵다 → 바뀐 이유를 먼저 말하고, 바꾸기 전에 묻는다"
-          text: 실사용 파일럿에서 경로가 수락 없이 바뀌자, 한 참여자는 다른 지도 앱으로 확인한 뒤에야 따랐습니다. 이 참여자는 "강압적인 느낌"이었다며 선택지 2–4개 중에서 직접 고르고 싶다고 했습니다.
-        - title: "길을 안다고 여기는 사람도 내릴 곳을 놓친다 → 내릴 곳은 매번 알려 준다"
-          text: 7명 중 2명은 길을 안다고 생각했지만 내릴 정류장을 자주 지나쳤습니다.
-        - title: "기다리는 시간이 길면 쉬었다 간다 → 쉴 수 있는 시간을 계산해 제때 부른다"
-          text: 한 참여자는 환승을 놓친 뒤 20–30분을 기다리는 동안 식사를 했습니다. Along은 다음 버스까지 남은 시간에서 정류장으로 돌아가는 시간을 빼 머물 수 있는 시간을 계산하고, 출발할 때가 되면 알려 줍니다.
-
-  - section: The unit
-    text: |
-      The unit is worn on the right ear. Its camera faces forward, so it sees whatever direction you turn your head. Sound goes through bone conduction, which leaves the ear open to the bus, the card reader and the announcements. The unit speaks only when something changes, in one sentence. Because the sound comes from one ear, it can't signal left or right with sound, so it gives directions in words.
-    points:
-      - title: Camera
-        text: Faces where you look, and reads bus numbers at the stop.
-      - title: Microphone
-        text: Picks up the bus and the stop announcements.
-      - title: Touch plate
-        text: Tap for yes, hold for no. The matte finish makes it easy to find without looking.
-      - title: Bone conduction
-        text: Sends sound through a pad on the skin side, so the ear stays open.
-    ko:
-      section: 유닛
-      text: |
-        유닛은 오른쪽 귀에 겁니다. 카메라가 정면을 향해 있어 사용자가 고개를 돌린 방향을 비춥니다. 소리는 골전도로 전해 귀를 막지 않으므로, 버스 소리, 단말기 소리, 안내 방송을 그대로 들을 수 있습니다. 유닛은 상황이 바뀔 때만 한 문장으로 안내합니다. 한쪽 귀에서만 소리가 나서 소리로는 좌우를 알려 줄 수 없기 때문에, 방향은 말로 안내합니다.
-      points:
-        - title: 카메라
-          text: 사용자가 보는 방향을 비추고, 정류장에서 버스 번호를 읽습니다.
-        - title: 마이크
-          text: 버스 소리와 정류장 안내 방송을 듣습니다.
-        - title: 터치 판
-          text: 짧게 누르면 예, 길게 누르면 아니요입니다. 무광 마감이라 보지 않고도 손으로 찾을 수 있습니다.
-        - title: 골전도
-          text: 피부 쪽 패드로 소리를 전해 귀를 막지 않습니다.
-  - image: explode
-    side: true
-    caption: "Exploded view: camera, board, battery, bone-conduction driver, touch plate"
-    ko:
-      caption: "분해도: 카메라, 보드, 배터리, 골전도 진동자, 터치 판"
-
-  - section: Ear hook sizes
-    stats:
-      - value: 56 mm
-        label: Ear hook S
-      - value: 60 mm
-        label: Ear hook M
-      - value: 64 mm
-        label: Ear hook L
-    text: |
-      Size M is based on the average ear length of 631 Korean adults (about 65 mm). S and L are 7% smaller and larger. The hooks attach with magnets, one 3 mm × 1.5 mm magnet on each side, and a key stops the hook from turning.
-    ko:
-      section: 고리 크기 세 가지
-      stats:
-        - value: 56 mm
-          label: 고리 S
-        - value: 60 mm
-          label: 고리 M
-        - value: 64 mm
-          label: 고리 L
-      text: |
-        M 고리는 한국 성인 631명의 평균 귀 길이(약 65 mm)에 맞췄고, S와 L은 M보다 7%씩 작고 크게 만들었습니다. 고리는 자석으로 갈아 끼웁니다. 양쪽에 지름 3 mm, 두께 1.5 mm 자석을 하나씩 넣고, 고리가 돌지 않도록 턱을 두었습니다.
-  - image: hooks_tpu
-    side: true
-    caption: "Ear hooks S, M and L in white TPU, from an outside print shop"
-    ko:
-      caption: "출력 업체에서 받은 흰색 TPU 고리 S, M, L"
-
-  - section: The app
-    text: |
-      The unit gives short spoken guidance, and the app holds the details. You enter plans in the app and answer the unit's questions on the touch plate, and the plan updates. At the end of the day, the app shows a summary of your trips.
-    points:
-      - title: Colour
-        text: Black for buses, yellow for my places and plans, coral for anything off plan.
-      - title: Shapes
-        text: The number of shapes matches the real count, so two stops left means two circles. Time bars sit on a real time axis.
-      - title: Times
-        text: Every time is marked as live, estimated or timetable.
-    ko:
-      section: 앱
-      text: |
-        유닛은 음성으로 짧게 안내하고, 자세한 정보는 앱에서 봅니다. 일정은 앱에 입력하고, 유닛의 질문에 터치 판으로 답하면 계획이 바로 바뀝니다. 하루가 끝나면 앱에서 그날의 이동 요약을 볼 수 있습니다.
-      points:
-        - title: 색
-          text: 버스는 검정, 내 장소와 일정은 노랑, 계획에서 벗어난 부분은 코럴로 표시했습니다.
-        - title: 도형
-          text: 도형 수를 실제 개수와 맞췄습니다. 남은 정류장이 두 개면 원도 두 개입니다. 시간 막대는 실제 시간 축 위에 그렸습니다.
-        - title: 시각
-          text: 모든 시각에 실시간, 예상, 시간표 중 어디서 온 정보인지 표시했습니다.
-  - image: app_mockups_en   # 2026-12-08 사용자 "앱은 무조건 목업" → PSSD 검은 iPhone 목업 8장 4 x 2 (scratchpad make_app_mockups.py)
-    width: 52rem
-    caption: "The app's eight screens"
-    ko:
-      image: app_mockups_ko
-      caption: "앱 화면 8개"
-
-  - section: The system
-    text: |
-      Along's AI runs on a server. It takes in transit data from the city, what the unit sees and hears, and the plans you enter in the app. It sends one-sentence guidance to the unit, and routes and options to the app. I also planned a service that gives transit operators the number of users waiting at each stop.
-    ko:
-      section: 시스템
-      text: |
-        Along의 AI는 서버에서 돌아갑니다. 도시의 교통 데이터, 유닛이 보고 들은 정보, 사용자가 앱에 넣은 일정을 받아 처리합니다. 유닛에는 한 문장 안내를, 앱에는 경로와 선택지를 보냅니다. 교통 운영자에게 정류장마다 기다리는 사용자 수를 알려 주는 서비스도 구상했습니다.
-  - image: sysmap_en
-    caption: "System map: the app and the unit share one AI on the server"
-    ko:
-      image: sysmap_ko
-      caption: "시스템 구조: 앱과 유닛이 서버의 AI 하나를 함께 씁니다"
-
-  - section: A day scenario
-    text: |
-      The scenario follows one Friday: a 10:30 design studio at UNIST, a 13:00 dentist appointment in Samsan and an 18:00 part-time job in Seongnam-dong. The unit speaks only when something changes, and each scene uses different parts and data.
-    ko:
-      section: 하루 시나리오
-      text: |
-        시나리오는 금요일 하루입니다. 10:30 UNIST 디자인 스튜디오 수업, 13:00 삼산 치과, 18:00 성남동 아르바이트 일정이 있습니다. 유닛은 상황이 바뀔 때만 안내하고, 장면마다 쓰는 부품과 데이터가 다릅니다.
-  - grid: [day_0928, day_0947, day_1011, day_1221, day_1636, day_2105]
-    columns: 2
-    crop: false
-    caption: "Six scenes from the day: what the unit says, the data it uses, and the app"
-    ko:
-      caption: "하루의 여섯 장면: 유닛의 안내, 쓰는 데이터, 앱 화면"
-
-  - section: Working prototype
-    text: |
-      I built a working prototype to test the idea with real buses and real questions. It is separate from the product model, which shows the final form, and carries the electronics: a XIAO ESP32S3 Sense board with an OV3660 camera and microphone, a small LiPo battery, an antenna and a switch. It streams 640 × 480 video, 1600 × 1200 photos and 16 kHz audio over Wi-Fi to a laptop server.
-
-      On the server, YOLO finds buses in the video. When a bus appears in five frames in a row, Gemini reads the route number from a photo. Gemini also reads signs, listens to announcements and answers questions. Live data comes from TAGO bus arrivals, the U-BUS route engine and the Kakao place search API.
-
-      I made 17 versions of the working model. Version 5 moved the battery behind the ear for balance. After feedback on November 20 that it was heavy and kept falling off, I cut it from about 41 g (v11) to about 21 g (v13).
-    note: The final unit speaks through bone conduction. In this prototype the voice comes from the tablet or a speaker.
-    ko:
-      section: 작동 프로토타입
-      text: |
-        실제 버스와 질문으로 시험하기 위해 작동 프로토타입을 만들었습니다. 겉모습을 보여 주는 제품 모델과 따로, 전자 부품을 넣은 작동모델입니다. XIAO ESP32S3 Sense 보드(OV3660 카메라, 마이크), 소형 리튬폴리머 배터리, 안테나, 스위치를 넣었고, Wi-Fi로 640 × 480 영상, 1600 × 1200 사진, 16 kHz 음성을 노트북 서버에 보냅니다.
-
-        서버에서는 YOLO로 영상 속 버스를 찾고, 다섯 프레임 연속으로 버스가 잡히면 Gemini가 사진에서 노선 번호를 읽습니다. 표지판 읽기, 안내 방송 듣기, 질문 답변도 Gemini가 맡습니다. 실시간 정보는 TAGO 버스 도착 정보, U-BUS 경로 엔진, 카카오 장소 검색 API에서 가져옵니다.
-
-        작동모델은 버전 17까지 만들었습니다. 버전 5에서 배터리를 귀 뒤로 옮겨 무게 중심을 맞췄고, 11월 20일 "무겁고 잘 떨어진다"는 피드백을 받은 뒤 약 41 g(v11)에서 약 21 g(v13)으로 줄였습니다.
-      note: 완성 제품은 골전도로 안내하지만, 이 프로토타입에서는 태블릿이나 스피커로 소리를 냅니다.
-  - image: working_ear
-    side: true
-    caption: "Working model render: the electronics body on the ear"
-    ko:
-      caption: "작동모델 렌더: 전자 부품이 든 몸체를 귀에 건 모습"
-  - image: flowc_en
-    caption: "How it works. Black: unit and tablet, grey: laptop server, yellow: Gemini"
-    ko:
-      image: flowc_ko
-      caption: "작동 구조. 검정은 유닛과 태블릿, 회색은 노트북 서버, 노랑은 Gemini"
-  - image: models_working   # PSSD 09_Images/4_렌더/2_작동모델 w05–w17을 같은 축척으로 한 장에 (2026-12-08, scratchpad make_lineups.py, 원본 source/.../models/)
-    caption: "Working model versions 5–17, rendered at the same scale"
-    ko:
-      caption: "작동모델 버전 5–17, 같은 축척의 렌더"
-
-  - section: Test results
-    stats:
-      - value: 2.3 s
-        label: To find bus 1115 in a photo and read the number
-      - value: 0.4 → 13 fps
-        label: Video, after seating the antenna and using a laptop hotspot
-      - value: 1.5–2.9 s
-        label: To answer, on the paid AI tier from Dec 4 (5–30 s before)
-    text: |
-      I tested it at school and at home by talking to it. Shown a photo of bus 1115 on a phone screen, it found the bus and read the number in 2.3 seconds. Asked "Is there a pharmacy nearby?", it found one 289 m away. Asked how to get from UNIST to Gonguptap, it gave a 45-minute route: bus 1115, then a change to the 1703 at Cheonsang. In English, "How do I get to Ulsan University from here?" returned the 743, 40 minutes.
-
-      There were problems along the way. At first it made up an answer when asked about the weather, so I changed it to say it can't check. On the school Wi-Fi, a loose antenna held the video to 0.4 frames a second. Seated properly it reached 5, and 13 on a laptop hotspot. The free AI tier took 5–30 seconds to answer, close to a minute at busy times, so I moved to the paid tier on December 4. After that it answered in 1.5–2.9 seconds in English and Korean, live transit questions included. The unit has no GPS, so I fixed the starting point to UNIST.
-    ko:
-      section: 시험 결과
-      stats:
-        - value: 2.3초
-          label: 사진 속 1115번 버스를 찾아 번호를 읽기까지
-        - value: 0.4 → 13 fps
-          label: 영상, 안테나를 제대로 끼우고 노트북 핫스팟을 쓴 뒤
-        - value: 1.5–2.9초
-          label: 질문에 답하기까지, 12월 4일 유료 AI로 바꾼 뒤 (전엔 5–30초)
-      text: |
-        학교와 집에서 직접 말을 걸어 시험했습니다. 휴대폰 화면에 띄운 1115번 버스 사진은 2.3초 만에 찾아 번호를 읽었습니다. "근처에 약국 있어?"라고 물으면 289 m 떨어진 약국을 찾았고, UNIST에서 공업탑 가는 길을 물으면 1115번을 타고 천상에서 1703번으로 갈아타는 45분 경로를 안내했습니다. 영어로 "How do I get to Ulsan University from here?"라고 물었을 때는 743번, 40분 경로를 답했습니다.
-
-        문제도 있었습니다. 처음에는 날씨를 물으면 없는 정보를 지어내서, 확인할 수 없는 정보는 확인할 수 없다고 답하도록 고쳤습니다. 학교 Wi-Fi에서는 안테나가 덜 끼워져 영상이 초당 0.4프레임밖에 나오지 않았습니다. 안테나를 제대로 끼우자 5프레임, 노트북 핫스팟에서는 13프레임까지 올라갔습니다. 무료 AI는 답변에 5–30초, 붐빌 때는 1분 가까이 걸려서 12월 4일 유료로 바꿨고, 그 뒤로는 영어와 한국어, 실시간 교통 질문 모두 1.5–2.9초 안에 답했습니다. 유닛에는 GPS가 없어서 출발 지점을 UNIST로 고정했습니다.
-
-  - section: Development
-    text: |
-      I made 18 versions of the product model in four weeks. The first ones followed a band around the head, and version 12 was the first that looked like a product. Version 13 separated the ear hook from the body and made it in three sizes. Version 15 added the magnet joint and a separate touch plate, and version 16 the camera window, mic holes and charging pins. Version 18 went to an outside print shop on November 22.
-
-      Below are photos from October to December: a shop visit to try bone-conduction headsets, ear hook sketches, the first camera test, the product model and the working prototype.
-    note: "This project is still in progress. The show runs Dec 11–17, 2026."
-    ko:
-      section: 개발 과정
-      text: |
-        제품 모델은 4주 동안 18개 버전을 만들었습니다. 처음에는 머리를 감싸는 밴드 형태였고, 버전 12에서 처음으로 제품다운 형태가 나왔습니다. 버전 13에서 고리를 몸체와 분리해 세 가지 크기로 만들었습니다. 이어서 버전 15에 자석 이음과 별도 터치 판을, 버전 16에 카메라 창, 마이크 구멍, 충전 핀을 추가했습니다. 버전 18은 11월 22일 출력 업체에 맡겼습니다.
-
-        아래는 10월부터 12월까지 작업하며 찍은 사진입니다. 골전도 헤드셋 매장 방문, 고리 스케치, 첫 카메라 시험, 제품 모델, 작동 프로토타입 순서입니다.
-      note: "진행 중인 프로젝트입니다. 전시는 2026년 12월 11–17일입니다."
-  - image: models_product   # PSSD 09_Images/4_렌더/3_상용모델 p01–p18을 같은 축척으로 한 장에 (2026-12-08)
-    caption: "Product model versions 1–18, rendered at the same scale"
-    ko:
-      caption: "제품 모델 버전 1–18, 같은 축척의 렌더"
-  - grid: process   # 파일 번호 = PSSD 작업 기록 gallery 번호 (01 · 09는 위에서 따로 씀, 02는 조사 옆 사진 pilot_ubus)
-    caption: "Oct 7 – Dec 4, 2026"
-    ko:
-      caption: "2026년 10월 7일 – 12월 4일"
-
-ko:
-  summary: "버스로 하루 여러 곳을 다니면 도착 시간을 계속 확인하고 다시 계산해야 합니다. Along은 귀에 거는 유닛으로, 그날 일정과 실시간 버스 정보를 바탕으로 언제 나가서 어떤 버스를 타고 어디서 내릴지 말로 알려 줍니다. 리서치부터 유닛과 앱 디자인, 작동 프로토타입까지 혼자 진행했습니다."
-  tags: [수업 프로젝트]
-  title: Along
-  subtitle: 개인용 이동 비서   # 전시 리플렛 확정 글(07_public_info/13_exhibit_personal-info) "개인용 이동 비서"와 같게 (12/8, 전엔 "나만의 이동 비서")
-  meta:
-    유형: 수업 프로젝트
-    역할: 리서치, 제품과 앱 디자인, 작동 프로토타입
-    팀: "개인 프로젝트"
-    기간: 2026.09 - 현재
-    도구: Figma, Rhino, Vizcom, Gemini, Claude Code
-    지도: James Andrew Self 교수, UNIST
-    전시: SIGHT, UNIST 디자인학과 졸업전시, 2026.12.11–12.17
-  description: |
-    Along은 버스로 하루 여러 곳을 다니는 사람을 위한 개인용 이동 비서입니다. 화면 없이 귀에 거는 유닛이 그날 일정과 실시간 버스 정보를 바탕으로 언제 나가서 어떤 버스를 타고 어디서 내릴지 말로 알려 줍니다.
-
-    정류장에서는 유닛의 카메라로 탈 버스를 확인하고, 버스 안에서는 마이크로 안내 방송을 듣습니다. 버스를 놓치면 다음 일정에 늦지 않는 다른 버스를 제안하고, 사용자는 터치 판을 눌러 답합니다. 유닛과 앱, 둘을 잇는 서버 시스템을 디자인했고, 버스 번호를 읽고 말로 한 질문에 답하는 작동 프로토타입을 만들었습니다.
+`,yr=`title: Along\r
+subtitle: Your Personal Transit Guide\r
+year: 2026\r
+date: '2026-12'      # 정렬용 (전시 끝나는 달)\r
+start: '2026-09'\r
+ongoing: true        # 졸업전시(12/11–12/17) 끝나면 이 줄 지우기\r
+tags: [Course Project]   # 2026-11-26 사용자: 그냥 수업 프로젝트라고만\r
+order: 2             # 목록은 끝난 달(date) 순이라 order 는 같은 달일 때만 씀 (2026-11-26)\r
+follows: u-bus       # U-BUS의 후속 연구 → All Work 연표에서 두 사진을 점선으로 이음 (2026-11-26 사용자 요청)\r
+hero_text: Main Project Image\r
+# 썸네일 = images/along_thumbnail.* (PSSD Figma \`썸네일\` 페이지 788:2, 사용자가 넣음)\r
+# 카드에 마우스를 올리면 뜨는 설명\r
+summary: "Taking the bus to several places a day means checking arrival times and recalculating all day. Along is a unit worn on the ear that uses your plans and live bus data to tell you when to leave, which bus to take and where to get off. I did the research, the unit and app design, and a working prototype."\r
+\r
+meta:\r
+  Type: Course Project\r
+  Role: Research, product and app design, working prototype\r
+  # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명\r
+  Team: "Personal project"\r
+  Period: Sep 2026 - Present   # 2026-11-30 사용자: 9/1부터 진행 중 (전시는 12/17까지), 아직 끝나지 않아 Present\r
+  Tools: Figma, Rhino, Vizcom, Gemini, Claude Code   # 도구 칸엔 툴만 (2026-11-29 사용자). Vizcom은 2026-12-07 추가 (콘셉트 이미지 · 하루 장면 사진)\r
+  Advisor: Prof. James Andrew Self, UNIST\r
+  Exhibition: SIGHT, UNIST Design Graduation Show, Dec 11–17, 2026\r
+\r
+# 2026-12-07 다시 짬 (사용자 "PSSD 폴더 읽고 디벨롭, 컨셉보드랑 태블릿 UI 참조" + "옛날 사진 다 날리면 됨"):\r
+#   순서 = 태블릿 작업 기록 페이지 PROJ_PSSD/03_product-design/prototype/test-rig/web/process.html (01–09장)\r
+#   그림 = Figma PSSD \`Concept Board  fin\` (1장 985:3 정류장 사진 · See / Plan / Talk 타일, 2장 985:349 하루 여섯 장면),\r
+#          태블릿 process.html 의 시스템 도식(#sysmap) · 작동 도식(#flowc) 영어 · 한국어 캡처\r
+#   사실 = 08_Final Work/00_text-and-colours.md, 07_public_info/13_exhibit_personal-info_261125.md\r
+#   캡션에 "콘셉트 이미지 · Vizcom 생성 · 생성 이미지 · 콘셉트 보드" 같은 출처 말 쓰지 않음 (2026-12-08 사용자 "굳이 할 필요 없다")\r
+#   원본 = PROJ_Career/3_Website/source/design/along/ (board · photos · app · process · models, 옛 사진은 unused/)\r
+# 2026-12-08 점검 (사용자 "Along 내용부터 점검, 디벨롭한 것 기반으로"): 사실은 Chronicle 논문 판\r
+#   PROJ_PSSD/08_Final Work/08_chronicle/chronicle_en.html · chronicle_ko.html 에 맞춤 →\r
+#   조사는 U-BUS 연구(8–10월)라고 밝힘, 발견 → 기능 4개는 Chronicle 표 6대로, 대답 시간은 12/4 유료 AI 뒤 1.5–2.9초,\r
+#   조사 옆 사진은 U-BUS 페이지 pilot1과 같은 사진이라 다른 파일럿 사진(pilot_ubus = 작업 기록 02)으로,\r
+#   과정 사진 번호 = PSSD 작업 기록 gallery 번호 (11 · 12 = 12/4 카메라 모듈 새로), 모델 버전 줄 그림(models_*) 새로\r
+# 2026-12-08 밤 (사용자 "앱은 무조건 목업 씌워서" + "AI가 쓴 것 같은 어색한 표현 다 정리, 예: '여기는 늘 UNIST' →\r
+#   'GPS가 없어서 출발 지점을 UNIST로 고정했다'"): 앱 화면 8장 → PSSD 08_Final Work/03_app/mockups 검은 iPhone 목업\r
+#   4 x 2 한 장(app_mockups_en / _ko, 라벨 한/영, 원본 source/.../app/mockups/), 한/영 글 전체를 사람이 한 일 · 사실 위주로 다시 씀\r
+#   (기기를 사람처럼 쓰는 문장, 꾸미는 문장 뺌), 섹션 이름도 배경 · 조사 · 발견과 기능 · … · 시험 결과 · 개발 과정, 한국어 부제는 리플렛대로 "개인용 이동 비서"\r
+description: |\r
+  Along is a personal transit assistant for people who take the bus to several places a day. A screen-free unit worn on the ear uses your plans and live bus data to tell you when to leave, which bus to take and where to get off.\r
+\r
+  At the stop, the unit's camera checks for your bus. On the bus, its microphone listens to the stop announcements. If you miss a bus, it suggests another one that still gets you to your next plan, and you answer by tapping the touch plate. I designed the unit, the app and the server system that connects them, and built a working prototype that reads bus numbers and answers spoken questions.\r
+\r
+blocks:\r
+  - image: hero_bus-stop\r
+    caption: "At the stop, the unit's camera checks bus 1115"\r
+    ko:\r
+      caption: "정류장에서 유닛 카메라로 1115번 버스를 확인하는 장면"\r
+  - grid: [board_see, board_plan, board_talk]\r
+    columns: 3\r
+    crop: false\r
+    caption: "See, Plan, Talk"\r
+    ko:\r
+      caption: "보기(See), 계획(Plan), 말하기(Talk)"\r
+\r
+  - section: Background\r
+    text: |\r
+      In Seoul, missing a bus costs a few minutes: the next bus, another route or the subway is close by. Ulsan has no subway, so most trips in the city are by bus. Of the 201 routes with a published timetable, 72% run 30 minutes or more apart on weekdays, and a third run an hour or more apart. Map apps calculate a route once, when you search. If the bus is late or you miss it, you have to search again and make a new plan, and the next bus can pass in the meantime.\r
+\r
+      Along follows on from U-BUS, a phone-based transit assistant I built and tested in Ulsan and presented as a poster at KSDS 2026. At the first meeting of this course, the feedback was to take U-BUS into physical AI. After a personal newspaper printer and a clip-on transit card, I moved to a camera headset worn on the ear in early October. It started as CapTour, for visitors, and in mid-November I narrowed it to Along, for people in Ulsan who take the bus to several places a day.\r
+    ko:\r
+      section: 배경\r
+      text: |\r
+        서울에서는 버스를 한 대 놓쳐도 다음 차나 다른 노선, 지하철로 몇 분 안에 다시 갈 수 있습니다. 울산은 지하철이 없어 시내 이동 대부분을 버스로 합니다. 시간표가 공개된 201개 노선 중 72%는 평일 배차간격이 30분 이상이고, 3분의 1은 1시간 이상입니다. 지도 앱은 검색한 시점에 경로를 한 번 계산합니다. 버스가 늦거나 놓치면 사용자가 다시 검색해 새 계획을 세워야 하고, 그사이 다음 버스까지 놓치기도 합니다.\r
+\r
+        Along은 U-BUS의 후속 작업입니다. U-BUS는 울산에서 직접 만들고 시험한 휴대폰 교통 비서로, 한국디자인학회 대학생 디자인 학술발표대회에서 포스터로 발표했습니다. 이 수업의 첫 면담에서 U-BUS를 피지컬 AI로 확장해 보라는 피드백을 받았습니다. 개인 맞춤 신문 프린터와 클립형 교통카드를 거쳐, 10월 초 귀에 거는 카메라 헤드셋으로 방향을 잡았습니다. 처음에는 관광객용(CapTour)이었다가, 11월 중순 하루 여러 곳을 버스로 다니는 울산 사람을 위한 Along으로 좁혔습니다.\r
+\r
+  - section: Research\r
+    stats:\r
+      - value: 7 bus users\r
+        label: Interviewed for U-BUS, 3 in pilots on their own trips\r
+      - value: 41 min\r
+        label: Median gap between buses, weekday daytime, 201 routes\r
+      - value: 7 of 7\r
+        label: Rated transfer stress 7–9 out of 10\r
+      - value: 2 of 7\r
+        label: Thought they knew the way, still often missed their stop\r
+    text: |\r
+      In the U-BUS study before this course (Aug–Oct 2026), I interviewed seven bus users in Ulsan. Three of them then used the U-BUS prototype on their own trips while thinking aloud, and two to five days later we went over each trip with the screen recording. Participants named three burdens: checking whether a transfer still works, recalculating the route when a plan breaks, and second-guessing the choice afterwards. One said they take a slower direct bus on purpose to avoid all this.\r
+    quote_label: Design principle\r
+    quote: The system does the checking and calculating. The person decides.\r
+    ko:\r
+      section: 조사\r
+      stats:\r
+        - value: 7명\r
+          label: U-BUS 연구 인터뷰, 그중 3명은 실사용 파일럿\r
+        - value: 41분\r
+          label: 평일 낮 배차간격 중앙값, 201개 노선\r
+        - value: 7 / 7\r
+          label: 환승 스트레스 10점 중 7–9점\r
+        - value: 2 / 7\r
+          label: 길을 안다고 여겼지만 내릴 곳을 자주 놓침\r
+      text: |\r
+        이 수업 전에 진행한 U-BUS 연구(2026년 8–10월)에서 울산 버스 이용자 7명을 인터뷰했습니다. 그중 3명은 자신의 실제 이동 경로에서 U-BUS 프로토타입을 쓰며 생각을 소리 내어 말했고, 2–5일 뒤 녹화 화면을 보며 그 이동을 함께 되짚었습니다. 참여자들이 꼽은 부담은 세 가지였습니다. 환승이 되는지 계속 확인하는 일, 계획이 틀어지면 경로를 다시 계산하는 일, 선택한 뒤에도 후회하는 일입니다. 한 참여자는 이런 부담 때문에 더 느린 직행 버스를 일부러 탄다고 했습니다.\r
+      quote_label: 설계 원칙\r
+      quote: 확인과 계산은 시스템이 맡고, 결정은 사람이 합니다.\r
+  - image: pilot_ubus   # U-BUS 페이지 pilot1과 다른 사진 (2026-12-08, 같은 사진 두 번 안 쓰기)\r
+    side: true\r
+    caption: "U-BUS pilot: a participant uses the prototype on the bus"\r
+    ko:\r
+      caption: "U-BUS 실사용 파일럿: 버스 안에서 프로토타입을 쓰는 참여자"\r
+\r
+  - section: Findings and features\r
+    text: |\r
+      I set Along's features from the four findings of the U-BUS study. Spoken guidance works best when it is short, so I kept the features few.\r
+    points:\r
+      - title: "Transfers need constant checking → Along checks for you"\r
+        text: The seven people interviewed rated transfer stress 7–9 out of 10.\r
+      - title: "Mid-trip changes are hard to trust → It explains the change and asks first"\r
+        text: In a pilot, the route changed without asking. The participant checked it in another map app before following it, called it forceful, and wanted to choose from two to four options.\r
+      - title: "People who know the way still miss their stop → It always tells you where to get off"\r
+        text: 2 of 7 thought they knew the way but often went past their stop.\r
+      - title: "Long gaps mean a break → It works out the break and calls you back"\r
+        text: After missing a transfer, one participant had a meal during the 20–30 minute wait. Along takes the time to the next bus, subtracts the walk back to the stop, and tells you when to head out.\r
+    ko:\r
+      section: 발견과 기능\r
+      text: |\r
+        U-BUS 연구의 발견 네 가지에 맞춰 Along의 기능을 정했습니다. 귀로 듣는 안내는 짧을수록 좋아서 기능 수를 일부러 줄였습니다.\r
+      points:\r
+        - title: "환승이 되는지 계속 확인해야 한다 → Along이 대신 확인한다"\r
+          text: 인터뷰한 7명은 환승 스트레스를 10점 중 7–9점으로 답했습니다.\r
+        - title: "이동 중에 계획이 바뀌면 믿기 어렵다 → 바뀐 이유를 먼저 말하고, 바꾸기 전에 묻는다"\r
+          text: 실사용 파일럿에서 경로가 수락 없이 바뀌자, 한 참여자는 다른 지도 앱으로 확인한 뒤에야 따랐습니다. 이 참여자는 "강압적인 느낌"이었다며 선택지 2–4개 중에서 직접 고르고 싶다고 했습니다.\r
+        - title: "길을 안다고 여기는 사람도 내릴 곳을 놓친다 → 내릴 곳은 매번 알려 준다"\r
+          text: 7명 중 2명은 길을 안다고 생각했지만 내릴 정류장을 자주 지나쳤습니다.\r
+        - title: "기다리는 시간이 길면 쉬었다 간다 → 쉴 수 있는 시간을 계산해 제때 부른다"\r
+          text: 한 참여자는 환승을 놓친 뒤 20–30분을 기다리는 동안 식사를 했습니다. Along은 다음 버스까지 남은 시간에서 정류장으로 돌아가는 시간을 빼 머물 수 있는 시간을 계산하고, 출발할 때가 되면 알려 줍니다.\r
+\r
+  - section: The unit\r
+    text: |\r
+      The unit is worn on the right ear. Its camera faces forward, so it sees whatever direction you turn your head. Sound goes through bone conduction, which leaves the ear open to the bus, the card reader and the announcements. The unit speaks only when something changes, in one sentence. Because the sound comes from one ear, it can't signal left or right with sound, so it gives directions in words.\r
+    points:\r
+      - title: Camera\r
+        text: Faces where you look, and reads bus numbers at the stop.\r
+      - title: Microphone\r
+        text: Picks up the bus and the stop announcements.\r
+      - title: Touch plate\r
+        text: Tap for yes, hold for no. The matte finish makes it easy to find without looking.\r
+      - title: Bone conduction\r
+        text: Sends sound through a pad on the skin side, so the ear stays open.\r
+    ko:\r
+      section: 유닛\r
+      text: |\r
+        유닛은 오른쪽 귀에 겁니다. 카메라가 정면을 향해 있어 사용자가 고개를 돌린 방향을 비춥니다. 소리는 골전도로 전해 귀를 막지 않으므로, 버스 소리, 단말기 소리, 안내 방송을 그대로 들을 수 있습니다. 유닛은 상황이 바뀔 때만 한 문장으로 안내합니다. 한쪽 귀에서만 소리가 나서 소리로는 좌우를 알려 줄 수 없기 때문에, 방향은 말로 안내합니다.\r
+      points:\r
+        - title: 카메라\r
+          text: 사용자가 보는 방향을 비추고, 정류장에서 버스 번호를 읽습니다.\r
+        - title: 마이크\r
+          text: 버스 소리와 정류장 안내 방송을 듣습니다.\r
+        - title: 터치 판\r
+          text: 짧게 누르면 예, 길게 누르면 아니요입니다. 무광 마감이라 보지 않고도 손으로 찾을 수 있습니다.\r
+        - title: 골전도\r
+          text: 피부 쪽 패드로 소리를 전해 귀를 막지 않습니다.\r
+  - image: explode\r
+    side: true\r
+    caption: "Exploded view: camera, board, battery, bone-conduction driver, touch plate"\r
+    ko:\r
+      caption: "분해도: 카메라, 보드, 배터리, 골전도 진동자, 터치 판"\r
+\r
+  - section: Ear hook sizes\r
+    stats:\r
+      - value: 56 mm\r
+        label: Ear hook S\r
+      - value: 60 mm\r
+        label: Ear hook M\r
+      - value: 64 mm\r
+        label: Ear hook L\r
+    text: |\r
+      Size M is based on the average ear length of 631 Korean adults (about 65 mm). S and L are 7% smaller and larger. The hooks attach with magnets, one 3 mm × 1.5 mm magnet on each side, and a key stops the hook from turning.\r
+    ko:\r
+      section: 고리 크기 세 가지\r
+      stats:\r
+        - value: 56 mm\r
+          label: 고리 S\r
+        - value: 60 mm\r
+          label: 고리 M\r
+        - value: 64 mm\r
+          label: 고리 L\r
+      text: |\r
+        M 고리는 한국 성인 631명의 평균 귀 길이(약 65 mm)에 맞췄고, S와 L은 M보다 7%씩 작고 크게 만들었습니다. 고리는 자석으로 갈아 끼웁니다. 양쪽에 지름 3 mm, 두께 1.5 mm 자석을 하나씩 넣고, 고리가 돌지 않도록 턱을 두었습니다.\r
+  - image: hooks_tpu\r
+    side: true\r
+    caption: "Ear hooks S, M and L in white TPU, from an outside print shop"\r
+    ko:\r
+      caption: "출력 업체에서 받은 흰색 TPU 고리 S, M, L"\r
+\r
+  - section: The app\r
+    text: |\r
+      The unit gives short spoken guidance, and the app holds the details. You enter plans in the app and answer the unit's questions on the touch plate, and the plan updates. At the end of the day, the app shows a summary of your trips.\r
+    points:\r
+      - title: Colour\r
+        text: Black for buses, yellow for my places and plans, coral for anything off plan.\r
+      - title: Shapes\r
+        text: The number of shapes matches the real count, so two stops left means two circles. Time bars sit on a real time axis.\r
+      - title: Times\r
+        text: Every time is marked as live, estimated or timetable.\r
+    ko:\r
+      section: 앱\r
+      text: |\r
+        유닛은 음성으로 짧게 안내하고, 자세한 정보는 앱에서 봅니다. 일정은 앱에 입력하고, 유닛의 질문에 터치 판으로 답하면 계획이 바로 바뀝니다. 하루가 끝나면 앱에서 그날의 이동 요약을 볼 수 있습니다.\r
+      points:\r
+        - title: 색\r
+          text: 버스는 검정, 내 장소와 일정은 노랑, 계획에서 벗어난 부분은 코럴로 표시했습니다.\r
+        - title: 도형\r
+          text: 도형 수를 실제 개수와 맞췄습니다. 남은 정류장이 두 개면 원도 두 개입니다. 시간 막대는 실제 시간 축 위에 그렸습니다.\r
+        - title: 시각\r
+          text: 모든 시각에 실시간, 예상, 시간표 중 어디서 온 정보인지 표시했습니다.\r
+  - image: app_mockups_en   # 2026-12-08 사용자 "앱은 무조건 목업" → PSSD 검은 iPhone 목업 8장 4 x 2 (source/design/along/scripts/make_app_mockups.py)\r
+    width: 52rem\r
+    caption: "The app's eight screens"\r
+    ko:\r
+      image: app_mockups_ko\r
+      caption: "앱 화면 8개"\r
+\r
+  - section: The system\r
+    text: |\r
+      Along's AI runs on a server. It takes in transit data from the city, what the unit sees and hears, and the plans you enter in the app. It sends one-sentence guidance to the unit, and routes and options to the app. I also planned a service that gives transit operators the number of users waiting at each stop.\r
+    ko:\r
+      section: 시스템\r
+      text: |\r
+        Along의 AI는 서버에서 돌아갑니다. 도시의 교통 데이터, 유닛이 보고 들은 정보, 사용자가 앱에 넣은 일정을 받아 처리합니다. 유닛에는 한 문장 안내를, 앱에는 경로와 선택지를 보냅니다. 교통 운영자에게 정류장마다 기다리는 사용자 수를 알려 주는 서비스도 구상했습니다.\r
+  - image: sysmap_en\r
+    caption: "System map: the app and the unit share one AI on the server"\r
+    ko:\r
+      image: sysmap_ko\r
+      caption: "시스템 구조: 앱과 유닛이 서버의 AI 하나를 함께 씁니다"\r
+\r
+  - section: A day scenario\r
+    text: |\r
+      The scenario follows one Friday: a 10:30 design studio at UNIST, a 13:00 dentist appointment in Samsan and an 18:00 part-time job in Seongnam-dong. The unit speaks only when something changes, and each scene uses different parts and data.\r
+    ko:\r
+      section: 하루 시나리오\r
+      text: |\r
+        시나리오는 금요일 하루입니다. 10:30 UNIST 디자인 스튜디오 수업, 13:00 삼산 치과, 18:00 성남동 아르바이트 일정이 있습니다. 유닛은 상황이 바뀔 때만 안내하고, 장면마다 쓰는 부품과 데이터가 다릅니다.\r
+  - grid: [day_0928, day_0947, day_1011, day_1221, day_1636, day_2105]\r
+    columns: 2\r
+    crop: false\r
+    caption: "Six scenes from the day: what the unit says, the data it uses, and the app"\r
+    ko:\r
+      caption: "하루의 여섯 장면: 유닛의 안내, 쓰는 데이터, 앱 화면"\r
+\r
+  - section: Working prototype\r
+    text: |\r
+      I built a working prototype to test the idea with real buses and real questions. It is separate from the product model, which shows the final form, and carries the electronics: a XIAO ESP32S3 Sense board with an OV3660 camera and microphone, a small LiPo battery, an antenna and a switch. It streams 640 × 480 video, 1600 × 1200 photos and 16 kHz audio over Wi-Fi to a laptop server.\r
+\r
+      On the server, YOLO finds buses in the video. When a bus appears in five frames in a row, Gemini reads the route number from a photo. Gemini also reads signs, listens to announcements and answers questions. Live data comes from TAGO bus arrivals, the U-BUS route engine and the Kakao place search API.\r
+\r
+      I made 17 versions of the working model. Version 5 moved the battery behind the ear for balance. After feedback on November 20 that it was heavy and kept falling off, I cut it from about 41 g (v11) to about 21 g (v13).\r
+    note: The final unit speaks through bone conduction. In this prototype the voice comes from the tablet or a speaker.\r
+    ko:\r
+      section: 작동 프로토타입\r
+      text: |\r
+        실제 버스와 질문으로 시험하기 위해 작동 프로토타입을 만들었습니다. 겉모습을 보여 주는 제품 모델과 따로, 전자 부품을 넣은 작동모델입니다. XIAO ESP32S3 Sense 보드(OV3660 카메라, 마이크), 소형 리튬폴리머 배터리, 안테나, 스위치를 넣었고, Wi-Fi로 640 × 480 영상, 1600 × 1200 사진, 16 kHz 음성을 노트북 서버에 보냅니다.\r
+\r
+        서버에서는 YOLO로 영상 속 버스를 찾고, 다섯 프레임 연속으로 버스가 잡히면 Gemini가 사진에서 노선 번호를 읽습니다. 표지판 읽기, 안내 방송 듣기, 질문 답변도 Gemini가 맡습니다. 실시간 정보는 TAGO 버스 도착 정보, U-BUS 경로 엔진, 카카오 장소 검색 API에서 가져옵니다.\r
+\r
+        작동모델은 버전 17까지 만들었습니다. 버전 5에서 배터리를 귀 뒤로 옮겨 무게 중심을 맞췄고, 11월 20일 "무겁고 잘 떨어진다"는 피드백을 받은 뒤 약 41 g(v11)에서 약 21 g(v13)으로 줄였습니다.\r
+      note: 완성 제품은 골전도로 안내하지만, 이 프로토타입에서는 태블릿이나 스피커로 소리를 냅니다.\r
+  - image: working_ear\r
+    side: true\r
+    caption: "Working model render: the electronics body on the ear"\r
+    ko:\r
+      caption: "작동모델 렌더: 전자 부품이 든 몸체를 귀에 건 모습"\r
+  - image: flowc_en\r
+    caption: "How it works. Black: unit and tablet, grey: laptop server, yellow: Gemini"\r
+    ko:\r
+      image: flowc_ko\r
+      caption: "작동 구조. 검정은 유닛과 태블릿, 회색은 노트북 서버, 노랑은 Gemini"\r
+  - image: models_working   # PSSD 09_Images/4_렌더/2_작동모델 w05–w17을 같은 축척으로 한 장에 (2026-12-08, source/design/along/scripts/make_lineups.py, 원본 source/.../models/)\r
+    caption: "Working model versions 5–17, rendered at the same scale"\r
+    ko:\r
+      caption: "작동모델 버전 5–17, 같은 축척의 렌더"\r
+\r
+  - section: Test results\r
+    stats:\r
+      - value: 2.3 s\r
+        label: To find bus 1115 in a photo and read the number\r
+      - value: 0.4 → 13 fps\r
+        label: Video, after seating the antenna and using a laptop hotspot\r
+      - value: 1.5–2.9 s\r
+        label: To answer, on the paid AI tier from Dec 4 (5–30 s before)\r
+    text: |\r
+      I tested it at school and at home by talking to it. Shown a photo of bus 1115 on a phone screen, it found the bus and read the number in 2.3 seconds. Asked "Is there a pharmacy nearby?", it found one 289 m away. Asked how to get from UNIST to Gonguptap, it gave a 45-minute route: bus 1115, then a change to the 1703 at Cheonsang. In English, "How do I get to Ulsan University from here?" returned the 743, 40 minutes.\r
+\r
+      There were problems along the way. At first it made up an answer when asked about the weather, so I changed it to say it can't check. On the school Wi-Fi, a loose antenna held the video to 0.4 frames a second. Seated properly it reached 5, and 13 on a laptop hotspot. The free AI tier took 5–30 seconds to answer, close to a minute at busy times, so I moved to the paid tier on December 4. After that it answered in 1.5–2.9 seconds in English and Korean, live transit questions included. The unit has no GPS, so I fixed the starting point to UNIST.\r
+    ko:\r
+      section: 시험 결과\r
+      stats:\r
+        - value: 2.3초\r
+          label: 사진 속 1115번 버스를 찾아 번호를 읽기까지\r
+        - value: 0.4 → 13 fps\r
+          label: 영상, 안테나를 제대로 끼우고 노트북 핫스팟을 쓴 뒤\r
+        - value: 1.5–2.9초\r
+          label: 질문에 답하기까지, 12월 4일 유료 AI로 바꾼 뒤 (전엔 5–30초)\r
+      text: |\r
+        학교와 집에서 직접 말을 걸어 시험했습니다. 휴대폰 화면에 띄운 1115번 버스 사진은 2.3초 만에 찾아 번호를 읽었습니다. "근처에 약국 있어?"라고 물으면 289 m 떨어진 약국을 찾았고, UNIST에서 공업탑 가는 길을 물으면 1115번을 타고 천상에서 1703번으로 갈아타는 45분 경로를 안내했습니다. 영어로 "How do I get to Ulsan University from here?"라고 물었을 때는 743번, 40분 경로를 답했습니다.\r
+\r
+        문제도 있었습니다. 처음에는 날씨를 물으면 없는 정보를 지어내서, 확인할 수 없는 정보는 확인할 수 없다고 답하도록 고쳤습니다. 학교 Wi-Fi에서는 안테나가 덜 끼워져 영상이 초당 0.4프레임밖에 나오지 않았습니다. 안테나를 제대로 끼우자 5프레임, 노트북 핫스팟에서는 13프레임까지 올라갔습니다. 무료 AI는 답변에 5–30초, 붐빌 때는 1분 가까이 걸려서 12월 4일 유료로 바꿨고, 그 뒤로는 영어와 한국어, 실시간 교통 질문 모두 1.5–2.9초 안에 답했습니다. 유닛에는 GPS가 없어서 출발 지점을 UNIST로 고정했습니다.\r
+\r
+  - section: Development\r
+    text: |\r
+      I made 18 versions of the product model in four weeks. The first ones followed a band around the head, and version 12 was the first that looked like a product. Version 13 separated the ear hook from the body and made it in three sizes. Version 15 added the magnet joint and a separate touch plate, and version 16 the camera window, mic holes and charging pins. Version 18 went to an outside print shop on November 22.\r
+\r
+      Below are photos from October to December: a shop visit to try bone-conduction headsets, ear hook sketches, the first camera test, the product model and the working prototype.\r
+    note: "This project is still in progress. The show runs Dec 11–17, 2026."\r
+    ko:\r
+      section: 개발 과정\r
+      text: |\r
+        제품 모델은 4주 동안 18개 버전을 만들었습니다. 처음에는 머리를 감싸는 밴드 형태였고, 버전 12에서 처음으로 제품다운 형태가 나왔습니다. 버전 13에서 고리를 몸체와 분리해 세 가지 크기로 만들었습니다. 이어서 버전 15에 자석 이음과 별도 터치 판을, 버전 16에 카메라 창, 마이크 구멍, 충전 핀을 추가했습니다. 버전 18은 11월 22일 출력 업체에 맡겼습니다.\r
+\r
+        아래는 10월부터 12월까지 작업하며 찍은 사진입니다. 골전도 헤드셋 매장 방문, 고리 스케치, 첫 카메라 시험, 제품 모델, 작동 프로토타입 순서입니다.\r
+      note: "진행 중인 프로젝트입니다. 전시는 2026년 12월 11–17일입니다."\r
+  - image: models_product   # PSSD 09_Images/4_렌더/3_상용모델 p01–p18을 같은 축척으로 한 장에 (2026-12-08)\r
+    caption: "Product model versions 1–18, rendered at the same scale"\r
+    ko:\r
+      caption: "제품 모델 버전 1–18, 같은 축척의 렌더"\r
+  - grid: process   # 파일 번호 = PSSD 작업 기록 gallery 번호 (01 · 09는 위에서 따로 씀, 02는 조사 옆 사진 pilot_ubus)\r
+    caption: "Oct 7 – Dec 4, 2026"\r
+    ko:\r
+      caption: "2026년 10월 7일 – 12월 4일"\r
+\r
+ko:\r
+  summary: "버스로 하루 여러 곳을 다니면 도착 시간을 계속 확인하고 다시 계산해야 합니다. Along은 귀에 거는 유닛으로, 그날 일정과 실시간 버스 정보를 바탕으로 언제 나가서 어떤 버스를 타고 어디서 내릴지 말로 알려 줍니다. 리서치부터 유닛과 앱 디자인, 작동 프로토타입까지 혼자 진행했습니다."\r
+  tags: [수업 프로젝트]\r
+  title: Along\r
+  subtitle: 개인용 이동 비서   # 전시 리플렛 확정 글(07_public_info/13_exhibit_personal-info) "개인용 이동 비서"와 같게 (12/8, 전엔 "나만의 이동 비서")\r
+  meta:\r
+    유형: 수업 프로젝트\r
+    역할: 리서치, 제품과 앱 디자인, 작동 프로토타입\r
+    팀: "개인 프로젝트"\r
+    기간: 2026.09 - 현재\r
+    도구: Figma, Rhino, Vizcom, Gemini, Claude Code\r
+    지도: James Andrew Self 교수, UNIST\r
+    전시: SIGHT, UNIST 디자인학과 졸업전시, 2026.12.11–12.17\r
+  description: |\r
+    Along은 버스로 하루 여러 곳을 다니는 사람을 위한 개인용 이동 비서입니다. 화면 없이 귀에 거는 유닛이 그날 일정과 실시간 버스 정보를 바탕으로 언제 나가서 어떤 버스를 타고 어디서 내릴지 말로 알려 줍니다.\r
+\r
+    정류장에서는 유닛의 카메라로 탈 버스를 확인하고, 버스 안에서는 마이크로 안내 방송을 듣습니다. 버스를 놓치면 다음 일정에 늦지 않는 다른 버스를 제안하고, 사용자는 터치 판을 눌러 답합니다. 유닛과 앱, 둘을 잇는 서버 시스템을 디자인했고, 버스 번호를 읽고 말로 한 질문에 답하는 작동 프로토타입을 만들었습니다.\r
 `,br=`title: Lightwave Oven Redesign
 subtitle: LG Objet Collection Lightwave Oven Redesign
 year: 2026
@@ -760,85 +760,85 @@ ko:
     한국 20대 상당수는 뉴스를 일부러 피합니다. 뉴스가 피곤하고, 극단적인 의견에 거부감이 들기 때문입니다. 이 문제를 풀겠다며 "반대쪽 의견"을 보여 주는 플랫폼은 오히려 거부감을 키웁니다.
 
     NAVATAR는 독자의 뉴스 소비 퍼소나를 진단하고, 읽는 방식에 맞는 탐색 도구를 주는 서비스입니다. LLM(Gemini, Claude)으로 기사를 다시 구성하는 웹 프로토타입으로 만들었습니다. 8명 인터뷰에서 퍼소나 4종을 찾았고, 23명 A/B 테스트에서는 도구가 도움이 되지만 고정되거나 강요되는 부분은 여전히 부담이 된다는 점을 확인했습니다. 그래서 최종 디자인에서는 무엇을, 어떤 순서로 볼지 독자가 정합니다.
-`,Sr=`title: Oum (오음)
-subtitle: Modernization of Gayageum
-year: 2025
-date: '2025-06'      # 추정 — 실제 달 확인 필요
-tags: [Course Project]
-order: 5
-hero_text: Main Project Image
-
-meta:
-  Type: Course Project (Product Design)
-  Role: Lead Designer, Interaction Designer
-  # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명
-  Team: "Ahyoung Choi, Kyeongseok Lee, Suae Lee, Hyodong Cho"
-  Period: 2025
-  Tools: SolidWorks, KeyShot, Premiere Pro, After Effects, Figma
-
-# 개요 · 섹션: 오음 발표 슬라이드(사이트 사진)와 옛 사이트 oum.html 요약 (2026-11-23)
-# 사진 이름 (11/23 내용대로 바꿈): research1–18 리서치 · brand1–3 브랜드 · yeul_hero + yeul1–9 율 · zyn_hero + zyn1–11 진
-description: |
-  Almost everyone in Korea knows the gayageum, but few have ever played one. We kept the instrument's signature plucking technique and split the product by who plays it: **Yeul**, an electronic gayageum for beginners, and **ZYN**, a MIDI controller for music producers, under one brand, **Oum (五音)**.
-
-blocks:
-  - section: Research
-    text: |
-      In surveys of 52 Koreans and 16 non-Koreans, interest in Korean traditional music was high, yet very few respondents had ever played the gayageum. When our team learned to play it ourselves and interviewed a professional player, plucking turned out to be easier than expected, but posture, telling the strings apart, and controlling finger pressure made it hard to learn alone.
-
-      The player's suggestions for beginners were better tuning, string structure, and visual aids, while keeping traditional elements such as the anjok (bridge) and hyeonchim. Comparing playing techniques across string instruments, we settled on **plucking (뜯기)**: delicate fingerwork with rich tonal expression, which gives beginners a fresh sensory experience and musicians a deeper expressive tool.
-    ko:
-      section: 리서치
-      text: |
-        한국인 52명, 외국인 16명에게 설문해 보니 국악에 관심은 많았지만 가야금을 직접 연주해 본 사람은 드물었습니다. 팀원들이 가야금을 직접 배워 보고 연주자를 인터뷰해 보니, 줄을 뜯는 동작은 생각보다 쉬웠지만 자세와 줄 구분, 누르는 힘 조절 때문에 혼자 배우기는 어려웠습니다.
-
-        연주자는 입문자를 위해 조율, 줄 구조, 시각 보조를 개선하되 안족, 현침 같은 전통 요소는 지키자고 했습니다. 현악기들의 연주법을 비교한 끝에 **뜯기**에 집중했습니다. 뜯기는 섬세한 손끝 움직임으로 풍부한 음색을 내는 주법이라, 입문자에게는 새로운 감각을, 연주자에게는 더 깊은 표현 수단을 줄 수 있습니다.
-  - gallery: research
-    caption: "Desk research, surveys, hands-on sessions, and an interview with a gayageum player"
-    ko:
-      caption: "데스크 리서치, 설문, 직접 배워 보기, 가야금 연주자 인터뷰"
-
-  - section: "Yeul: for beginners"
-    text: |
-      An electronic gayageum that keeps the traditional form and playing method. The curve of the anjok naturally separates the playing zones for each hand, and LED backlighting and speakers along the strings guide the player. Speakers at both ends, a rechargeable battery, and Bluetooth let it be played right on a desk.
-    ko:
-      section: "율 (Yeul): 입문자용"
-      text: |
-        전통 가야금의 형태와 연주법을 이어받은 전자 가야금입니다. 안족의 곡선이 양손의 연주 영역을 자연스럽게 나누고, 줄을 따라 흐르는 LED 조명이 연주를 돕습니다. 양 끝 스피커와 충전식 배터리, 블루투스를 넣어 책상 위에서도 바로 연주할 수 있습니다.
-  - image: yeul_hero
-  - gallery: yeul
-
-  - section: "ZYN: for musicians"
-    text: |
-      A MIDI controller that replaces the strings with silicone blocks, so producers can pluck and press with the elasticity of a real string and control bending sounds by touch instead of mouse automation. Seven strings cover the seven most-used notes of one octave, and its straight-lined body sits naturally next to existing production gear.
-    ko:
-      section: "진 (ZYN): 프로듀서용"
-      text: |
-        줄 대신 실리콘 블록을 넣은 MIDI 컨트롤러입니다. 실제 줄처럼 탄성이 있어 뜯고 누를 수 있고, 마우스로 오토메이션을 그리는 대신 손끝으로 벤딩 사운드를 조절합니다. 자주 쓰는 일곱 음을 일곱 줄에 담았고, 기존 작곡 장비 옆에 두기 좋도록 직선 형태로 만들었습니다.
-  - image: zyn_hero
-  - gallery: zyn
-
-  - section: Brand
-    text: |
-      The two products share one brand, **Oum (五音)**, named after the traditional grouping of Korean consonants into five sounds by where they are pronounced. The slogan is "Touch the Past, Play the Now", and the logo draws on traditional patterns and the curves of the instrument.
-    ko:
-      section: 브랜드
-      text: |
-        브랜드 이름 **오음(Oum)**은 한글 자음을 소리 나는 자리에 따라 다섯으로 나눈 '오음(五音)'에서 따왔습니다. 슬로건은 "Touch the Past, Play the Now"이고, 로고는 전통 문양과 악기의 곡선에서 가져왔습니다.
-  - gallery: brand
-
-ko:
-  tags: [수업 프로젝트]
-  title: 오음 (Oum)
-  subtitle: 가야금의 현대화
-  meta:
-    유형: 수업 프로젝트 (제품 디자인)
-    역할: 리드 디자이너, 인터랙션 디자인
-    팀: "최아영, 이경석, 이수애, 조효동"
-    기간: 2025
-    도구: SolidWorks, KeyShot, Premiere Pro, After Effects, Figma
-  description: |
-    가야금은 누구나 아는 악기지만 직접 연주해 본 사람은 드뭅니다. 가야금만의 손끝 표현인 '뜯기' 주법은 살리고, 쓰는 사람에 따라 제품을 둘로 나눴습니다. 입문자를 위한 전자 가야금 **율(Yeul)**과 음악 프로듀서를 위한 MIDI 컨트롤러 **진(ZYN)**을 브랜드 **오음(Oum)**으로 묶었습니다.
+`,Sr=`title: Oum (오음)\r
+subtitle: Modernization of Gayageum\r
+year: 2025\r
+date: '2025-06'      # 추정 — 실제 달 확인 필요\r
+tags: [Course Project]\r
+order: 5\r
+hero_text: Main Project Image\r
+\r
+meta:\r
+  Type: Course Project (Product Design)\r
+  Role: Interaction Designer   # 2026-12-09 사용자: 리드 디자이너 빼고 인터랙션 디자이너만\r
+  # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명\r
+  Team: "Ahyoung Choi, Kyeongseok Lee, Suae Lee, Hyodong Cho"\r
+  Period: 2025\r
+  Tools: SolidWorks, KeyShot, Premiere Pro, After Effects, Figma\r
+\r
+# 개요 · 섹션: 오음 발표 슬라이드(사이트 사진)와 옛 사이트 oum.html 요약 (2026-11-23)\r
+# 사진 이름 (11/23 내용대로 바꿈): research1–18 리서치 · brand1–3 브랜드 · yeul_hero + yeul1–9 율 · zyn_hero + zyn1–11 진\r
+description: |\r
+  Almost everyone in Korea knows the gayageum, but few have ever played one. We kept the instrument's signature plucking technique and split the product by who plays it: **Yeul**, an electronic gayageum for beginners, and **ZYN**, a MIDI controller for music producers, under one brand, **Oum (五音)**.\r
+\r
+blocks:\r
+  - section: Research\r
+    text: |\r
+      In surveys of 52 Koreans and 16 non-Koreans, interest in Korean traditional music was high, yet very few respondents had ever played the gayageum. When our team learned to play it ourselves and interviewed a professional player, plucking turned out to be easier than expected, but posture, telling the strings apart, and controlling finger pressure made it hard to learn alone.\r
+\r
+      The player's suggestions for beginners were better tuning, string structure, and visual aids, while keeping traditional elements such as the anjok (bridge) and hyeonchim. Comparing playing techniques across string instruments, we settled on **plucking (뜯기)**: delicate fingerwork with rich tonal expression, which gives beginners a fresh sensory experience and musicians a deeper expressive tool.\r
+    ko:\r
+      section: 리서치\r
+      text: |\r
+        한국인 52명, 외국인 16명에게 설문해 보니 국악에 관심은 많았지만 가야금을 직접 연주해 본 사람은 드물었습니다. 팀원들이 가야금을 직접 배워 보고 연주자를 인터뷰해 보니, 줄을 뜯는 동작은 생각보다 쉬웠지만 자세와 줄 구분, 누르는 힘 조절 때문에 혼자 배우기는 어려웠습니다.\r
+\r
+        연주자는 입문자를 위해 조율, 줄 구조, 시각 보조를 개선하되 안족, 현침 같은 전통 요소는 지키자고 했습니다. 현악기들의 연주법을 비교한 끝에 **뜯기**에 집중했습니다. 뜯기는 섬세한 손끝 움직임으로 풍부한 음색을 내는 주법이라, 입문자에게는 새로운 감각을, 연주자에게는 더 깊은 표현 수단을 줄 수 있습니다.\r
+  - gallery: research\r
+    caption: "Desk research, surveys, hands-on sessions, and an interview with a gayageum player"\r
+    ko:\r
+      caption: "데스크 리서치, 설문, 직접 배워 보기, 가야금 연주자 인터뷰"\r
+\r
+  - section: "Yeul: for beginners"\r
+    text: |\r
+      An electronic gayageum that keeps the traditional form and playing method. The curve of the anjok naturally separates the playing zones for each hand, and LED backlighting and speakers along the strings guide the player. Speakers at both ends, a rechargeable battery, and Bluetooth let it be played right on a desk.\r
+    ko:\r
+      section: "율 (Yeul): 입문자용"\r
+      text: |\r
+        전통 가야금의 형태와 연주법을 이어받은 전자 가야금입니다. 안족의 곡선이 양손의 연주 영역을 자연스럽게 나누고, 줄을 따라 흐르는 LED 조명이 연주를 돕습니다. 양 끝 스피커와 충전식 배터리, 블루투스를 넣어 책상 위에서도 바로 연주할 수 있습니다.\r
+  - image: yeul_hero\r
+  - gallery: yeul\r
+\r
+  - section: "ZYN: for musicians"\r
+    text: |\r
+      A MIDI controller that replaces the strings with silicone blocks, so producers can pluck and press with the elasticity of a real string and control bending sounds by touch instead of mouse automation. Seven strings cover the seven most-used notes of one octave, and its straight-lined body sits naturally next to existing production gear.\r
+    ko:\r
+      section: "진 (ZYN): 프로듀서용"\r
+      text: |\r
+        줄 대신 실리콘 블록을 넣은 MIDI 컨트롤러입니다. 실제 줄처럼 탄성이 있어 뜯고 누를 수 있고, 마우스로 오토메이션을 그리는 대신 손끝으로 벤딩 사운드를 조절합니다. 자주 쓰는 일곱 음을 일곱 줄에 담았고, 기존 작곡 장비 옆에 두기 좋도록 직선 형태로 만들었습니다.\r
+  - image: zyn_hero\r
+  - gallery: zyn\r
+\r
+  - section: Brand\r
+    text: |\r
+      The two products share one brand, **Oum (五音)**, named after the traditional grouping of Korean consonants into five sounds by where they are pronounced. The slogan is "Touch the Past, Play the Now", and the logo draws on traditional patterns and the curves of the instrument.\r
+    ko:\r
+      section: 브랜드\r
+      text: |\r
+        브랜드 이름 **오음(Oum)**은 한글 자음을 소리 나는 자리에 따라 다섯으로 나눈 '오음(五音)'에서 따왔습니다. 슬로건은 "Touch the Past, Play the Now"이고, 로고는 전통 문양과 악기의 곡선에서 가져왔습니다.\r
+  - gallery: brand\r
+\r
+ko:\r
+  tags: [수업 프로젝트]\r
+  title: 오음 (Oum)\r
+  subtitle: 가야금의 현대화\r
+  meta:\r
+    유형: 수업 프로젝트 (제품 디자인)\r
+    역할: 인터랙션 디자이너\r
+    팀: "최아영, 이경석, 이수애, 조효동"\r
+    기간: 2025\r
+    도구: SolidWorks, KeyShot, Premiere Pro, After Effects, Figma\r
+  description: |\r
+    가야금은 누구나 아는 악기지만 직접 연주해 본 사람은 드뭅니다. 가야금만의 손끝 표현인 '뜯기' 주법은 살리고, 쓰는 사람에 따라 제품을 둘로 나눴습니다. 입문자를 위한 전자 가야금 **율(Yeul)**과 음악 프로듀서를 위한 MIDI 컨트롤러 **진(ZYN)**을 브랜드 **오음(Oum)**으로 묶었습니다.\r
 `,Cr=`title: U-BUS
 subtitle: Proactive Nudge-based Transit Assistant Agent for Small/Mid-sized Cities
 year: 2026
@@ -2168,168 +2168,169 @@ $&`).replace(/(?:^|\n)([\t ].*)(?:([\n\t ]*)\n(?![\n\t ]))?/g,`$1$2`).replace(/\
 `)+1;for(;e!==0;)this.onNewLine(this.offset+e),e=this.source.indexOf(`
 `,e)+1}yield*this.pop();break;default:yield*this.pop(),yield*this.step()}}*blockMap(e){let t=e.items[e.items.length-1];switch(this.type){case`newline`:if(this.onKeyLine=!1,t.value){let n=`end`in t.value?t.value.end:void 0;(Array.isArray(n)?n[n.length-1]:void 0)?.type===`comment`?n?.push(this.sourceToken):e.items.push({start:[this.sourceToken]})}else t.sep?t.sep.push(this.sourceToken):t.start.push(this.sourceToken);return;case`space`:case`comment`:if(t.value)e.items.push({start:[this.sourceToken]});else if(t.sep)t.sep.push(this.sourceToken);else{if(this.atIndentedComment(t.start,e.indent)){let n=e.items[e.items.length-2]?.value?.end;if(Array.isArray(n)){Array.prototype.push.apply(n,t.start),n.push(this.sourceToken),e.items.pop();return}}t.start.push(this.sourceToken)}return}if(this.indent>=e.indent){let n=!this.onKeyLine&&this.indent===e.indent,r=n&&(t.sep||t.explicitKey)&&this.type!==`seq-item-ind`,i=[];if(r&&t.sep&&!t.value){let n=[];for(let r=0;r<t.sep.length;++r){let i=t.sep[r];switch(i.type){case`newline`:n.push(r);break;case`space`:break;case`comment`:i.indent>e.indent&&(n.length=0);break;default:n.length=0}}n.length>=2&&(i=t.sep.splice(n[1]))}switch(this.type){case`anchor`:case`tag`:r||t.value?(i.push(this.sourceToken),e.items.push({start:i}),this.onKeyLine=!0):t.sep?t.sep.push(this.sourceToken):t.start.push(this.sourceToken);return;case`explicit-key-ind`:!t.sep&&!t.explicitKey?(t.start.push(this.sourceToken),t.explicitKey=!0):r||t.value?(i.push(this.sourceToken),e.items.push({start:i,explicitKey:!0})):this.stack.push({type:`block-map`,offset:this.offset,indent:this.indent,items:[{start:[this.sourceToken],explicitKey:!0}]}),this.onKeyLine=!0;return;case`map-value-ind`:if(t.explicitKey)if(!t.sep)if(wf(t.start,`newline`))Object.assign(t,{key:null,sep:[this.sourceToken]});else{let e=Of(t.start);this.stack.push({type:`block-map`,offset:this.offset,indent:this.indent,items:[{start:e,key:null,sep:[this.sourceToken]}]})}else if(t.value)e.items.push({start:[],key:null,sep:[this.sourceToken]});else if(wf(t.sep,`map-value-ind`))this.stack.push({type:`block-map`,offset:this.offset,indent:this.indent,items:[{start:i,key:null,sep:[this.sourceToken]}]});else if(Ef(t.key)&&!wf(t.sep,`newline`)){let e=Of(t.start),n=t.key,r=t.sep;r.push(this.sourceToken),delete t.key,delete t.sep,this.stack.push({type:`block-map`,offset:this.offset,indent:this.indent,items:[{start:e,key:n,sep:r}]})}else i.length>0?t.sep=t.sep.concat(i,this.sourceToken):t.sep.push(this.sourceToken);else t.sep?t.value||r?e.items.push({start:i,key:null,sep:[this.sourceToken]}):wf(t.sep,`map-value-ind`)?this.stack.push({type:`block-map`,offset:this.offset,indent:this.indent,items:[{start:[],key:null,sep:[this.sourceToken]}]}):t.sep.push(this.sourceToken):Object.assign(t,{key:null,sep:[this.sourceToken]});this.onKeyLine=!0;return;case`alias`:case`scalar`:case`single-quoted-scalar`:case`double-quoted-scalar`:{let n=this.flowScalar(this.type);r||t.value?(e.items.push({start:i,key:n,sep:[]}),this.onKeyLine=!0):t.sep?this.stack.push(n):(Object.assign(t,{key:n,sep:[]}),this.onKeyLine=!0);return}default:{let r=this.startBlockValue(e);if(r){if(r.type===`block-seq`){if(!t.explicitKey&&t.sep&&!wf(t.sep,`newline`)){yield*this.pop({type:`error`,offset:this.offset,message:`Unexpected block-seq-ind on same line with key`,source:this.source});return}}else n&&e.items.push({start:i});this.stack.push(r);return}}}}yield*this.pop(),yield*this.step()}*blockSequence(e){let t=e.items[e.items.length-1];switch(this.type){case`newline`:if(t.value){let n=`end`in t.value?t.value.end:void 0;(Array.isArray(n)?n[n.length-1]:void 0)?.type===`comment`?n?.push(this.sourceToken):e.items.push({start:[this.sourceToken]})}else t.start.push(this.sourceToken);return;case`space`:case`comment`:if(t.value)e.items.push({start:[this.sourceToken]});else{if(this.atIndentedComment(t.start,e.indent)){let n=e.items[e.items.length-2]?.value?.end;if(Array.isArray(n)){Array.prototype.push.apply(n,t.start),n.push(this.sourceToken),e.items.pop();return}}t.start.push(this.sourceToken)}return;case`anchor`:case`tag`:if(t.value||this.indent<=e.indent)break;t.start.push(this.sourceToken);return;case`seq-item-ind`:if(this.indent!==e.indent)break;t.value||wf(t.start,`seq-item-ind`)?e.items.push({start:[this.sourceToken]}):t.start.push(this.sourceToken);return}if(this.indent>e.indent){let t=this.startBlockValue(e);if(t){this.stack.push(t);return}}yield*this.pop(),yield*this.step()}*flowCollection(e){let t=e.items[e.items.length-1];if(this.type===`flow-error-end`){let e;do yield*this.pop(),e=this.peek(1);while(e&&e.type===`flow-collection`)}else if(e.end.length===0){switch(this.type){case`comma`:case`explicit-key-ind`:!t||t.sep?e.items.push({start:[this.sourceToken]}):t.start.push(this.sourceToken);return;case`map-value-ind`:!t||t.value?e.items.push({start:[],key:null,sep:[this.sourceToken]}):t.sep?t.sep.push(this.sourceToken):Object.assign(t,{key:null,sep:[this.sourceToken]});return;case`space`:case`comment`:case`newline`:case`anchor`:case`tag`:!t||t.value?e.items.push({start:[this.sourceToken]}):t.sep?t.sep.push(this.sourceToken):t.start.push(this.sourceToken);return;case`alias`:case`scalar`:case`single-quoted-scalar`:case`double-quoted-scalar`:{let n=this.flowScalar(this.type);!t||t.value?e.items.push({start:[],key:n,sep:[]}):t.sep?this.stack.push(n):Object.assign(t,{key:n,sep:[]});return}case`flow-map-end`:case`flow-seq-end`:e.end.push(this.sourceToken);return}let n=this.startBlockValue(e);n?this.stack.push(n):(yield*this.pop(),yield*this.step())}else{let t=this.peek(2);if(t.type===`block-map`&&(this.type===`map-value-ind`&&t.indent===e.indent||this.type===`newline`&&!t.items[t.items.length-1].sep))yield*this.pop(),yield*this.step();else if(this.type===`map-value-ind`&&t.type!==`flow-collection`){let n=Of(Df(t));kf(e);let r=e.end.splice(1,e.end.length);r.push(this.sourceToken);let i={type:`block-map`,offset:e.offset,indent:e.indent,items:[{start:n,key:e,sep:r}]};this.onKeyLine=!0,this.stack[this.stack.length-1]=i}else yield*this.lineEnd(e)}}flowScalar(e){if(this.onNewLine){let e=this.source.indexOf(`
 `)+1;for(;e!==0;)this.onNewLine(this.offset+e),e=this.source.indexOf(`
-`,e)+1}return{type:e,offset:this.offset,indent:this.indent,source:this.source}}startBlockValue(e){switch(this.type){case`alias`:case`scalar`:case`single-quoted-scalar`:case`double-quoted-scalar`:return this.flowScalar(this.type);case`block-scalar-header`:return{type:`block-scalar`,offset:this.offset,indent:this.indent,props:[this.sourceToken],source:``};case`flow-map-start`:case`flow-seq-start`:return{type:`flow-collection`,offset:this.offset,indent:this.indent,start:this.sourceToken,items:[],end:[]};case`seq-item-ind`:return{type:`block-seq`,offset:this.offset,indent:this.indent,items:[{start:[this.sourceToken]}]};case`explicit-key-ind`:{this.onKeyLine=!0;let t=Of(Df(e));return t.push(this.sourceToken),{type:`block-map`,offset:this.offset,indent:this.indent,items:[{start:t,explicitKey:!0}]}}case`map-value-ind`:{this.onKeyLine=!0;let t=Of(Df(e));return{type:`block-map`,offset:this.offset,indent:this.indent,items:[{start:t,key:null,sep:[this.sourceToken]}]}}}return null}atIndentedComment(e,t){return this.type!==`comment`||this.indent<=t?!1:e.every(e=>e.type===`newline`||e.type===`space`)}*documentEnd(e){this.type!==`doc-mode`&&(e.end?e.end.push(this.sourceToken):e.end=[this.sourceToken],this.type===`newline`&&(yield*this.pop()))}*lineEnd(e){switch(this.type){case`comma`:case`doc-start`:case`doc-end`:case`flow-seq-end`:case`flow-map-end`:case`map-value-ind`:yield*this.pop(),yield*this.step();break;case`newline`:this.onKeyLine=!1;default:e.end?e.end.push(this.sourceToken):e.end=[this.sourceToken],this.type===`newline`&&(yield*this.pop())}}};function jf(e){let t=e.prettyErrors!==!1;return{lineCounter:e.lineCounter||t&&new Cf||null,prettyErrors:t}}function Mf(e,t={}){let{lineCounter:n,prettyErrors:r}=jf(t),i=new Af(n?.addNewLine),a=new lf(t),o=null;for(let t of a.compose(i.parse(e),!0,e.length))if(!o)o=t;else if(o.options.logLevel!==`silent`){o.errors.push(new Td(t.range.slice(0,2),`MULTIPLE_DOCS`,`Source contains multiple documents; please use YAML.parseAllDocuments()`));break}return r&&n&&(o.errors.forEach(Dd(e,n)),o.warnings.forEach(Dd(e,n))),o}function Nf(e,t,n){let r;typeof t==`function`?r=t:n===void 0&&t&&typeof t==`object`&&(n=t);let i=Mf(e,n);if(!i)return null;if(i.warnings.forEach(e=>su(i.options.logLevel,e)),i.errors.length>0){if(i.options.logLevel!==`silent`)throw i.errors[0];i.errors=[]}return i.toJS(Object.assign({reviver:r},n))}var Pf=`name: KYEONGSEOK LEE
-landing_name: Kyeongseok Lee   # 첫 페이지 가운데 이름
-email: lks020305@gmail.com
-phone: +82 10-7259-3050
-instagram: https://www.instagram.com/isomerlee/
-linkedin: https://www.linkedin.com/in/kyeongseok-lee-84745b369/
-# CV PDF 다운로드 버튼 (public/ 안 파일). 한국어 2쪽 CV, Figma Portfolio-2027 \`cv\` 페이지에서 내보냄 (2026-11-23)
-#   원본: 98_Source/Personal/KyeongseokLee_CV.pdf — CV를 고치면 두 곳 모두 바꾼다 (2026-12-08 cv_1208.pdf 로 바꿈)
-cv_pdf: KyeongseokLee_CV.pdf
-# portfolio_pdf: 포트폴리오 PDF 다운로드 버튼 (public/ 안 파일 이름). 2026-11-23 사용자 요청으로 뺌 —
-#   옛 PDF(2026-07, 대학원용)라서. 원본은 98_Source/Portfolio_PDF/. 다시 넣으려면 public/에 파일을 두고 이 줄을 살린다
-
-sections:
-  # 11/22: 대학원용 Research Topics 를 빼고 짧은 소개로 바꿈 (학력은 아래 Education 에 있으니 소개엔 안 씀)
-  - title: About
-    text: I work across user research, service planning, and prototypes I build with vibe coding and test in the field. I also plan and run performances and events in my local scene.
-
-  - title: Education
-    items:
-      - title: UNIST (Ulsan National Institute of Science and Technology), Ulsan, Korea
-        date: Mar 2021 – Feb 2027 (Expected)
-        role: B.S. in Design
-
-  - title: Work Experience
-    items:
-      - title: NEWWAYS – Reboot Nam-gu Project, Ulsan, Korea
-        date: Sep 2026 – Present
-        role: Partner PM
-      - title: Expressive Computing Lab, UNIST, Korea
-        date: Jul 2025 – Present   # 11/23: 2022.12–2023.04는 사용자 요청으로 뺌 (연구과제 참여 확인서 기준)
-        role: Undergraduate Intern
-      # 11/22: 연구과제 참여 확인서 기준으로 직함 · 기간 고침 (전엔 Part-time Designer, ~Nov 2022)
-      - title: OND Lab, UNIST, Korea
-        date: Mar 2022 – Dec 2022
-        role: Undergraduate Researcher
-
-  - title: Awards
-    items:
-      # 2026-12-03 사용자: AICP 성과발표회 우수상 (Straight Bow 팀, 이경호 교수 연구실, 시상식 2026-12-09). 근거: Pioneers 교육혁신팀 안내 메일, PROJ_AICP
-      - title: 2026 UNIST AI Challengers Program (AICP)
-        date: '2026'
-        role: Excellence Award (5-member team, feedback design for beginner violin practice)
-      - title: 2024 Defense Open Data Application Competition
-        date: '2024'
-        role: Excellence Award in Idea Planning (2nd Place)
-      - title: The 10th ROK Army Startup Competition
-        date: '2023'
-        role: Creativity Awards
-
-  # 원문: 2026 한국디자인학회 대학생 디자인 학술발표대회 (포스터, 발표논문집 수록)
-  # 제목 · 저자 출처: PROJ_UBUS 최종 포스터 PDF (2026-11-02)
-  - title: Publications
-    items:
-      - title: "U-BUS: A Proactive Nudge-based Transit Assistant Agent for Reducing Transfer Burden in Small/Mid-sized City Public Transit: Focusing on the Case of Ulsan"
-        date: Nov 2026
-        role: Kyeongseok Lee, Kyungho Lee. 2026 KSDS (Korean Society of Design Science) Undergraduate Design Conference, Poster
-
-  - title: Leadership
-    items:
-      - title: UNIST Design Department Student President
-        date: Jan 2026 – Present
-      - title: UNIST Student Council Design-Information Team
-        date: '2022'
-
-  - title: Performances
-    items:
-      - title: 표류 (drift)
-        date: Nov 2025
-        role: Visual Director, Lead Designer
-      - title: Industrial City
-        date: Nov 2024, Jan 2025
-        role: DJ, Visual Director
-      - title: Sauce Radio
-        date: 2024 - 2025
-        role: DJ, Visual Director
-
-  - title: Local Event
-    items:
-      - title: USB – Ulsan Skateboard Basement / Underground Scene Burrowing (with 215-SST)
-        date: Nov 2026
-        role: Main Director
-      - title: "CORTISOL: Ulsan Coffee Rave"
-        date: Sep 2025
-        role: General Director, DJ
-      - title: HURURUK Party
-        date: May 2025
-        role: General Director, Lead Designer, Music Director   # 2026-11-30 사용자: 변종훈과 공동 총괄 (전엔 Project Director)
-
-# 한국어 버전: 여기 있는 값이 한국어 화면에서 위 내용을 대신한다 (없는 값은 영문 그대로)
-ko:
-  name: 이경석
-  landing_name: 이경석
-  phone: 010-7259-3050
-  sections:
-    - title: 소개
-      text: 사용자 리서치부터 서비스 기획, 바이브 코딩으로 만든 프로토타입의 현장 테스트까지 해 왔습니다. 지역에서는 공연과 행사를 기획하고 운영합니다.
-
-    - title: 학력
-      items:
-        - title: UNIST (울산과학기술원), 울산
-          date: 2021.03 – 2027.02 (졸업 예정)
-          role: 디자인학과 학사
-
-    - title: 경력
-      items:
-        - title: NEWWAYS – 리부트 남구 프로젝트, 울산
-          date: 2026.09 – 현재
-          role: 파트너 PM
-        - title: Expressive Computing Lab, UNIST
-          date: 2025.07 – 현재
-          role: 학부 연구 인턴
-        - title: OND Lab, UNIST
-          date: 2022.03 – 2022.12
-          role: 학부 연구원
-
-    - title: 수상
-      items:
-        - title: 2026 UNIST 인공지능 챌린저스 프로그램 (AICP)
-          date: '2026'
-          role: 우수상 (5인 팀, 바이올린 연습 피드백 연구)
-        - title: 2024 국방 공공데이터 활용 경진대회
-          date: '2024'
-          role: 아이디어 기획 부문 우수상 (2위)
-        - title: 제10회 육군 창업경진대회
-          date: '2023'
-          role: 창의상
-
-    - title: 논문
-      items:
-        - title: "U-BUS: 지방도시 대중교통 환승 부담 완화를 위한 선제적 넛지 기반 교통 비서 에이전트 - 울산광역시 사례를 중심으로"
-          date: 2026.11
-          role: 이경석, 이경호. 2026 한국디자인학회 대학생 디자인 학술발표대회, 포스터
-
-    - title: 리더십
-      items:
-        - title: UNIST 디자인학과 학생회장
-          date: 2026.01 – 현재
-        - title: UNIST 총학생회 디자인정보팀
-          date: '2022'
-
-    - title: 공연
-      items:
-        - title: 표류 (drift)
-          date: 2025.11
-          role: 비주얼 디렉터, 리드 디자이너
-        - title: Industrial City
-          date: 2024.11, 2025.01
-          role: DJ, 비주얼 디렉터
-        - title: Sauce Radio
-          date: 2024 - 2025
-          role: DJ, 비주얼 디렉터
-
-    - title: 지역 행사
-      items:
-        - title: USB – Ulsan Skateboard Basement / Underground Scene Burrowing (215-SST를 초청)
-          date: 2026.11
-          role: 총괄 디렉터
-        - title: "코르티솔: 울산 커피 레이브 (CORTISOL)"
-          date: 2025.09
-          role: 총괄 디렉터, DJ
-        - title: 후루룩 파티 (HURURUK Party)
-          date: 2025.05
-          role: 총괄 디렉터, 리드 디자이너, 음악 감독
+`,e)+1}return{type:e,offset:this.offset,indent:this.indent,source:this.source}}startBlockValue(e){switch(this.type){case`alias`:case`scalar`:case`single-quoted-scalar`:case`double-quoted-scalar`:return this.flowScalar(this.type);case`block-scalar-header`:return{type:`block-scalar`,offset:this.offset,indent:this.indent,props:[this.sourceToken],source:``};case`flow-map-start`:case`flow-seq-start`:return{type:`flow-collection`,offset:this.offset,indent:this.indent,start:this.sourceToken,items:[],end:[]};case`seq-item-ind`:return{type:`block-seq`,offset:this.offset,indent:this.indent,items:[{start:[this.sourceToken]}]};case`explicit-key-ind`:{this.onKeyLine=!0;let t=Of(Df(e));return t.push(this.sourceToken),{type:`block-map`,offset:this.offset,indent:this.indent,items:[{start:t,explicitKey:!0}]}}case`map-value-ind`:{this.onKeyLine=!0;let t=Of(Df(e));return{type:`block-map`,offset:this.offset,indent:this.indent,items:[{start:t,key:null,sep:[this.sourceToken]}]}}}return null}atIndentedComment(e,t){return this.type!==`comment`||this.indent<=t?!1:e.every(e=>e.type===`newline`||e.type===`space`)}*documentEnd(e){this.type!==`doc-mode`&&(e.end?e.end.push(this.sourceToken):e.end=[this.sourceToken],this.type===`newline`&&(yield*this.pop()))}*lineEnd(e){switch(this.type){case`comma`:case`doc-start`:case`doc-end`:case`flow-seq-end`:case`flow-map-end`:case`map-value-ind`:yield*this.pop(),yield*this.step();break;case`newline`:this.onKeyLine=!1;default:e.end?e.end.push(this.sourceToken):e.end=[this.sourceToken],this.type===`newline`&&(yield*this.pop())}}};function jf(e){let t=e.prettyErrors!==!1;return{lineCounter:e.lineCounter||t&&new Cf||null,prettyErrors:t}}function Mf(e,t={}){let{lineCounter:n,prettyErrors:r}=jf(t),i=new Af(n?.addNewLine),a=new lf(t),o=null;for(let t of a.compose(i.parse(e),!0,e.length))if(!o)o=t;else if(o.options.logLevel!==`silent`){o.errors.push(new Td(t.range.slice(0,2),`MULTIPLE_DOCS`,`Source contains multiple documents; please use YAML.parseAllDocuments()`));break}return r&&n&&(o.errors.forEach(Dd(e,n)),o.warnings.forEach(Dd(e,n))),o}function Nf(e,t,n){let r;typeof t==`function`?r=t:n===void 0&&t&&typeof t==`object`&&(n=t);let i=Mf(e,n);if(!i)return null;if(i.warnings.forEach(e=>su(i.options.logLevel,e)),i.errors.length>0){if(i.options.logLevel!==`silent`)throw i.errors[0];i.errors=[]}return i.toJS(Object.assign({reviver:r},n))}var Pf=`name: KYEONGSEOK LEE\r
+landing_name: Kyeongseok Lee   # 첫 페이지 가운데 이름\r
+email: lks020305@gmail.com\r
+phone: +82 10-7259-3050\r
+instagram: https://www.instagram.com/isomerlee/\r
+linkedin: https://www.linkedin.com/in/kyeongseok-lee-84745b369/\r
+# CV PDF 다운로드 버튼 (public/ 안 파일). 한국어 2쪽 CV, Figma Portfolio-2027 \`cv\` 페이지에서 내보냄 (2026-11-23)\r
+#   원본: 98_Source/Personal/KyeongseokLee_CV.pdf — CV를 고치면 두 곳 모두 바꾼다 (2026-12-08 cv_1208.pdf 로 바꿈)\r
+cv_pdf: KyeongseokLee_CV.pdf\r
+# portfolio_pdf: 포트폴리오 PDF 다운로드 버튼 (public/ 안 파일 이름). 2026-11-23 사용자 요청으로 뺌 —\r
+#   옛 PDF(2026-07, 대학원용)라서. 원본은 98_Source/Portfolio_PDF/. 다시 넣으려면 public/에 파일을 두고 이 줄을 살린다\r
+\r
+sections:\r
+  # 11/22: 대학원용 Research Topics 를 빼고 짧은 소개로 바꿈 (학력은 아래 Education 에 있으니 소개엔 안 씀)\r
+  # 2026-12-09 사용자 "웹사이트 소개도 바꿔줘": 당근 포트폴리오 1장 소개와 같게 (흐름 설계를 앞에, 바이브 코딩 → 구현, 지역 행사 줄 뺌)\r
+  - title: About\r
+    text: I design user flows and test them in the field. I have worked from user research and service planning to building prototypes and running usability tests.\r
+\r
+  - title: Education\r
+    items:\r
+      - title: UNIST (Ulsan National Institute of Science and Technology), Ulsan, Korea\r
+        date: Mar 2021 – Feb 2027 (Expected)\r
+        role: B.S. in Design\r
+\r
+  - title: Work Experience\r
+    items:\r
+      - title: NEWWAYS – Reboot Nam-gu Project, Ulsan, Korea\r
+        date: Sep 2026 – Present\r
+        role: Partner PM\r
+      - title: Expressive Computing Lab, UNIST, Korea\r
+        date: Jul 2025 – Present   # 11/23: 2022.12–2023.04는 사용자 요청으로 뺌 (연구과제 참여 확인서 기준)\r
+        role: Undergraduate Intern\r
+      # 11/22: 연구과제 참여 확인서 기준으로 직함 · 기간 고침 (전엔 Part-time Designer, ~Nov 2022)\r
+      - title: OND Lab, UNIST, Korea\r
+        date: Mar 2022 – Dec 2022\r
+        role: Undergraduate Researcher\r
+\r
+  - title: Awards\r
+    items:\r
+      # 2026-12-03 사용자: AICP 성과발표회 우수상 (Straight Bow 팀, 이경호 교수 연구실, 시상식 2026-12-09). 근거: Pioneers 교육혁신팀 안내 메일, PROJ_AICP\r
+      - title: 2026 UNIST AI Challengers Program (AICP)\r
+        date: '2026'\r
+        role: Excellence Award (5-member team, feedback design for beginner violin practice)\r
+      - title: 2024 Defense Open Data Application Competition\r
+        date: '2024'\r
+        role: Excellence Award in Idea Planning (2nd Place)\r
+      - title: The 10th ROK Army Startup Competition\r
+        date: '2023'\r
+        role: Creativity Awards\r
+\r
+  # 원문: 2026 한국디자인학회 대학생 디자인 학술발표대회 (포스터, 발표논문집 수록)\r
+  # 제목 · 저자 출처: PROJ_UBUS 최종 포스터 PDF (2026-11-02)\r
+  - title: Publications\r
+    items:\r
+      - title: "U-BUS: A Proactive Nudge-based Transit Assistant Agent for Reducing Transfer Burden in Small/Mid-sized City Public Transit: Focusing on the Case of Ulsan"\r
+        date: Nov 2026\r
+        role: Kyeongseok Lee, Kyungho Lee. 2026 KSDS (Korean Society of Design Science) Undergraduate Design Conference, Poster\r
+\r
+  - title: Leadership\r
+    items:\r
+      - title: UNIST Design Department Student President\r
+        date: Jan 2026 – Present\r
+      - title: UNIST Student Council Design-Information Team\r
+        date: '2022'\r
+\r
+  - title: Performances\r
+    items:\r
+      - title: 표류 (drift)\r
+        date: Nov 2025\r
+        role: Visual Director, Lead Designer\r
+      - title: Industrial City\r
+        date: Nov 2024, Jan 2025\r
+        role: DJ, Visual Director\r
+      - title: Sauce Radio\r
+        date: 2024 - 2025\r
+        role: DJ, Visual Director\r
+\r
+  - title: Local Event\r
+    items:\r
+      - title: USB – Ulsan Skateboard Basement / Underground Scene Burrowing (with 215-SST)\r
+        date: Nov 2026\r
+        role: Main Director\r
+      - title: "CORTISOL: Ulsan Coffee Rave"\r
+        date: Sep 2025\r
+        role: General Director, DJ\r
+      - title: HURURUK Party\r
+        date: May 2025\r
+        role: General Director, Lead Designer, Music Director   # 2026-11-30 사용자: 변종훈과 공동 총괄 (전엔 Project Director)\r
+\r
+# 한국어 버전: 여기 있는 값이 한국어 화면에서 위 내용을 대신한다 (없는 값은 영문 그대로)\r
+ko:\r
+  name: 이경석\r
+  landing_name: 이경석\r
+  phone: 010-7259-3050\r
+  sections:\r
+    - title: 소개\r
+      text: 사용자 흐름을 설계하고, 현장에서 검증합니다. 사용자 리서치부터 서비스 기획, 프로토타입 구현과 사용성 테스트까지 해 왔습니다.\r
+\r
+    - title: 학력\r
+      items:\r
+        - title: UNIST (울산과학기술원), 울산\r
+          date: 2021.03 – 2027.02 (졸업 예정)\r
+          role: 디자인학과 학사\r
+\r
+    - title: 경력\r
+      items:\r
+        - title: NEWWAYS – 리부트 남구 프로젝트, 울산\r
+          date: 2026.09 – 현재\r
+          role: 파트너 PM\r
+        - title: Expressive Computing Lab, UNIST\r
+          date: 2025.07 – 현재\r
+          role: 학부 연구 인턴\r
+        - title: OND Lab, UNIST\r
+          date: 2022.03 – 2022.12\r
+          role: 학부 연구원\r
+\r
+    - title: 수상\r
+      items:\r
+        - title: 2026 UNIST 인공지능 챌린저스 프로그램 (AICP)\r
+          date: '2026'\r
+          role: 우수상 (5인 팀, 바이올린 연습 피드백 연구)\r
+        - title: 2024 국방 공공데이터 활용 경진대회\r
+          date: '2024'\r
+          role: 아이디어 기획 부문 우수상 (2위)\r
+        - title: 제10회 육군 창업경진대회\r
+          date: '2023'\r
+          role: 창의상\r
+\r
+    - title: 논문\r
+      items:\r
+        - title: "U-BUS: 지방도시 대중교통 환승 부담 완화를 위한 선제적 넛지 기반 교통 비서 에이전트 - 울산광역시 사례를 중심으로"\r
+          date: 2026.11\r
+          role: 이경석, 이경호. 2026 한국디자인학회 대학생 디자인 학술발표대회, 포스터\r
+\r
+    - title: 리더십\r
+      items:\r
+        - title: UNIST 디자인학과 학생회장\r
+          date: 2026.01 – 현재\r
+        - title: UNIST 총학생회 디자인정보팀\r
+          date: '2022'\r
+\r
+    - title: 공연\r
+      items:\r
+        - title: 표류 (drift)\r
+          date: 2025.11\r
+          role: 비주얼 디렉터, 리드 디자이너\r
+        - title: Industrial City\r
+          date: 2024.11, 2025.01\r
+          role: DJ, 비주얼 디렉터\r
+        - title: Sauce Radio\r
+          date: 2024 - 2025\r
+          role: DJ, 비주얼 디렉터\r
+\r
+    - title: 지역 행사\r
+      items:\r
+        - title: USB – Ulsan Skateboard Basement / Underground Scene Burrowing (215-SST를 초청)\r
+          date: 2026.11\r
+          role: 총괄 디렉터\r
+        - title: "코르티솔: 울산 커피 레이브 (CORTISOL)"\r
+          date: 2025.09\r
+          role: 총괄 디렉터, DJ\r
+        - title: 후루룩 파티 (HURURUK Party)\r
+          date: 2025.05\r
+          role: 총괄 디렉터, 리드 디자이너, 음악 감독\r
 `,Ff=Object.assign({"/content/projects/design/category.yaml":_r,"/content/projects/planning/category.yaml":vr}),If=Object.assign({"/content/projects/design/along/project.yaml":yr,"/content/projects/design/lg-oven/project.yaml":br,"/content/projects/design/navatar/project.yaml":xr,"/content/projects/design/oeum/project.yaml":Sr,"/content/projects/design/u-bus/project.yaml":Cr,"/content/projects/planning/cortisol/project.yaml":wr,"/content/projects/planning/drift/project.yaml":Tr,"/content/projects/planning/hururuk-party/project.yaml":Er,"/content/projects/planning/industrial-city/project.yaml":Dr,"/content/projects/planning/reboot-namgu/project.yaml":Or,"/content/projects/planning/sauce-radio/project.yaml":kr,"/content/projects/planning/usb/project.yaml":Ar,"/content/projects/planning/why-design/project.yaml":jr}),Lf=Object.assign({"/content/projects/design/along/images/along_thumbnail.webp":Mr,"/content/projects/design/along/images/app_mockups_en.webp":Nr,"/content/projects/design/along/images/app_mockups_ko.webp":Pr,"/content/projects/design/along/images/board_plan.webp":Fr,"/content/projects/design/along/images/board_see.webp":Ir,"/content/projects/design/along/images/board_talk.webp":Lr,"/content/projects/design/along/images/day_0928.webp":Rr,"/content/projects/design/along/images/day_0947.webp":zr,"/content/projects/design/along/images/day_1011.webp":Br,"/content/projects/design/along/images/day_1221.webp":Vr,"/content/projects/design/along/images/day_1636.webp":Hr,"/content/projects/design/along/images/day_2105.webp":Ur,"/content/projects/design/along/images/explode.webp":Wr,"/content/projects/design/along/images/flowc_en.webp":Gr,"/content/projects/design/along/images/flowc_ko.webp":Kr,"/content/projects/design/along/images/hero_bus-stop.webp":qr,"/content/projects/design/along/images/hooks_tpu.webp":Jr,"/content/projects/design/along/images/models_product.webp":Yr,"/content/projects/design/along/images/models_working.webp":Xr,"/content/projects/design/along/images/pilot_ubus.webp":Zr,"/content/projects/design/along/images/sysmap_en.webp":Qr,"/content/projects/design/along/images/sysmap_ko.webp":$r,"/content/projects/design/along/images/working_ear.webp":ei,"/content/projects/design/lg-oven/images/detail1.webp":ti,"/content/projects/design/lg-oven/images/detail2.webp":ni,"/content/projects/design/lg-oven/images/detail3.webp":ri,"/content/projects/design/lg-oven/images/detail4.webp":ii,"/content/projects/design/lg-oven/images/detail5.webp":ai,"/content/projects/design/lg-oven/images/detail6.webp":oi,"/content/projects/design/lg-oven/images/final1.webp":si,"/content/projects/design/lg-oven/images/final12.webp":ci,"/content/projects/design/lg-oven/images/final13.webp":li,"/content/projects/design/lg-oven/images/final2.webp":ui,"/content/projects/design/lg-oven/images/final5.webp":di,"/content/projects/design/lg-oven/images/final7.webp":fi,"/content/projects/design/lg-oven/images/final8.webp":pi,"/content/projects/design/lg-oven/images/lg-oven_thumbnail.webp":mi,"/content/projects/design/lg-oven/images/lg_affinity.webp":hi,"/content/projects/design/lg-oven/images/lg_flowchart.webp":gi,"/content/projects/design/lg-oven/images/lg_meansend.webp":_i,"/content/projects/design/lg-oven/images/lg_study_collage.webp":vi,"/content/projects/design/lg-oven/images/lg_study_interview.webp":yi,"/content/projects/design/lg-oven/images/lg_study_thinkaloud.webp":bi,"/content/projects/design/lg-oven/images/lg_usability_amount.webp":xi,"/content/projects/design/lg-oven/images/lg_usability_dumplings.webp":Si,"/content/projects/design/lg-oven/images/lg_usability_guide.webp":Ci,"/content/projects/design/lg-oven/images/lg_usability_look.webp":wi,"/content/projects/design/lg-oven/images/lg_usability_meat.webp":Ti,"/content/projects/design/lg-oven/images/lg_workshop.webp":Ei,"/content/projects/design/lg-oven/images/paper_thumb.webp":Di,"/content/projects/design/lg-oven/images/process1.webp":Oi,"/content/projects/design/lg-oven/images/process2.webp":ki,"/content/projects/design/navatar/images/final1.webp":Ai,"/content/projects/design/navatar/images/final2.webp":ji,"/content/projects/design/navatar/images/navatar_thumbnail.webp":Mi,"/content/projects/design/navatar/images/process2.webp":Ni,"/content/projects/design/navatar/images/process4.webp":Pi,"/content/projects/design/oeum/images/brand1.webp":Fi,"/content/projects/design/oeum/images/brand2.webp":Ii,"/content/projects/design/oeum/images/brand3.webp":Li,"/content/projects/design/oeum/images/oeum_thumbnail.webp":Ri,"/content/projects/design/oeum/images/research1.webp":zi,"/content/projects/design/oeum/images/research10.webp":Bi,"/content/projects/design/oeum/images/research11.webp":Vi,"/content/projects/design/oeum/images/research12.webp":Hi,"/content/projects/design/oeum/images/research13.webp":A,"/content/projects/design/oeum/images/research14.webp":j,"/content/projects/design/oeum/images/research15.webp":Ui,"/content/projects/design/oeum/images/research16.webp":Wi,"/content/projects/design/oeum/images/research17.webp":Gi,"/content/projects/design/oeum/images/research18.webp":Ki,"/content/projects/design/oeum/images/research2.webp":qi,"/content/projects/design/oeum/images/research3.webp":Ji,"/content/projects/design/oeum/images/research4.webp":Yi,"/content/projects/design/oeum/images/research5.webp":Xi,"/content/projects/design/oeum/images/research6.webp":Zi,"/content/projects/design/oeum/images/research7.webp":Qi,"/content/projects/design/oeum/images/research8.webp":$i,"/content/projects/design/oeum/images/research9.webp":ea,"/content/projects/design/oeum/images/yeul1.webp":ta,"/content/projects/design/oeum/images/yeul2.webp":na,"/content/projects/design/oeum/images/yeul3.webp":ra,"/content/projects/design/oeum/images/yeul4.webp":ia,"/content/projects/design/oeum/images/yeul5.webp":aa,"/content/projects/design/oeum/images/yeul6.webp":oa,"/content/projects/design/oeum/images/yeul7.webp":sa,"/content/projects/design/oeum/images/yeul8.webp":ca,"/content/projects/design/oeum/images/yeul9.webp":la,"/content/projects/design/oeum/images/yeul_hero.webp":ua,"/content/projects/design/oeum/images/zyn1.webp":da,"/content/projects/design/oeum/images/zyn10.webp":fa,"/content/projects/design/oeum/images/zyn11.webp":pa,"/content/projects/design/oeum/images/zyn2.webp":ma,"/content/projects/design/oeum/images/zyn3.webp":ha,"/content/projects/design/oeum/images/zyn4.webp":ga,"/content/projects/design/oeum/images/zyn5.webp":_a,"/content/projects/design/oeum/images/zyn6.webp":va,"/content/projects/design/oeum/images/zyn7.webp":ya,"/content/projects/design/oeum/images/zyn8.webp":ba,"/content/projects/design/oeum/images/zyn9.webp":xa,"/content/projects/design/oeum/images/zyn_hero.webp":Sa,"/content/projects/design/u-bus/images/pilot1.webp":Ca,"/content/projects/design/u-bus/images/poster_exhibit.webp":wa,"/content/projects/design/u-bus/images/prototype1.webp":Ta,"/content/projects/design/u-bus/images/screens1.webp":Ea,"/content/projects/design/u-bus/images/u-bus_thumbnail.webp":Da,"/content/projects/planning/cortisol/images/cortisol_thumbnail.webp":Oa,"/content/projects/planning/cortisol/images/event_crowd.webp":ka,"/content/projects/planning/cortisol/images/event_dj2.webp":Aa,"/content/projects/planning/cortisol/images/event_dj3.webp":ja,"/content/projects/planning/cortisol/images/event_dj_hands.webp":Ma,"/content/projects/planning/cortisol/images/event_pastry.webp":Na,"/content/projects/planning/cortisol/images/event_talk1.webp":Pa,"/content/projects/planning/cortisol/images/event_talk2.webp":Fa,"/content/projects/planning/cortisol/images/event_terrace.webp":Ia,"/content/projects/planning/cortisol/images/poster1.webp":La,"/content/projects/planning/drift/images/drift_thumbnail.webp":Ra,"/content/projects/planning/drift/images/photo1.webp":za,"/content/projects/planning/drift/images/photo10.webp":Ba,"/content/projects/planning/drift/images/photo11.webp":Va,"/content/projects/planning/drift/images/photo12.webp":Ha,"/content/projects/planning/drift/images/photo13.webp":Ua,"/content/projects/planning/drift/images/photo2.webp":Wa,"/content/projects/planning/drift/images/photo3.webp":Ga,"/content/projects/planning/drift/images/photo4.webp":Ka,"/content/projects/planning/drift/images/photo5.webp":qa,"/content/projects/planning/drift/images/photo6.webp":Ja,"/content/projects/planning/drift/images/photo7.webp":Ya,"/content/projects/planning/drift/images/photo8.webp":Xa,"/content/projects/planning/drift/images/photo9.webp":Za,"/content/projects/planning/hururuk-party/images/hururuk-party_thumbnail.webp":Qa,"/content/projects/planning/hururuk-party/images/photo1.webp":$a,"/content/projects/planning/hururuk-party/images/photo10.webp":eo,"/content/projects/planning/hururuk-party/images/photo2.webp":to,"/content/projects/planning/hururuk-party/images/photo3.webp":no,"/content/projects/planning/hururuk-party/images/photo4.webp":ro,"/content/projects/planning/hururuk-party/images/photo5.webp":io,"/content/projects/planning/hururuk-party/images/photo6.webp":ao,"/content/projects/planning/hururuk-party/images/photo7.webp":oo,"/content/projects/planning/hururuk-party/images/photo8.webp":so,"/content/projects/planning/hururuk-party/images/photo9.webp":co,"/content/projects/planning/hururuk-party/images/poster1.webp":lo,"/content/projects/planning/industrial-city/images/industrial-city_thumbnail.webp":uo,"/content/projects/planning/reboot-namgu/images/mart_aisle.webp":fo,"/content/projects/planning/reboot-namgu/images/mart_booth.webp":po,"/content/projects/planning/reboot-namgu/images/mart_council_intro.webp":mo,"/content/projects/planning/reboot-namgu/images/mart_hall.webp":ho,"/content/projects/planning/reboot-namgu/images/mart_pitch.webp":go,"/content/projects/planning/reboot-namgu/images/mart_poster.webp":_o,"/content/projects/planning/reboot-namgu/images/mart_product_cards.webp":vo,"/content/projects/planning/reboot-namgu/images/mart_program.webp":yo,"/content/projects/planning/reboot-namgu/images/mart_stage_props.webp":bo,"/content/projects/planning/reboot-namgu/images/mart_team_table.webp":xo,"/content/projects/planning/reboot-namgu/images/ot_group.webp":M,"/content/projects/planning/reboot-namgu/images/reboot-namgu_thumbnail.webp":N,"/content/projects/planning/reboot-namgu/images/slide_opening.webp":So,"/content/projects/planning/reboot-namgu/images/slide_receipt.webp":Co,"/content/projects/planning/reboot-namgu/images/slide_yajang.webp":wo,"/content/projects/planning/sauce-radio/images/sauce-radio_thumbnail.webp":To,"/content/projects/planning/usb/images/photo1.webp":Eo,"/content/projects/planning/usb/images/photo2.webp":Do,"/content/projects/planning/usb/images/usb_thumbnail.webp":Oo,"/content/projects/planning/why-design/images/photo1.webp":ko,"/content/projects/planning/why-design/images/photo10.webp":P,"/content/projects/planning/why-design/images/photo2.webp":Ao,"/content/projects/planning/why-design/images/photo3.webp":jo,"/content/projects/planning/why-design/images/photo4.webp":Mo,"/content/projects/planning/why-design/images/photo5.webp":No,"/content/projects/planning/why-design/images/photo6.webp":Po,"/content/projects/planning/why-design/images/photo7.webp":Fo,"/content/projects/planning/why-design/images/photo8.webp":Io,"/content/projects/planning/why-design/images/photo9.webp":Lo,"/content/projects/planning/why-design/images/why-design_thumbnail.webp":Ro}),Rf=Object.assign({"/content/projects/design/along/images/process/03.webp":zo,"/content/projects/design/along/images/process/04.webp":Bo,"/content/projects/design/along/images/process/05.webp":Vo,"/content/projects/design/along/images/process/06.webp":Ho,"/content/projects/design/along/images/process/07.webp":Uo,"/content/projects/design/along/images/process/08.webp":Wo,"/content/projects/design/along/images/process/10.webp":Go,"/content/projects/design/along/images/process/11.webp":Ko,"/content/projects/design/along/images/process/12.webp":qo,"/content/projects/design/along/images/process/24.webp":Jo,"/content/projects/design/along/images/process/25.webp":Yo,"/content/projects/design/along/images/process/26.webp":Xo,"/content/projects/design/along/images/process/27.webp":Zo,"/content/projects/design/along/images/process/28.webp":Qo,"/content/projects/design/along/images/process/29.webp":$o,"/content/projects/design/along/images/process/30.webp":es,"/content/projects/planning/usb/images/event/DSC_4356.webp":ts,"/content/projects/planning/usb/images/event/DSC_4358.webp":ns,"/content/projects/planning/usb/images/event/DSC_4387.webp":rs,"/content/projects/planning/usb/images/event/DSC_4392.webp":is,"/content/projects/planning/usb/images/event/DSC_4467.webp":as,"/content/projects/planning/usb/images/event/DSC_4540.webp":os,"/content/projects/planning/usb/images/event/DSC_4603.webp":ss,"/content/projects/planning/usb/images/event/DSC_4627.webp":cs,"/content/projects/planning/usb/images/event/DSC_4635.webp":ls,"/content/projects/planning/usb/images/event/DSC_4650.webp":us,"/content/projects/planning/usb/images/event/DSC_4656.webp":ds,"/content/projects/planning/usb/images/event/DSC_4663.webp":fs,"/content/projects/planning/usb/images/event/DSC_4692.webp":ps,"/content/projects/planning/usb/images/event/DSC_4805.webp":ms,"/content/projects/planning/usb/images/event/DSC_4870.webp":hs,"/content/projects/planning/usb/images/event/DSC_4924.webp":gs,"/content/projects/planning/usb/images/event/DSC_4939.webp":_s,"/content/projects/planning/usb/images/event/DSC_4954.webp":vs,"/content/projects/planning/usb/images/event/DSC_4962.webp":ys,"/content/projects/planning/usb/images/event/DSC_4982.webp":bs,"/content/projects/planning/usb/images/event/DSC_4995.webp":xs,"/content/projects/planning/usb/images/event/DSC_5008.webp":Ss,"/content/projects/planning/usb/images/event/DSC_5052.webp":Cs,"/content/projects/planning/usb/images/event/DSC_5117.webp":ws,"/content/projects/planning/usb/images/event/DSC_5126.webp":Ts,"/content/projects/planning/usb/images/event/DSC_5131.webp":Es,"/content/projects/planning/usb/images/event/DSC_5139.webp":Ds,"/content/projects/planning/usb/images/event/DSC_5142.webp":Os,"/content/projects/planning/usb/images/event/DSC_5143.webp":ks,"/content/projects/planning/usb/images/event/DSC_5152.webp":As,"/content/projects/planning/usb/images/event/DSC_5158.webp":js,"/content/projects/planning/usb/images/event/DSC_5160.webp":Ms,"/content/projects/planning/usb/images/event/DSC_5167.webp":Ns,"/content/projects/planning/usb/images/event/DSC_5168.webp":Ps,"/content/projects/planning/usb/images/event/DSC_5234.webp":Fs,"/content/projects/planning/usb/images/event/DSC_5266.webp":Is,"/content/projects/planning/usb/images/event/DSC_5276.webp":Ls,"/content/projects/planning/usb/images/event/DSC_5310.webp":Rs,"/content/projects/planning/usb/images/event/DSC_5312.webp":zs,"/content/projects/planning/usb/images/event/DSC_5378.webp":Bs,"/content/projects/planning/usb/images/event/DSC_5541.webp":Vs,"/content/projects/planning/usb/images/event/DSC_5542.webp":Hs,"/content/projects/planning/usb/images/event/DSC_5545.webp":Us,"/content/projects/planning/usb/images/event/DSC_5551.webp":Ws,"/content/projects/planning/usb/images/event/DSC_5557.webp":Gs,"/content/projects/planning/usb/images/event/DSC_5573.webp":Ks,"/content/projects/planning/usb/images/event/DSC_5576.webp":qs,"/content/projects/planning/usb/images/event/DSC_5591.webp":Js}),zf=Object.assign({"/content/projects/design/along/images/process/thumbs/03.webp":Ys,"/content/projects/design/along/images/process/thumbs/04.webp":Xs,"/content/projects/design/along/images/process/thumbs/05.webp":Zs,"/content/projects/design/along/images/process/thumbs/06.webp":Qs,"/content/projects/design/along/images/process/thumbs/07.webp":$s,"/content/projects/design/along/images/process/thumbs/08.webp":ec,"/content/projects/design/along/images/process/thumbs/10.webp":tc,"/content/projects/design/along/images/process/thumbs/11.webp":nc,"/content/projects/design/along/images/process/thumbs/12.webp":rc,"/content/projects/design/along/images/process/thumbs/24.webp":ic,"/content/projects/design/along/images/process/thumbs/25.webp":ac,"/content/projects/design/along/images/process/thumbs/26.webp":oc,"/content/projects/design/along/images/process/thumbs/27.webp":sc,"/content/projects/design/along/images/process/thumbs/28.webp":cc,"/content/projects/design/along/images/process/thumbs/29.webp":lc,"/content/projects/design/along/images/process/thumbs/30.webp":uc,"/content/projects/planning/usb/images/event/thumbs/DSC_4356.webp":dc,"/content/projects/planning/usb/images/event/thumbs/DSC_4358.webp":fc,"/content/projects/planning/usb/images/event/thumbs/DSC_4387.webp":pc,"/content/projects/planning/usb/images/event/thumbs/DSC_4392.webp":mc,"/content/projects/planning/usb/images/event/thumbs/DSC_4467.webp":hc,"/content/projects/planning/usb/images/event/thumbs/DSC_4540.webp":gc,"/content/projects/planning/usb/images/event/thumbs/DSC_4603.webp":_c,"/content/projects/planning/usb/images/event/thumbs/DSC_4627.webp":vc,"/content/projects/planning/usb/images/event/thumbs/DSC_4635.webp":yc,"/content/projects/planning/usb/images/event/thumbs/DSC_4650.webp":bc,"/content/projects/planning/usb/images/event/thumbs/DSC_4656.webp":xc,"/content/projects/planning/usb/images/event/thumbs/DSC_4663.webp":Sc,"/content/projects/planning/usb/images/event/thumbs/DSC_4692.webp":Cc,"/content/projects/planning/usb/images/event/thumbs/DSC_4805.webp":wc,"/content/projects/planning/usb/images/event/thumbs/DSC_4870.webp":Tc,"/content/projects/planning/usb/images/event/thumbs/DSC_4924.webp":Ec,"/content/projects/planning/usb/images/event/thumbs/DSC_4939.webp":Dc,"/content/projects/planning/usb/images/event/thumbs/DSC_4954.webp":Oc,"/content/projects/planning/usb/images/event/thumbs/DSC_4962.webp":kc,"/content/projects/planning/usb/images/event/thumbs/DSC_4982.webp":Ac,"/content/projects/planning/usb/images/event/thumbs/DSC_4995.webp":jc,"/content/projects/planning/usb/images/event/thumbs/DSC_5008.webp":Mc,"/content/projects/planning/usb/images/event/thumbs/DSC_5052.webp":Nc,"/content/projects/planning/usb/images/event/thumbs/DSC_5117.webp":Pc,"/content/projects/planning/usb/images/event/thumbs/DSC_5126.webp":Fc,"/content/projects/planning/usb/images/event/thumbs/DSC_5131.webp":Ic,"/content/projects/planning/usb/images/event/thumbs/DSC_5139.webp":Lc,"/content/projects/planning/usb/images/event/thumbs/DSC_5142.webp":Rc,"/content/projects/planning/usb/images/event/thumbs/DSC_5143.webp":zc,"/content/projects/planning/usb/images/event/thumbs/DSC_5152.webp":Bc,"/content/projects/planning/usb/images/event/thumbs/DSC_5158.webp":Vc,"/content/projects/planning/usb/images/event/thumbs/DSC_5160.webp":Hc,"/content/projects/planning/usb/images/event/thumbs/DSC_5167.webp":Uc,"/content/projects/planning/usb/images/event/thumbs/DSC_5168.webp":Wc,"/content/projects/planning/usb/images/event/thumbs/DSC_5234.webp":Gc,"/content/projects/planning/usb/images/event/thumbs/DSC_5266.webp":Kc,"/content/projects/planning/usb/images/event/thumbs/DSC_5276.webp":F,"/content/projects/planning/usb/images/event/thumbs/DSC_5310.webp":qc,"/content/projects/planning/usb/images/event/thumbs/DSC_5312.webp":Jc,"/content/projects/planning/usb/images/event/thumbs/DSC_5378.webp":Yc,"/content/projects/planning/usb/images/event/thumbs/DSC_5541.webp":Xc,"/content/projects/planning/usb/images/event/thumbs/DSC_5542.webp":Zc,"/content/projects/planning/usb/images/event/thumbs/DSC_5545.webp":Qc,"/content/projects/planning/usb/images/event/thumbs/DSC_5551.webp":$c,"/content/projects/planning/usb/images/event/thumbs/DSC_5557.webp":el,"/content/projects/planning/usb/images/event/thumbs/DSC_5573.webp":tl,"/content/projects/planning/usb/images/event/thumbs/DSC_5576.webp":nl,"/content/projects/planning/usb/images/event/thumbs/DSC_5591.webp":rl}),Bf=Object.assign({"/content/projects/design/lg-oven/Finalterm_Paper_Team_Alpha_revised.pdf":il,"/content/projects/design/u-bus/U-BUS_KSDS2026_Poster.pdf":al}),Vf=e=>e.split(`/`)[3],Hf=e=>e.split(`/`)[4],Uf=e=>e.split(`/`).pop(),Wf=e=>Uf(e).replace(/\.[^.]+$/,``),Gf=(e,t)=>{let{ko:n,...r}=e||{};return t===`ko`&&n?{...r,...n}:r},Kf=e=>Object.keys(Lf).filter(t=>Hf(t)===e).map(e=>({name:Wf(e),src:Lf[e]})),qf=e=>e.side===`left`?`left`:!!e.side,Jf=(e,t)=>e.map(e=>({...e,num:e.name.match(RegExp(`^${t}(\\d+)$`))?.[1]})).filter(e=>e.num!==void 0).sort((e,t)=>Number(e.num)-Number(t.num)).map(({name:e,src:t})=>({src:t,alt:e})),Yf=(e,t,n)=>{let r=`/content/projects/${e}/${t}/images/${n}/`;return Object.keys(Rf).filter(e=>e.startsWith(r)).sort((e,t)=>e.localeCompare(t,void 0,{numeric:!0})).map(e=>({name:Wf(e),src:Rf[e],thumb:zf[`${r}thumbs/${Uf(e)}`]||Rf[e]}))},Xf=(e,t)=>{let n=Hf(e),r=Vf(e),i=Gf(Nf(If[e]),t),a=Kf(n),o=a.find(e=>e.name===`${n}_thumbnail`||e.name===`thumbnail`),s={};Object.keys(Bf).filter(e=>Hf(e)===n).forEach(e=>{s[Uf(e)]=Bf[e]});let c=(i.blocks||[]).map(e=>{let i=Gf(e,t);if(i.section)return{type:`section`,title:String(i.section),text:i.text?String(i.text).trim():``,stats:i.stats||[],points:i.points||[],textAfter:i.text_after?String(i.text_after).trim():``,quote:i.quote?String(i.quote).trim():``,quoteLabel:i.quote_label||``,note:i.note?String(i.note).trim():``};if(i.gallery){let e=Array.isArray(i.gallery)?i.gallery.map(String):null;return{...i,type:`gallery`,images:e?e.map(e=>a.find(t=>t.name===e)).filter(Boolean).map(e=>({src:e.src,alt:e.name})):Jf(a,i.gallery)}}if(i.image){let e=a.find(e=>e.name===String(i.image));return{type:`image`,name:String(i.image),src:e?.src||null,caption:i.caption||``,width:i.width?String(i.width):``,side:qf(i)}}if(i.grid){let e=Array.isArray(i.grid)?i.grid.map(String):null;return{type:`grid`,images:e?e.map(e=>a.find(t=>t.name===e)).filter(Boolean).map(e=>({name:e.name,src:e.src,thumb:e.src})):Yf(r,n,String(i.grid)),caption:i.caption||``,columns:i.columns?Number(i.columns):0,crop:i.crop!==!1,width:i.width?String(i.width):``}}return i.media?{type:`media`,side:qf(i),caption:i.caption||``,items:i.media.map(e=>({...e,url:e.file?s[e.file]:void 0,thumbnailSrc:e.thumbnail?a.find(t=>t.name===e.thumbnail)?.src:void 0}))}:i.video?{type:`video`,id:i.video}:i.videos?{type:`videos`,ids:i.videos}:i.video_groups?{type:`video_groups`,groups:i.video_groups}:i.credit?{type:`credit`,lines:i.credit}:{type:`unknown`,raw:i}});return{id:n,category:r,dir:`content/projects/${r}/${n}`,title:i.title||n,subtitle:i.subtitle||``,year:i.year==null?``:String(i.year),date:i.date?String(i.date):String(i.year||``),period:Qf(i,t),tags:(i.tags||[]).map(String),order:i.order??999,hidden:!!i.hidden,heroText:i.hero_text||`Main Project Image`,thumbnailSrc:o?.src||null,thumbnailPosition:i.thumbnail_position||`center`,thumbnailOutline:!!i.thumbnail_outline,meta:i.meta||{},description:i.description?String(i.description).trim():``,summary:$f(i),hoverColor:i.hover_color||null,follows:i.follows?String(i.follows):null,blocks:c}},Zf=e=>String(e).replace(`-`,`.`);function Qf(e,t){let n=e.date?String(e.date):String(e.year||``),r=e.ongoing?t===`ko`?`현재`:`Present`:Zf(n);return e.start&&(e.ongoing||String(e.start)!==n)?`${Zf(e.start)} – ${r}`:r}function $f(e){return e.summary?String(e.summary).trim():e.description?String(e.description).trim().split(/\n\s*\n/)[0].replace(/\*\*/g,``).replace(/\s*\n\s*/g,` `).trim():e.subtitle||``}var ep=e=>{let t=Object.keys(If).filter(e=>String(If[e]||``).trim()).map(t=>Xf(t,e)).sort((e,t)=>e.order-t.order),n=t.filter(e=>!e.hidden),r=(e,t)=>t.date.localeCompare(e.date)||e.order-t.order,i=Object.keys(Ff).map(t=>{let i=Vf(t),a=Gf(Nf(Ff[t]),e);return{key:i,title:a.title||i,nav:a.nav||a.title||i,order:a.order??999,projects:n.filter(e=>e.category===i).sort(r)}}).filter(e=>e.projects.length>0).sort((e,t)=>e.order-t.order),a=Object.fromEntries(i.map(e=>[e.key,e.order])),o=Object.fromEntries(i.map(e=>[e.key,e.title]));return{projects:t,categories:i,timeline:n.map(e=>({...e,categoryTitle:o[e.category]||e.category})).sort((e,t)=>t.date.localeCompare(e.date)||(a[e.category]??999)-(a[t.category]??999)||e.order-t.order),cv:Gf(Nf(Pf),e)}},tp={en:ep(`en`),ko:ep(`ko`)},np=e=>tp[e]||tp.en,rp=e=>np(e).categories,ip=e=>np(e).timeline,ap=(e,t)=>np(t).projects.find(t=>t.id===e),op=e=>np(e).cv,sp=`/assets/logo-mark-eWsa2RuQ.png`,cp=()=>(0,k.jsx)(`svg`,{viewBox:`0 0 24 24`,width:`20`,height:`20`,fill:`none`,stroke:`currentColor`,strokeWidth:`1.6`,strokeLinecap:`round`,strokeLinejoin:`round`,"aria-hidden":`true`,children:(0,k.jsx)(`path`,{d:`M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z`})}),lp=()=>(0,k.jsxs)(`svg`,{viewBox:`0 0 24 24`,width:`20`,height:`20`,fill:`none`,stroke:`currentColor`,strokeWidth:`1.6`,strokeLinecap:`round`,strokeLinejoin:`round`,"aria-hidden":`true`,children:[(0,k.jsx)(`circle`,{cx:`12`,cy:`12`,r:`4`}),(0,k.jsx)(`path`,{d:`M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4`})]}),up=({open:e})=>(0,k.jsx)(`svg`,{viewBox:`0 0 24 24`,width:`24`,height:`24`,fill:`none`,stroke:`currentColor`,strokeWidth:`1.6`,strokeLinecap:`round`,"aria-hidden":`true`,children:e?(0,k.jsx)(`path`,{d:`M6 6l12 12M18 6L6 18`}):(0,k.jsx)(`path`,{d:`M4 7h16M4 12h16M4 17h16`})}),dp=e=>{let t=ht();if(t.pathname.startsWith(`/profile`))return`profile`;let n=t.pathname.match(/^\/project\/([^/]+)/);return n?ap(n[1],e)?.category||null:t.pathname===`/projects`?new URLSearchParams(t.search).get(`filter`)||`all`:null},fp=({t:e,lang:t})=>{let n=dp(t);return[{key:`all`,to:`/projects`,label:e(`all`)},...rp(t).map(e=>({key:e.key,to:`/projects?filter=${e.key}`,label:e.nav})),{key:`profile`,to:`/profile`,label:e(`profile`)}].map(e=>(0,k.jsx)(Rn,{to:e.to,className:e.key===n?`nav-link active`:`nav-link`,"aria-current":e.key===n?`page`:void 0,children:e.label},e.key))},pp=(e,t,n)=>{let[r,i]=(0,x.useState)({x:0,w:0,visible:!1,jump:!0}),[a,o]=(0,x.useState)(!1);(0,x.useLayoutEffect)(()=>{let t=e.current;if(!t)return;let n=()=>{let e=t.querySelector(`.nav-link.active`);if(!e){i(e=>({...e,visible:!1}));return}i(t=>({x:e.offsetLeft,w:e.offsetWidth,visible:!0,jump:!t.visible}))};return n(),document.fonts?.ready.then(n),window.addEventListener(`resize`,n),()=>window.removeEventListener(`resize`,n)},[e,t,n]),(0,x.useEffect)(()=>{let e=requestAnimationFrame(()=>o(!0));return()=>cancelAnimationFrame(e)},[]);let s=`nav-indicator`;a&&(s+=r.jump?` nav-indicator--fade`:` nav-indicator--slide`);let c={transform:`translateX(${r.x}px) scaleX(${r.w/100})`,opacity:+!!r.visible};return{className:s,style:c}},mp=({lang:e,setLang:t,theme:n,toggleTheme:r,t:i})=>(0,k.jsxs)(`div`,{className:`nav-controls`,children:[(0,k.jsx)(`div`,{className:`lang-toggle`,role:`group`,"aria-label":`Language`,children:cr.map((n,r)=>(0,k.jsxs)(x.Fragment,{children:[r>0&&(0,k.jsx)(`span`,{className:`lang-sep`,children:`/`}),(0,k.jsx)(`button`,{type:`button`,className:n===e?`lang-btn active`:`lang-btn`,"aria-pressed":n===e,onClick:()=>t(n),children:n.toUpperCase()})]},n))}),(0,k.jsx)(`span`,{className:`nav-divider`,"aria-hidden":`true`}),(0,k.jsx)(`button`,{type:`button`,className:`icon-btn`,onClick:r,"aria-label":i(n===`dark`?`lightMode`:`darkMode`),title:i(n===`dark`?`lightMode`:`darkMode`),children:n===`dark`?(0,k.jsx)(cp,{}):(0,k.jsx)(lp,{})})]}),hp=()=>{let{lang:e,setLang:t,t:n}=pr(),{theme:r,toggleTheme:i}=gr(),[a,o]=(0,x.useState)(!1),s=ht(),c=(0,x.useRef)(null),l=pp(c,dp(e),e);(0,x.useEffect)(()=>{o(!1)},[s.pathname,s.search]),(0,x.useEffect)(()=>{if(!a)return;let e=e=>e.key===`Escape`&&o(!1);return window.addEventListener(`keydown`,e),()=>window.removeEventListener(`keydown`,e)},[a]);let u={lang:e,setLang:t,theme:r,toggleTheme:i,t:n};return(0,k.jsxs)(`header`,{className:`navbar`,children:[(0,k.jsxs)(`div`,{className:`nav-inner`,children:[(0,k.jsx)(`div`,{className:`nav-brand`,children:(0,k.jsxs)(zn,{to:`/`,children:[(0,k.jsx)(`span`,{className:`nav-logo`,"aria-hidden":`true`,style:{"--logo-src":`url(${sp})`}}),e===`ko`?`이경석`:`Kyeongseok Lee`]})}),(0,k.jsxs)(`nav`,{className:`nav-center`,"aria-label":`Main`,ref:c,children:[(0,k.jsx)(fp,{t:n,lang:e}),(0,k.jsx)(`span`,{className:l.className,style:l.style,"aria-hidden":`true`})]}),(0,k.jsx)(`div`,{className:`nav-right`,children:(0,k.jsx)(mp,{...u})}),(0,k.jsx)(`button`,{type:`button`,className:`icon-btn nav-menu-btn`,"aria-label":n(`menu`),"aria-expanded":a,"aria-controls":`mobile-menu`,onClick:()=>o(e=>!e),children:(0,k.jsx)(up,{open:a})})]}),a&&(0,k.jsxs)(`div`,{className:`mobile-menu`,id:`mobile-menu`,children:[(0,k.jsx)(`nav`,{className:`mobile-menu-links`,"aria-label":`Main`,children:(0,k.jsx)(fp,{t:n,lang:e})}),(0,k.jsx)(mp,{...u})]})]})},gp=()=>(0,k.jsx)(`footer`,{className:`footer`,children:(0,k.jsxs)(`p`,{children:[`© `,new Date().getFullYear(),` Kyeongseok Lee`]})}),_p=48,vp=({items:e,secondsPerItem:t})=>{let n=(0,x.useRef)(null),r=(0,x.useRef)(null),i={"--landing-duration":`${e.length*t}s`};return(0,x.useEffect)(()=>{let e=n.current,i=r.current;if(!e||!i||typeof ResizeObserver>`u`)return;let a=()=>{let n=i.getAnimations().find(e=>e.animationName===`landing-flow`),r=i.firstElementChild;if(!n||!r)return;let a=r.getBoundingClientRect().width,o=parseFloat(getComputedStyle(r).marginRight)||0;if(!a)return;let s=t*(e.clientWidth+a)/(a+o),c=Math.min(1,s/_p);Math.abs(n.playbackRate-c)>.01&&n.updatePlaybackRate(c)};a();let o=new ResizeObserver(a);return o.observe(e),()=>o.disconnect()},[e.length,t]),(0,k.jsx)(`div`,{className:`landing-row`,ref:n,children:(0,k.jsx)(`div`,{className:`landing-track`,style:i,ref:r,children:[0,1].map(t=>e.map((e,n)=>(0,k.jsxs)(Rn,{to:`/project/${e.id}`,className:e.thumbnailOutline?`landing-item thumb-outline`:`landing-item`,"aria-hidden":t===1?`true`:void 0,tabIndex:t===1?-1:void 0,children:[(0,k.jsx)(`img`,{src:e.thumbnailSrc,alt:``,decoding:`async`,style:{objectPosition:e.thumbnailPosition}}),(0,k.jsxs)(`span`,{className:`landing-caption`,children:[(0,k.jsx)(`span`,{className:`landing-caption-period`,children:e.period}),(0,k.jsx)(`span`,{className:`landing-caption-title`,children:e.title})]})]},`${t}-${n}`)))})})},yp=()=>{let{lang:e}=pr(),t=op(e);(0,x.useEffect)(()=>{let e=document.documentElement;return e.classList.add(`is-landing`),()=>e.classList.remove(`is-landing`)},[]);let n=ip(e).filter(e=>e.thumbnailSrc),r=n;for(;r.length>0&&r.length<6;)r=r.concat(n);let i=t.landing_name||t.name,a=(t.sections||[]).find(e=>e.text)?.text;return(0,k.jsxs)(`section`,{className:`landing`,children:[(0,k.jsx)(`h1`,{className:`visually-hidden`,children:i}),a&&(0,k.jsx)(`p`,{className:`landing-intro`,children:a.split(/(?<=[.!?])\s+/).map((e,t)=>(0,k.jsx)(`span`,{className:`landing-intro-line`,children:e},t))}),r.length>0&&(0,k.jsx)(vp,{items:r,secondsPerItem:16})]})},bp=({type:e=`inline`,text:t=`Image Placeholder`,filename:n})=>(0,k.jsx)(`div`,{className:`placeholder-box placeholder-${e}`,children:(0,k.jsxs)(`div`,{style:{display:`flex`,flexDirection:`column`,alignItems:`center`,gap:`0.5rem`},children:[(0,k.jsx)(`span`,{children:t}),n&&(0,k.jsx)(`code`,{style:{padding:`0.2rem 0.4rem`,background:`var(--border-color)`,borderRadius:`4px`,fontSize:`0.75rem`,color:`var(--text-color)`,cursor:`pointer`,userSelect:`all`},title:`클릭하여 파일명 복사`,onClick:e=>{e.preventDefault(),e.stopPropagation(),navigator.clipboard.writeText(n),alert(`파일명이 복사되었습니다: ${n}`)},children:n})]})}),xp=new Map,Sp=([e,t,n])=>(.299*e+.587*t+.114*n)/255>.55?`#17191d`:`#ffffff`,Cp=e=>new Promise(t=>{if(xp.has(e))return t(xp.get(e));let n=new Image;n.decoding=`async`,n.onload=()=>{try{let r=document.createElement(`canvas`);r.width=24,r.height=24;let i=r.getContext(`2d`,{willReadFrequently:!0});i.drawImage(n,0,0,24,24);let{data:a}=i.getImageData(0,0,24,24),o=0,s=0,c=0,l=a.length/4;for(let e=0;e<a.length;e+=4)o+=a[e],s+=a[e+1],c+=a[e+2];let u=[Math.round(o/l),Math.round(s/l),Math.round(c/l)];xp.set(e,u),t(u)}catch{t(null)}},n.onerror=()=>t(null),n.src=e}),wp=({project:e,dense:t=!1,priority:n=!1})=>{let[r,i]=(0,x.useState)(null);(0,x.useEffect)(()=>{let t=!0;if(e.hoverColor){i({bg:e.hoverColor,text:null});return}if(e.thumbnailSrc)return Cp(e.thumbnailSrc).then(e=>{t&&e&&i({bg:`rgb(${e.join(`, `)})`,text:Sp(e)})}),()=>{t=!1}},[e.hoverColor,e.thumbnailSrc]);let a=(0,x.useRef)(null),[o,s]=(0,x.useState)(!1);(0,x.useEffect)(()=>{let e=a.current;if(!e)return;let t=new ResizeObserver(()=>s(e.scrollHeight>e.clientHeight+1));return t.observe(e),e.firstElementChild&&t.observe(e.firstElementChild),()=>t.disconnect()},[e.summary]);let c=r?{"--card-hover-fill":r.bg,...r.text?{"--card-hover-text":r.text}:{}}:void 0;return(0,k.jsxs)(Rn,{to:`/project/${e.id}`,className:t?`project-card project-card--dense`:`project-card`,style:c,children:[e.thumbnailSrc?(0,k.jsx)(`div`,{className:e.thumbnailOutline?`project-thumbnail thumb-outline`:`project-thumbnail`,children:(0,k.jsx)(`img`,{src:e.thumbnailSrc,alt:`${e.title} thumbnail`,loading:n?`eager`:`lazy`,fetchPriority:n?`high`:void 0,decoding:`async`,style:{objectPosition:e.thumbnailPosition}})}):(0,k.jsx)(bp,{type:`card`,text:t?``:`Project Thumbnail`,filename:t?void 0:`${e.id}_thumbnail`}),(0,k.jsxs)(`div`,{className:`project-card-content`,children:[e.period&&(0,k.jsx)(`span`,{className:`project-card-year`,children:e.period}),(0,k.jsx)(`h3`,{className:`project-card-title`,children:e.title}),e.tags.length>0&&(0,k.jsx)(`p`,{className:`project-card-tags`,children:e.tags.join(`, `)})]}),e.summary&&(0,k.jsx)(`div`,{className:`card-hover-summary`,"aria-hidden":`true`,children:(0,k.jsx)(`div`,{ref:a,className:o?`card-hover-summary__content is-clipped`:`card-hover-summary__content`,children:(0,k.jsx)(`p`,{children:e.summary})})})]})},Tp=.2,Ep=2,Dp=1.2/Ep,Op=()=>({prevTop:null,left:Array(Ep).fill(-1/0),right:Array(Ep).fill(-1/0)}),kp=1e-6,Ap=(e,t)=>{let n=e[t],r=e.prevTop===null?0:e.prevTop+Dp,i=n.findIndex(e=>r+kp>=e+Tp);return i===-1&&(i=0),n[i]=r+1,e.prevTop=r,i},jp=6,Mp=(e,t)=>{let[n,r]=e.top<=t.top?[e,t]:[t,e],i=Math.max(n.left,r.left),a=Math.min(n.right,r.right);if(a>i&&r.top>=n.cardBottom)return`M ${(i+a)/2} ${n.cardBottom} V ${r.top}`;let o=r.left+r.right<n.left+n.right,s=(n.left+n.right)/2,c=o?r.right:r.left,l=(Math.max(n.bottom,r.top)+r.bottom)/2;if((o?r.captionLeft>=r.right-1:r.captionRight<=r.left+1)&&(l=Math.max(l,r.captionBottom+8)),l=Math.min(l,r.bottom-6),l<=n.bottom+jp)return`M ${s} ${n.bottom} L ${c} ${l}`;let u=o?s-jp:s+jp;return`M ${s} ${n.bottom} V ${l-jp} Q ${s} ${l} ${u} ${l} H ${c}`},Np=`(hover: hover) and (min-width: 1000px)`,Pp=12,Fp=16,Ip=()=>{let{lang:e}=pr(),t=rp(e)[0],n=ip(e),r=[],i=null,a=null,o=Op();n.forEach(e=>{let n=e.date.slice(0,4);n!==i&&(r.push({type:`year`,year:n}),i=n,a=null,o=Op());let s=e.category===t?.key?`left`:`right`,c=a!==null,l=Ap(o,s);r.push({type:`item`,project:e,side:s,tuck:c&&a!==s,follow:c,col:l}),a=s});let s=new Set(n.map(e=>e.id)),c=n.filter(e=>e.follows&&s.has(e.follows)).map(e=>({from:e.follows,to:e.id})),l=new Set(c.flatMap(e=>[e.from,e.to])),u=c.map(e=>`${e.from}>${e.to}`).join(`,`),d=(0,x.useRef)(null),[f,p]=(0,x.useState)([]),[m,h]=(0,x.useState)(``);(0,x.useLayoutEffect)(()=>{let e=d.current;if(!e)return;let t=!0,n=window.matchMedia(Np),r=()=>{if(!t)return;let r=e.getBoundingClientRect(),i=document.documentElement.clientWidth,a=[];n.matches&&e.querySelectorAll(`.timeline-item`).forEach(e=>{let t=e.querySelector(`.timeline-thumb`),n=e.querySelector(`.timeline-caption`);if(!t||!n)return;let r=t.getBoundingClientRect(),o=e.classList.contains(`timeline-item--left`)?r.left-Fp:i-r.right-Fp;n.offsetWidth+Pp>o&&a.push(e.dataset.project)});let o=a.join(`,`);h(e=>e===o?e:o);let s=t=>{let n=e.querySelector(`[data-project="${t}"]`),i=n?.querySelector(`.timeline-thumb`);if(!i)return null;let a=i.getBoundingClientRect(),o=n.querySelector(`.timeline-card`).getBoundingClientRect(),s=n.querySelector(`.timeline-caption`),c=s.getBoundingClientRect(),l=o.left+s.offsetLeft-r.left;return{left:a.left-r.left,right:a.right-r.left,top:a.top-r.top,bottom:a.bottom-r.top,cardBottom:o.bottom-r.top,captionTop:c.top-r.top,captionBottom:c.bottom-r.top,captionLeft:l,captionRight:l+s.offsetWidth,side:n.classList.contains(`timeline-item--left`)?`left`:`right`}},c=u?u.split(`,`).map(e=>{let[t,n]=e.split(`>`),r=s(t),i=s(n);return!r||!i||r.side!==i.side?null:{key:e,d:Mp(r,i)}}).filter(Boolean):[];p(c)};r();let i=new ResizeObserver(r);return i.observe(e),n.addEventListener(`change`,r),document.fonts?.ready.then(r),document.fonts?.addEventListener?.(`loadingdone`,r),()=>{t=!1,i.disconnect(),n.removeEventListener(`change`,r),document.fonts?.removeEventListener?.(`loadingdone`,r)}},[u,e]);let g=new Set(m?m.split(`,`):[]);return(0,k.jsx)(`div`,{className:`work-timeline`,style:{"--tl-shift":String(Dp-1)},children:(0,k.jsxs)(`ol`,{className:`timeline-track`,ref:d,children:[r.map(e=>{if(e.type===`year`)return(0,k.jsx)(`li`,{className:`timeline-year`,"aria-hidden":`true`,children:(0,k.jsx)(`span`,{children:e.year})},`year-${e.year}`);let{project:t,side:r,tuck:i,follow:a,col:o}=e;return(0,k.jsx)(`li`,{className:[`timeline-item`,`timeline-item--${r}`,i&&`timeline-item--tuck`,a&&`timeline-item--follow`,o>0&&`timeline-item--col${o}`,l.has(t.id)&&`timeline-item--linked`,g.has(t.id)&&`timeline-item--flip`].filter(Boolean).join(` `),"data-project":t.id,children:(0,k.jsxs)(Rn,{to:`/project/${t.id}`,className:`timeline-card`,children:[(0,k.jsxs)(`span`,{className:`timeline-media`,children:[(0,k.jsx)(`span`,{className:t.thumbnailOutline?`timeline-thumb thumb-outline`:`timeline-thumb`,children:t.thumbnailSrc?(0,k.jsx)(`img`,{src:t.thumbnailSrc,alt:``,loading:t.id===n[0]?.id?`eager`:`lazy`,fetchPriority:t.id===n[0]?.id?`high`:void 0,decoding:`async`,style:{objectPosition:t.thumbnailPosition}}):(0,k.jsx)(`span`,{className:`timeline-thumb-empty`,children:t.title})}),(0,k.jsx)(`span`,{className:`timeline-stem`,"aria-hidden":`true`,children:(0,k.jsx)(`span`,{className:`timeline-dot`})})]}),(0,k.jsxs)(`span`,{className:`timeline-caption`,children:[(0,k.jsx)(`span`,{className:`timeline-period`,children:t.period}),(0,k.jsx)(`span`,{className:`timeline-title`,children:t.title})]})]})},t.id)}),f.length>0&&(0,k.jsx)(`li`,{className:`timeline-links`,"aria-hidden":`true`,children:(0,k.jsx)(`svg`,{className:`timeline-links-svg`,children:f.map(e=>(0,k.jsx)(`path`,{className:`timeline-link`,d:e.d},e.key))})})]})})},Lp=()=>{let{lang:e}=pr(),[t]=Kn(),n=rp(e).find(e=>e.key===t.get(`filter`));return n?(0,k.jsx)(`div`,{className:`projects-page`,children:(0,k.jsxs)(`section`,{className:`projects-section`,children:[(0,k.jsx)(`h2`,{className:`projects-section-title`,children:n.title}),(0,k.jsx)(`div`,{className:`projects-grid`,children:n.projects.map((e,t)=>(0,k.jsx)(wp,{project:e,priority:t===0},e.id))})]})}):(0,k.jsx)(`div`,{className:`projects-page projects-page--timeline`,children:(0,k.jsx)(Ip,{})})},Rp=()=>(0,k.jsxs)(`svg`,{viewBox:`0 0 24 24`,width:`1em`,height:`1em`,stroke:`currentColor`,strokeWidth:`2`,fill:`none`,strokeLinecap:`round`,strokeLinejoin:`round`,"aria-hidden":`true`,children:[(0,k.jsx)(`path`,{d:`M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4`}),(0,k.jsx)(`polyline`,{points:`7 10 12 15 17 10`}),(0,k.jsx)(`line`,{x1:`12`,y1:`15`,x2:`12`,y2:`3`})]}),zp=()=>{let{lang:e,t}=pr(),n=op(e),r=[n.instagram&&{href:n.instagram,label:`Instagram`},n.linkedin&&{href:n.linkedin,label:`LinkedIn`}].filter(Boolean);return(0,k.jsxs)(`div`,{className:`profile-page`,children:[(0,k.jsx)(`h1`,{className:`visually-hidden`,children:n.name}),(0,k.jsxs)(`section`,{className:`cv-section profile-contact-section`,children:[(0,k.jsx)(`h2`,{className:`cv-section-title`,children:t(`contact`)}),(0,k.jsxs)(`div`,{className:`profile-contact`,children:[n.email&&(0,k.jsx)(`a`,{href:`mailto:${n.email}`,children:n.email}),n.phone&&(0,k.jsx)(`span`,{children:n.phone}),r.length>0&&(0,k.jsx)(`span`,{className:`profile-links`,children:r.map(({href:e,label:t})=>(0,k.jsxs)(`a`,{href:e,target:`_blank`,rel:`noopener noreferrer`,children:[t,` ↗`]},t))}),n.cv_pdf&&(0,k.jsxs)(`a`,{className:`profile-download`,href:`/${n.cv_pdf}`,download:n.cv_pdf,children:[(0,k.jsx)(Rp,{}),t(`cvPdf`)]}),n.portfolio_pdf&&(0,k.jsxs)(`a`,{className:`profile-download`,href:`/${n.portfolio_pdf}`,download:`Kyeongseok_Lee_Portfolio.pdf`,children:[(0,k.jsx)(Rp,{}),t(`portfolio`)]})]})]}),(0,k.jsx)(`div`,{className:`profile-content`,children:(n.sections||[]).map(e=>(0,k.jsxs)(`section`,{className:`cv-section`,children:[(0,k.jsx)(`h2`,{className:`cv-section-title`,children:e.title}),(0,k.jsxs)(`div`,{className:`cv-section-body`,children:[e.text&&(0,k.jsx)(`p`,{className:`cv-section-text`,children:e.text}),(e.items||[]).map((e,t)=>(0,k.jsxs)(`div`,{className:`cv-item`,children:[(0,k.jsxs)(`div`,{className:`cv-item-main`,children:[(0,k.jsx)(`span`,{className:`cv-item-title`,children:e.title}),e.role&&(0,k.jsx)(`p`,{className:`cv-item-role`,children:e.role}),e.desc&&(0,k.jsx)(`p`,{className:`cv-item-desc`,children:e.desc})]}),(0,k.jsx)(`span`,{className:`cv-item-date`,children:e.date?String(e.date):``})]},t))]})]},e.title))})]})},Bp=({project:e})=>e.thumbnailSrc?(0,k.jsx)(`div`,{className:e.thumbnailOutline?`hero-image thumb-outline`:`hero-image`,children:(0,k.jsx)(`img`,{src:e.thumbnailSrc,alt:`Project Hero`,fetchPriority:`high`,style:{objectPosition:e.thumbnailPosition}})}):(0,k.jsx)(bp,{type:`hero`,text:e.heroText,filename:`${e.id}_thumbnail`}),Vp=[`Kyeongseok Lee`,`이경석`,`SOMERLEE`],Hp=RegExp(`(${Vp.map(e=>e.replace(/[.*+?^${}()|[\]\\]/g,`\\$&`)).join(`|`)})`,`g`),Up=(e,t=`n`)=>{let n=String(e);return Vp.some(e=>n.includes(e))?n.split(Hp).map((e,n)=>Vp.includes(e)?(0,k.jsx)(`span`,{className:`my-name`,children:e},`${t}-${n}`):(0,k.jsx)(x.Fragment,{children:e},`${t}-${n}`)):n},Wp=(e,t)=>e.split(/(\*\*[^*]+\*\*)/g).map((e,n)=>e.startsWith(`**`)&&e.endsWith(`**`)?(0,k.jsx)(`strong`,{children:Up(e.slice(2,-2),`${t}-${n}`)},`${t}-${n}`):(0,k.jsx)(x.Fragment,{children:Up(e,`${t}-${n}`)},`${t}-${n}`)),Gp=({text:e})=>e?(0,k.jsx)(`p`,{children:e.split(`
 `).map((e,t)=>(0,k.jsxs)(x.Fragment,{children:[t>0&&(0,k.jsx)(`br`,{}),Wp(e,t)]},t))}):null,Kp=(e,t)=>{let n=Math.max(2,String(t).length),r=e=>String(e).padStart(n,`0`);return`${r(e+1)} / ${r(t)}`},qp=({images:e,fit:t=`cover`})=>{let[n,r]=(0,x.useState)(0),i=(0,x.useRef)(null);if((0,x.useEffect)(()=>{let e=i.current,t=e?.querySelectorAll(`.gallery-thumb`)[n];if(!e||!t)return;let r=e.getBoundingClientRect(),a=t.getBoundingClientRect(),o=e.scrollLeft+(a.left-r.left)-(e.clientWidth-a.width)/2,s=window.matchMedia(`(prefers-reduced-motion: reduce)`).matches;e.scrollTo({left:o,behavior:s?`auto`:`smooth`})},[n]),!e||e.length===0)return null;let a=e[n];return(0,k.jsxs)(`div`,{className:`image-gallery`,children:[(0,k.jsx)(`div`,{className:`gallery-main`,children:a.src?(0,k.jsx)(`img`,{src:a.src,alt:a.alt||`Gallery image`,className:`gallery-main-img`,style:t===`contain`?{objectFit:`contain`}:void 0}):(0,k.jsx)(bp,{type:`full`,text:a.alt,filename:a.filename})}),e.length>1&&(0,k.jsx)(`p`,{className:`gallery-count`,"aria-hidden":`true`,children:Kp(n,e.length)}),e.length>1&&(0,k.jsx)(`div`,{ref:i,className:`gallery-thumbnails gallery-thumbnails--scroll`,children:e.map((t,i)=>(0,k.jsx)(`button`,{type:`button`,className:`gallery-thumb ${i===n?`active`:``}`,onClick:()=>r(i),"aria-label":Kp(i,e.length),"aria-current":i===n?`true`:void 0,children:t.src?(0,k.jsx)(`img`,{src:t.src,alt:``,loading:`lazy`,decoding:`async`}):(0,k.jsx)(`div`,{className:`thumb-placeholder-mini`,children:(0,k.jsx)(`span`,{children:i+1})})},i))})]})},Jp=({d:e})=>(0,k.jsx)(`svg`,{viewBox:`0 0 24 24`,width:`28`,height:`28`,fill:`none`,stroke:`currentColor`,strokeWidth:`1.5`,strokeLinecap:`round`,strokeLinejoin:`round`,"aria-hidden":`true`,children:(0,k.jsx)(`path`,{d:e})}),Yp=({images:e,index:t,onChange:n,onClose:r})=>{let{t:i}=pr(),a=e.length,o=(0,x.useRef)(null),s=(0,x.useRef)(null),c=(0,x.useRef)(null),l=(0,x.useCallback)(()=>n((t-1+a)%a),[t,a,n]),u=(0,x.useCallback)(()=>n((t+1)%a),[t,a,n]);(0,x.useEffect)(()=>{let e=document.body.style.overflow;return document.body.style.overflow=`hidden`,s.current?.focus(),()=>{document.body.style.overflow=e}},[]),(0,x.useEffect)(()=>{let e=e=>{if(e.key===`Escape`)r();else if(e.key===`ArrowLeft`)l();else if(e.key===`ArrowRight`)u();else if(e.key===`Tab`&&o.current){let t=[...o.current.querySelectorAll(`button`)],n=t.indexOf(document.activeElement);e.preventDefault(),t[(n+(e.shiftKey?-1:1)+t.length)%t.length]?.focus()}};return window.addEventListener(`keydown`,e),()=>window.removeEventListener(`keydown`,e)},[r,l,u]),(0,x.useEffect)(()=>{[t-1,t+1].forEach(t=>{let n=new Image;n.src=e[(t+a)%a].src})},[t,e,a]);let d=e=>{c.current=e.touches[0].clientX},f=e=>{if(c.current==null)return;let t=e.changedTouches[0].clientX-c.current;c.current=null,Math.abs(t)>50&&(t>0?l:u)()},p=e[t];return(0,or.createPortal)((0,k.jsxs)(`div`,{ref:o,className:`lightbox`,role:`dialog`,"aria-modal":`true`,"aria-label":`${t+1} / ${a}`,onClick:e=>{(e.target===e.currentTarget||e.target.classList.contains(`lightbox__stage`))&&r()},onTouchStart:d,onTouchEnd:f,children:[(0,k.jsx)(`div`,{className:`lightbox__stage`,children:(0,k.jsx)(`img`,{className:`lightbox__img`,src:p.src,alt:``,onLoad:e=>e.currentTarget.classList.add(`is-loaded`)},p.src)}),(0,k.jsx)(`div`,{className:`lightbox__count`,children:Kp(t,a)}),(0,k.jsx)(`button`,{ref:s,type:`button`,className:`lightbox__btn lightbox__close`,onClick:r,"aria-label":i(`closePhoto`),children:(0,k.jsx)(Jp,{d:`M6 6l12 12M18 6L6 18`})}),a>1&&(0,k.jsxs)(k.Fragment,{children:[(0,k.jsx)(`button`,{type:`button`,className:`lightbox__btn lightbox__nav lightbox__nav--prev`,onClick:l,"aria-label":i(`prevPhoto`),children:(0,k.jsx)(Jp,{d:`M15 5l-7 7 7 7`})}),(0,k.jsx)(`button`,{type:`button`,className:`lightbox__btn lightbox__nav lightbox__nav--next`,onClick:u,"aria-label":i(`nextPhoto`),children:(0,k.jsx)(Jp,{d:`M9 5l7 7-7 7`})})]})]}),document.body)},Xp=({block:e})=>{let{t}=pr(),[n,r]=(0,x.useState)(null),i=(0,x.useRef)([]),{images:a,caption:o,columns:s,crop:c,width:l}=e,u=a.length,d=(0,x.useCallback)(()=>{n!==null&&i.current[n]?.focus({preventScroll:!0}),r(null)},[n]);if(u===0)return null;let f=[`photo-grid`,s?`photo-grid--fixed`:``,c?``:`photo-grid--natural`].filter(Boolean).join(` `);return(0,k.jsxs)(`figure`,{className:`photo-grid-block`,style:l?{maxWidth:l,marginLeft:`auto`,marginRight:`auto`}:void 0,children:[(0,k.jsx)(`ul`,{className:f,style:s?{"--grid-cols":s}:void 0,children:a.map((e,n)=>(0,k.jsx)(`li`,{children:(0,k.jsx)(`button`,{type:`button`,className:`photo-grid__item`,ref:e=>{i.current[n]=e},onClick:()=>r(n),"aria-label":`${t(`openPhoto`)} ${n+1} / ${u}`,children:(0,k.jsx)(`img`,{src:e.thumb,alt:``,loading:`lazy`,decoding:`async`})})},e.name))}),o&&(0,k.jsx)(`figcaption`,{className:`block-caption`,children:o}),n!==null&&(0,k.jsx)(Yp,{images:a,index:n,onChange:r,onClose:d})]})},Zp=({id:e,title:t})=>(0,k.jsx)(`iframe`,{width:`100%`,height:`100%`,src:`https://www.youtube.com/embed/${e}`,title:t,frameBorder:`0`,allow:`accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture`,allowFullScreen:!0}),Qp={display:`grid`,gridTemplateColumns:`repeat(auto-fit, minmax(300px, 1fr))`,gap:`1.5rem`},$p={backgroundColor:`var(--border-color)`,display:`flex`,alignItems:`center`,justifyContent:`center`,borderRadius:`4px`,overflow:`hidden`},em=({block:e,projectDir:t})=>e.images.length>0?(0,k.jsxs)(k.Fragment,{children:[(0,k.jsx)(qp,{images:e.images,fit:e.fit}),e.caption&&(0,k.jsx)(`p`,{className:`block-caption`,children:e.caption})]}):(0,k.jsxs)(`div`,{className:`placeholder-box placeholder-hero`,style:{height:`300px`},children:[`'`,t,`/images/' 폴더에 `,e.gallery,`1.jpg ~ `,e.gallery,`10.jpg 파일을 넣어주시면 갤러리가 나타납니다!`]}),tm=({item:e})=>{let{t}=pr(),n=!!(e.natural&&e.thumbnailSrc),r=(e.file||``).split(`.`).pop().toUpperCase();return(0,k.jsx)(`a`,{href:e.url,download:e.file,style:{display:`block`,textDecoration:`none`},children:(0,k.jsxs)(`div`,{className:n?`paper-card--natural`:`placeholder-hero`,style:{...$p,...n?{display:`block`}:{},marginBottom:n?0:`1rem`,backgroundColor:`var(--hover-bg)`,border:`1px solid var(--border-color)`,color:`var(--text-color)`,cursor:`pointer`,position:`relative`},onMouseEnter:e=>{let t=e.currentTarget.querySelector(`.download-overlay`);t&&(t.style.opacity=`1`)},onMouseLeave:e=>{let t=e.currentTarget.querySelector(`.download-overlay`);t&&(t.style.opacity=`0`)},children:[e.thumbnailSrc?(0,k.jsx)(`img`,{className:`paper-thumb-img`,loading:`lazy`,src:e.thumbnailSrc,alt:`${e.label||e.file||`File`} Thumbnail`,style:n?{width:`100%`,height:`auto`,display:`block`}:{width:`100%`,height:`100%`,objectFit:`cover`,objectPosition:`top`}}):(0,k.jsxs)(`div`,{style:{padding:`2rem`,textAlign:`center`,width:`100%`},children:[(0,k.jsxs)(`svg`,{viewBox:`0 0 24 24`,width:`40`,height:`40`,fill:`none`,stroke:`currentColor`,strokeWidth:`1.4`,strokeLinejoin:`round`,"aria-hidden":`true`,style:{marginBottom:`1rem`,color:`var(--secondary-text)`},children:[(0,k.jsx)(`path`,{d:`M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z`}),(0,k.jsx)(`path`,{d:`M14 3v5h5M9 13h6M9 17h6`})]}),(0,k.jsx)(`h3`,{style:{margin:0,fontSize:`1.2rem`},children:e.label||`File`}),e.thumbnail&&(0,k.jsxs)(`p`,{style:{margin:0,marginTop:`0.5rem`,fontSize:`0.9rem`,color:`var(--secondary-text)`},children:[`'`,e.thumbnail,`' 이미지를 넣어주세요`]})]}),n&&(0,k.jsxs)(`span`,{className:`paper-badge`,"aria-hidden":`true`,children:[(0,k.jsx)(`svg`,{viewBox:`0 0 24 24`,width:`12`,height:`12`,fill:`none`,stroke:`currentColor`,strokeWidth:`2`,strokeLinecap:`round`,strokeLinejoin:`round`,children:(0,k.jsx)(`path`,{d:`M12 4v11M7 10l5 5 5-5M5 20h14`})}),r]}),(0,k.jsx)(`div`,{className:`download-overlay`,style:{position:`absolute`,top:0,left:0,width:`100%`,height:`100%`,backgroundColor:`rgba(0, 0, 0, 0.4)`,backdropFilter:`blur(3px)`,display:`flex`,alignItems:`center`,justifyContent:`center`,opacity:`0`,transition:`all 0.3s ease`,fontWeight:`300`,fontSize:`1.05rem`,letterSpacing:`1px`,color:`#ffffff`,pointerEvents:`none`},children:t(`clickToDownload`)})]})})},nm=({block:e,title:t,single:n=!1})=>(0,k.jsxs)(`div`,{children:[(0,k.jsx)(`div`,{style:n?{...Qp,gridTemplateColumns:`minmax(0, 1fr)`}:Qp,children:e.items.map((e,n)=>(0,k.jsxs)(`div`,{children:[e.video?(0,k.jsx)(`div`,{className:`placeholder-hero`,style:{...$p,marginBottom:`1rem`},children:(0,k.jsx)(Zp,{id:e.video,title:`${t} ${e.label||`Video`}`})}):(0,k.jsx)(tm,{item:e}),e.label&&(0,k.jsx)(`p`,{style:{textAlign:`center`,margin:0,fontWeight:`400`},children:e.label})]},n))}),e.caption&&(0,k.jsx)(`p`,{className:`block-caption`,children:e.caption})]}),rm=({block:e})=>(0,k.jsx)(`div`,{className:`credit-block`,children:e.lines.map((e,t)=>(0,k.jsxs)(x.Fragment,{children:[t>0&&(0,k.jsx)(`br`,{className:`desktop-only-br`}),e.map((e,n)=>(0,k.jsxs)(x.Fragment,{children:[n>0&&(0,k.jsx)(`span`,{className:`credit-separator`,children:`|`}),(0,k.jsx)(`span`,{className:`credit-segment`,children:Up(e,`c${t}-${n}`)})]},n))]},t))}),im=({block:e,title:t})=>e.groups.map((e,n)=>(0,k.jsxs)(`div`,{style:{marginBottom:`4rem`},children:[(0,k.jsxs)(`div`,{style:{marginBottom:`1.5rem`},children:[(0,k.jsx)(`h3`,{style:{margin:0,fontSize:`1.25rem`},children:e.name}),(0,k.jsx)(`p`,{style:{margin:0,fontSize:`0.85rem`,color:`var(--secondary-text)`,marginTop:`0.25rem`},children:e.address})]}),(0,k.jsx)(`div`,{style:Qp,children:(e.videos||[]).map((n,r)=>(0,k.jsx)(`div`,{className:`placeholder-hero`,style:{...$p,marginBottom:0},children:(0,k.jsx)(Zp,{id:n,title:`${t} Video - ${e.name} ${r+1}`})},r))})]},n)),am=({block:e,aside:t=[],below:n=[]})=>(0,k.jsxs)(`div`,{className:`project-section${t.length>0?` project-section--aside`:``}`,children:[(0,k.jsx)(`div`,{className:`project-section__head`,children:(0,k.jsx)(`h2`,{className:`project-section__title`,children:e.title})}),(0,k.jsxs)(`div`,{className:`project-section__body`,children:[e.stats.length>0&&(0,k.jsx)(`div`,{className:`project-stats`,children:e.stats.map((e,t)=>(0,k.jsxs)(`div`,{className:`project-stat`,children:[(0,k.jsx)(`div`,{className:`project-stat__value`,children:e.value}),(0,k.jsx)(`div`,{className:`project-stat__label`,children:e.label})]},t))}),e.text&&(0,k.jsx)(Gp,{text:e.text}),e.points.length>0&&(0,k.jsx)(`ul`,{className:`project-points`,children:e.points.map((e,t)=>(0,k.jsxs)(`li`,{children:[e.title&&(0,k.jsx)(`span`,{className:`project-points__title`,children:e.title}),e.text&&(0,k.jsx)(Gp,{text:String(e.text).trim()})]},t))}),e.textAfter&&(0,k.jsx)(Gp,{text:e.textAfter}),e.quote&&(0,k.jsxs)(`blockquote`,{className:`project-section__quote`,children:[e.quoteLabel&&(0,k.jsx)(`span`,{className:`project-section__quote-label`,children:e.quoteLabel}),e.quote]}),e.note&&(0,k.jsx)(`p`,{className:`project-section__note`,children:e.note}),n.length>0&&(0,k.jsx)(`div`,{className:`project-section__below`,children:n})]}),t.length>0&&(0,k.jsx)(`div`,{className:`project-section__aside`,children:t})]}),om=({block:e,projectDir:t})=>e.src?(0,k.jsxs)(`figure`,{className:`project-image`,style:e.width?{maxWidth:e.width,marginLeft:`auto`,marginRight:`auto`}:void 0,children:[(0,k.jsx)(`img`,{src:e.src,alt:e.caption||e.name,loading:`lazy`,decoding:`async`}),e.caption&&(0,k.jsx)(`figcaption`,{className:`block-caption`,children:e.caption})]}):(0,k.jsxs)(`div`,{className:`placeholder-box placeholder-hero`,style:{height:`300px`},children:[`'`,t,`/images/' 폴더에 `,e.name,` 사진을 넣어주세요`]}),sm=(e,t)=>{if(e.type===`section`)return{marginTop:`5rem`};if(e.type===`grid`)return{marginTop:t&&t.type===`video`?0:`3.5rem`};if(e.type===`video`&&t&&t.type===`grid`)return{marginTop:`4rem`};if(e.type===`image`)return{marginTop:t&&t.type===`image`?`1.5rem`:`2.5rem`};if(t&&t.type===`section`&&(e.type===`gallery`||e.type===`media`))return{marginTop:`2.5rem`,marginBottom:e.type===`media`?`4rem`:void 0};if(e.type===`gallery`&&e.divider)return{marginTop:`4rem`,paddingTop:`4rem`,borderTop:`1px solid var(--border-color)`};if(e.type===`gallery`&&t&&t.type===`gallery`)return{marginTop:`4rem`};if(e.type===`media`)return{marginTop:`3rem`,marginBottom:`4rem`}},cm=({project:e})=>{let t=[],n=new Set,r={},i={};return e.blocks.forEach((t,a)=>{if(t.type!==`section`)return;let o=[],s=[];for(let t=a+1;t<e.blocks.length&&e.blocks[t].side;t+=1){let r=e.blocks[t],i;if(r.type===`image`)i=(0,k.jsx)(om,{block:{...r,width:``},projectDir:e.dir},t);else if(r.type===`media`)i=(0,k.jsx)(nm,{block:r,title:e.title,single:!0},t);else break;(r.side===`left`?s:o).push(i),n.add(t)}r[a]=o,i[a]=s}),e.blocks.forEach((a,o)=>{if(n.has(o))return;let s=e.blocks[o-1],c=`block-${o}`,l;switch(a.type){case`section`:l=(0,k.jsx)(am,{block:a,aside:r[o],below:i[o]});break;case`gallery`:l=(0,k.jsx)(em,{block:a,projectDir:e.dir});break;case`image`:l=(0,k.jsx)(om,{block:a,projectDir:e.dir});break;case`grid`:l=(0,k.jsx)(Xp,{block:a});break;case`media`:l=(0,k.jsx)(nm,{block:a,title:e.title});break;case`video`:l=(0,k.jsx)(`div`,{className:`hero-image`,style:{borderRadius:`4px`,overflow:`hidden`,backgroundColor:`var(--border-color)`,aspectRatio:`16/9`,marginBottom:`4rem`},children:(0,k.jsx)(Zp,{id:a.id,title:`${e.title} Main Video`})});break;case`videos`:l=(0,k.jsx)(`div`,{style:{...Qp,marginTop:`2rem`},children:a.ids.map((t,n)=>(0,k.jsx)(`div`,{className:`placeholder-hero`,style:{...$p,marginBottom:0,aspectRatio:`16/9`},children:(0,k.jsx)(Zp,{id:t,title:`${e.title} Video ${n+1}`})},n))});break;case`video_groups`:l=(0,k.jsx)(im,{block:a,title:e.title});break;case`credit`:if(t.length>0){t[t.length-1].children.push((0,k.jsx)(rm,{block:a},c));return}l=(0,k.jsx)(rm,{block:a});break;default:return}t.push({key:c,style:sm(a,s),children:[l]})}),t.map(e=>(0,k.jsx)(`section`,{style:e.style,children:e.children.map((e,t)=>(0,k.jsx)(x.Fragment,{children:e},t))},e.key))},lm=/([ᄀ-ᇿ㄰-㆏가-힣]+(?:\s+[ᄀ-ᇿ㄰-㆏가-힣]+)*)/,um=e=>String(e).split(lm).map((e,t)=>t%2?(0,k.jsx)(`span`,{className:`title-hangul`,children:e},t):e),dm=()=>{let{id:e}=bt(),{lang:t,t:n}=pr(),r=ap(e,t);if(!r)return(0,k.jsx)(`div`,{className:`project-detail`,children:(0,k.jsxs)(`div`,{className:`project-header`,children:[(0,k.jsx)(`h1`,{children:n(`notFound`)}),(0,k.jsx)(`p`,{className:`project-subtitle`,children:(0,k.jsx)(Rn,{to:`/projects`,children:n(`backToProjects`)})})]})});let i=Object.entries(r.meta).filter(([,e])=>e!=null&&String(e).trim()!==``&&String(e).trim()!==`-`);return(0,k.jsxs)(`div`,{className:`project-detail`,children:[(0,k.jsxs)(`div`,{className:`project-header`,children:[(0,k.jsx)(`h1`,{children:um(r.title)}),(0,k.jsx)(`p`,{className:`project-subtitle`,children:r.subtitle})]}),(0,k.jsx)(Bp,{project:r}),(0,k.jsxs)(`div`,{className:`project-content`,children:[(0,k.jsxs)(`section`,{className:`project-overview`,children:[i.length>0&&(0,k.jsx)(`dl`,{className:`project-overview__meta`,children:i.map(([e,t])=>(0,k.jsxs)(`div`,{className:`project-overview__item`,children:[(0,k.jsx)(`dt`,{className:`project-overview__label`,children:e}),(0,k.jsx)(`dd`,{className:`project-overview__value`,children:Array.isArray(t)?t.map(e=>(0,k.jsx)(`span`,{children:Up(e)},e)):Up(t)})]},e))}),r.description&&(0,k.jsxs)(`div`,{className:`project-overview__body`,children:[(0,k.jsx)(`h2`,{className:`project-overview__title`,children:n(`overview`)}),(0,k.jsx)(Gp,{text:r.description})]})]}),(0,k.jsx)(cm,{project:r})]})]},r.id)};function fm(){let e=ht(),t=e.pathname+e.search;return(0,x.useLayoutEffect)(()=>{window.scrollTo(0,0)},[t]),(0,k.jsxs)(`div`,{className:`app-container`,children:[(0,k.jsx)(hp,{}),(0,k.jsx)(`main`,{className:`page-transition`,children:(0,k.jsxs)(Kt,{location:e,children:[(0,k.jsx)(Wt,{path:`/`,element:(0,k.jsx)(yp,{})}),(0,k.jsx)(Wt,{path:`/projects`,element:(0,k.jsx)(Lp,{})}),(0,k.jsx)(Wt,{path:`/profile`,element:(0,k.jsx)(zp,{})}),(0,k.jsx)(Wt,{path:`/project/:id`,element:(0,k.jsx)(dm,{})})]})},t),(0,k.jsx)(gp,{})]})}ar.createRoot(document.getElementById(`root`)).render((0,k.jsx)(x.StrictMode,{children:(0,k.jsx)(fr,{children:(0,k.jsx)(In,{children:(0,k.jsx)(fm,{})})})}));
