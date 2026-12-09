@@ -12,8 +12,9 @@ cv_pdf: KyeongseokLee_CV.pdf
 
 sections:
   # 11/22: 대학원용 Research Topics 를 빼고 짧은 소개로 바꿈 (학력은 아래 Education 에 있으니 소개엔 안 씀)
+  # 2026-12-09 사용자 "웹사이트 소개도 바꿔줘": 당근 포트폴리오 1장 소개와 같게 (흐름 설계를 앞에, 바이브 코딩 → 구현, 지역 행사 줄 뺌)
   - title: About
-    text: I work across user research, service planning, and prototypes I build with vibe coding and test in the field. I also plan and run performances and events in my local scene.
+    text: I design user flows and test them in the field. I have worked from user research and service planning to building prototypes and running usability tests.
 
   - title: Education
     items:
@@ -93,7 +94,7 @@ ko:
   phone: 010-7259-3050
   sections:
     - title: 소개
-      text: 사용자 리서치부터 서비스 기획, 바이브 코딩으로 만든 프로토타입의 현장 테스트까지 해 왔습니다. 지역에서는 공연과 행사를 기획하고 운영합니다.
+      text: 사용자 흐름을 설계하고, 현장에서 검증합니다. 사용자 리서치부터 서비스 기획, 프로토타입 구현과 사용성 테스트까지 해 왔습니다.
 
     - title: 학력
       items:

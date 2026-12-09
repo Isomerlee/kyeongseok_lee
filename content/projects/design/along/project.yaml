@@ -207,7 +207,7 @@ blocks:
           text: 도형 수를 실제 개수와 맞췄습니다. 남은 정류장이 두 개면 원도 두 개입니다. 시간 막대는 실제 시간 축 위에 그렸습니다.
         - title: 시각
           text: 모든 시각에 실시간, 예상, 시간표 중 어디서 온 정보인지 표시했습니다.
-  - image: app_mockups_en   # 2026-12-08 사용자 "앱은 무조건 목업" → PSSD 검은 iPhone 목업 8장 4 x 2 (scratchpad make_app_mockups.py)
+  - image: app_mockups_en   # 2026-12-08 사용자 "앱은 무조건 목업" → PSSD 검은 iPhone 목업 8장 4 x 2 (source/design/along/scripts/make_app_mockups.py)
     width: 52rem
     caption: "The app's eight screens"
     ko:
@@ -268,7 +268,7 @@ blocks:
     ko:
       image: flowc_ko
       caption: "작동 구조. 검정은 유닛과 태블릿, 회색은 노트북 서버, 노랑은 Gemini"
-  - image: models_working   # PSSD 09_Images/4_렌더/2_작동모델 w05–w17을 같은 축척으로 한 장에 (2026-12-08, scratchpad make_lineups.py, 원본 source/.../models/)
+  - image: models_working   # PSSD 09_Images/4_렌더/2_작동모델 w05–w17을 같은 축척으로 한 장에 (2026-12-08, source/design/along/scripts/make_lineups.py, 원본 source/.../models/)
     caption: "Working model versions 5–17, rendered at the same scale"
     ko:
       caption: "작동모델 버전 5–17, 같은 축척의 렌더"
