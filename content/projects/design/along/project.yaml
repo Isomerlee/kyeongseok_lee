@@ -158,6 +158,12 @@ blocks:
     caption: "Exploded view: camera, board, battery, bone-conduction driver, touch plate"
     ko:
       caption: "분해도: 카메라, 보드, 배터리, 골전도 진동자, 터치 판"
+  - grid: [render_float, render_close, render_ear]   # 2026-12-12 PSSD 웹 렌더 (12/10, 09_Images/4_렌더/1_모델링모델 web_render_*), source/design/along/scripts/make_show_photos.py
+    columns: 3
+    crop: false
+    caption: "Renders of the final form: camera side, touch plate, skin side with the ear hook"
+    ko:
+      caption: "최종 형태 렌더: 카메라 쪽, 터치 판, 고리를 단 피부 쪽"
 
   - section: Ear hook sizes
     stats:
@@ -180,11 +186,11 @@ blocks:
           label: 고리 L
       text: |
         M 고리는 한국 성인 631명의 평균 귀 길이(약 65 mm)에 맞췄고, S와 L은 M보다 7%씩 작고 크게 만들었습니다. 고리는 자석으로 갈아 끼웁니다. 양쪽에 지름 3 mm, 두께 1.5 mm 자석을 하나씩 넣고, 고리가 돌지 않도록 턱을 두었습니다.
-  - image: hooks_tpu
+  - image: render_trio   # 2026-12-12: 흰 TPU 고리 사진(hooks_tpu)은 개발 과정 실물 사진 줄로 옮김
     side: true
-    caption: "Ear hooks S, M and L in white TPU, from an outside print shop"
+    caption: "Ear hooks S, M and L"
     ko:
-      caption: "출력 업체에서 받은 흰색 TPU 고리 S, M, L"
+      caption: "고리 S, M, L"
 
   - section: The app
     text: |
@@ -299,16 +305,36 @@ blocks:
 
         문제도 있었습니다. 처음에는 날씨를 물으면 없는 정보를 지어내서, 확인할 수 없는 정보는 확인할 수 없다고 답하도록 고쳤습니다. 학교 Wi-Fi에서는 안테나가 덜 끼워져 영상이 초당 0.4프레임밖에 나오지 않았습니다. 안테나를 제대로 끼우자 5프레임, 노트북 핫스팟에서는 13프레임까지 올라갔습니다. 무료 AI는 답변에 5–30초, 붐빌 때는 1분 가까이 걸려서 12월 4일 유료로 바꿨고, 그 뒤로는 영어와 한국어, 실시간 교통 질문 모두 1.5–2.9초 안에 답했습니다. 유닛에는 GPS가 없어서 출발 지점을 UNIST로 고정했습니다.
 
+  - section: Exhibition   # 2026-12-12 전시 사진 (PSSD 09_Images/10_전시회, 12/11 오프닝, 관람객 얼굴 없는 것만)
+    text: |
+      Along was shown at SIGHT, the 13th UNIST Design graduation show (December 11–17, 2026), in booth 4. The booth had the two concept boards, an iMac playing the product film on loop, a tablet with the day scenario and the making-of pages, the product model with its three ear hooks on a 1:1 outline pad, and the working prototype on a printed ear stand. Visitors did not wear the working prototype. At the opening on December 11, I demonstrated it myself.
+    ko:
+      section: 전시
+      text: |
+        Along은 UNIST 디자인학과 제13회 졸업전시 SIGHT(2026년 12월 11–17일) 4번 부스에 전시했습니다. 부스에는 콘셉트 보드 두 장, 제품 영상을 반복 재생하는 iMac, 하루 시나리오와 작업 기록을 볼 수 있는 태블릿, 실물 크기 윤곽선 패드 위의 제품 모델과 고리 세 가지, 출력한 귀 받침에 건 작동 프로토타입을 두었습니다. 작동 프로토타입은 관람객이 직접 쓰지 않게 했고, 12월 11일 오프닝에서 제가 직접 시연했습니다.
+  - grid: [exhibit_visitors, exhibit_demo-ear]   # 2026-12-12 사용자 "이 사진은 쓰는 게 좋음" (관람객 얼굴 보임, 사용자 확인)
+    columns: 2
+    crop: false
+  - grid: [exhibit_booth-full, exhibit_demo-hold, exhibit_demo-front]
+    columns: 3
+    crop: false
+  - grid: [exhibit_box-b, exhibit_demo-tablet]
+    columns: 2
+    crop: false
+    caption: "The opening on December 11: talking with visitors, the working prototype demo, the booth, and the tablet with the outline pad"
+    ko:
+      caption: "12월 11일 오프닝: 관람객과 이야기하는 모습, 작동 프로토타입 시연, 부스 전체, 태블릿과 윤곽선 패드"
+
   - section: Development
     text: |
-      I made 18 versions of the product model in four weeks. The first ones followed a band around the head, and version 12 was the first that looked like a product. Version 13 separated the ear hook from the body and made it in three sizes. Version 15 added the magnet joint and a separate touch plate, and version 16 the camera window, mic holes and charging pins. Version 18 went to an outside print shop on November 22.
+      I made 18 versions of the product model in four weeks. The first ones followed a band around the head, and version 12 was the first that looked like a product. Version 13 separated the ear hook from the body and made it in three sizes. Version 15 added the magnet joint and a separate touch plate, and version 16 the camera window, mic holes and charging pins. Version 18 went to an outside print shop on November 22 and came back on December 8. I left the touch plate unpainted white. For the ear hooks I used clear TPU printed at school, with the magnet holes widened for the printer, and assembled the model on December 9.
 
       Below are photos from October to December: a shop visit to try bone-conduction headsets, ear hook sketches, the first camera test, the product model and the working prototype.
     note: "This project is still in progress. The show runs Dec 11–17, 2026."
     ko:
       section: 개발 과정
       text: |
-        제품 모델은 4주 동안 18개 버전을 만들었습니다. 처음에는 머리를 감싸는 밴드 형태였고, 버전 12에서 처음으로 제품다운 형태가 나왔습니다. 버전 13에서 고리를 몸체와 분리해 세 가지 크기로 만들었습니다. 이어서 버전 15에 자석 이음과 별도 터치 판을, 버전 16에 카메라 창, 마이크 구멍, 충전 핀을 추가했습니다. 버전 18은 11월 22일 출력 업체에 맡겼습니다.
+        제품 모델은 4주 동안 18개 버전을 만들었습니다. 처음에는 머리를 감싸는 밴드 형태였고, 버전 12에서 처음으로 제품다운 형태가 나왔습니다. 버전 13에서 고리를 몸체와 분리해 세 가지 크기로 만들었습니다. 이어서 버전 15에 자석 이음과 별도 터치 판을, 버전 16에 카메라 창, 마이크 구멍, 충전 핀을 추가했습니다. 버전 18은 11월 22일 출력 업체에 맡겨 12월 8일에 받았습니다. 터치 판은 칠하지 않고 흰색 그대로 두었습니다. 고리는 학교에서 투명 TPU로 출력하면서 자석 구멍을 출력에 맞게 넓혔고, 12월 9일에 조립했습니다.
 
         아래는 10월부터 12월까지 작업하며 찍은 사진입니다. 골전도 헤드셋 매장 방문, 고리 스케치, 첫 카메라 시험, 제품 모델, 작동 프로토타입 순서입니다.
       note: "진행 중인 프로젝트입니다. 전시는 2026년 12월 11–17일입니다."
@@ -316,6 +342,12 @@ blocks:
     caption: "Product model versions 1–18, rendered at the same scale"
     ko:
       caption: "제품 모델 버전 1–18, 같은 축척의 렌더"
+  - grid: [hooks_tpu, model_hooks-clear_1207, model_parts_1208, model_assembled_1209]   # 2026-12-12 실물 사진 (PSSD 09_Images/1_실제사진 12/1 · 12/7–12/9)
+    columns: 4
+    crop: false
+    caption: "The product model: white TPU hooks from the print shop, clear TPU hooks printed at school, the parts, and the assembled model"
+    ko:
+      caption: "제품 모델: 출력 업체의 흰색 TPU 고리, 학교에서 출력한 투명 TPU 고리, 받은 부품, 조립한 모델"
   - grid: process   # 파일 번호 = PSSD 작업 기록 gallery 번호 (01 · 09는 위에서 따로 씀, 02는 조사 옆 사진 pilot_ubus)
     caption: "Oct 7 – Dec 4, 2026"
     ko:
