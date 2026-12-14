@@ -113,6 +113,9 @@ blocks:             # 설명 아래에 위에서부터 차례로 표시
   - gallery: process
     divider: true              # (선택) 위에 구분선
     fit: contain               # (선택) 세로로 긴 이미지(휴대폰 화면 등)를 자르지 않고 전체 표시
+  - film: along_film.mp4       # 이 프로젝트 폴더 안의 mp4를 사이트에 바로 (소리 없는 반복 영상, 화면에 보이면 재생 · 누르면 멈춤, 2026-12-13)
+    poster: film_poster        # (선택) images/ 사진, 영상이 뜨기 전에 보임
+    caption: ...               # (선택)
   - video: YouTube영상ID        # 큰 영상 1개
   - videos: [ID1, ID2]         # 영상 여러 개 격자
   - media:                     # 영상 + 다운로드 카드 나란히

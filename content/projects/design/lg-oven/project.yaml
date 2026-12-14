@@ -36,7 +36,7 @@ blocks:
       quote_label: 연구 질문
       quote: 어떻게 하면 조리 과정이 한눈에 보이게 해서, 사용자가 자신 있게 요리하는 프리미엄 경험을 만들 수 있을까?
       text: |
-        심층 인터뷰 6회를 하고, 처음 쓰는 사용자 3명이 생각을 말하며 오븐으로 요리하는 과정을 관찰했습니다. 인터뷰로는 나오지 않은 아이디어는 마인드맵과 빠른 프로토타이핑으로 끌어냈습니다. 문장 단위 메모 400개 이상은 하이브리드 어피니티 다이어그램으로 정리해 31개 묶음으로 나눴습니다. 이어서 공식 조작 흐름과 실제 사용 흐름을 비교하고, 속성에서 가치로 이어지는 수단-목적 사슬을 만들었습니다.
+        심층 인터뷰 6회를 하고, 처음 쓰는 사용자 3명이 오븐으로 요리하는 과정을 Think Aloud로 관찰했습니다. 인터뷰로는 나오지 않은 아이디어는 마인드맵과 빠른 프로토타이핑으로 끌어냈습니다. 문장 단위 메모 400개 이상은 하이브리드 어피니티 다이어그램으로 정리해 31개 묶음으로 나눴습니다. 이어서 공식 조작 흐름과 실제 사용 흐름을 비교하고, 속성에서 가치로 이어지는 수단-목적 사슬을 만들었습니다.
 
   # 2026-11-30 사용자: 발표 때 쓴 Figma 페이지(UXDRM-Q1 중간 발표 881:256, UXDRM-Q2 최종 발표 1178:2)의 사진 · 자료를 웹사이트에 반영
   #   원본 · 슬라이드 내보내기는 3_Website/source/design/lg-oven/figma/ (session_raw01–03 = 유저 스터디 사진, slide_q1_30 · 37 · 43 = 어피니티 · 플로 차트 · 수단-목적 사슬, workshop_raw2 · 3 = 워크숍 보드)
@@ -52,7 +52,7 @@ blocks:
     crop: false
     caption: "User study: in-depth interviews, cooking with the oven while thinking aloud, and a mind map and collage for rapid prototyping"
     ko:
-      caption: "유저 스터디: 심층 인터뷰, 생각을 말하며 오븐으로 요리하기, 마인드맵과 콜라주로 하는 빠른 프로토타이핑"
+      caption: "유저 스터디: 심층 인터뷰, Think Aloud로 오븐 요리하기, 마인드맵과 콜라주로 하는 빠른 프로토타이핑"
   - image: lg_affinity
     caption: "Hybrid affinity diagram: 400+ sentence notes sorted into 31 groups on two axes, before and after use, and digital and product"
     ko:

@@ -221,6 +221,58 @@ const Section = ({ block, aside = [], below = [] }) => (
   </div>
 );
 
+// 영상 파일 (film 블록, 2026-12-13 Along 홍보 영상): 소리 없는 반복 영상을 사진처럼 전체 폭으로.
+// 화면에 35% 넘게 보이면 재생, 벗어나면 멈춤. 누르면 멈춤 / 다시 재생. 움직임 줄이기 설정이면 저절로 안 틀고 컨트롤을 보여 줌
+const Film = ({ block, title }) => {
+  const ref = React.useRef(null);
+  const [reduce] = React.useState(
+    () => typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  );
+  const paused = React.useRef(false);
+  React.useEffect(() => {
+    const video = ref.current;
+    if (!video || reduce || !('IntersectionObserver' in window)) return undefined;
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting && !paused.current) video.play().catch(() => {});
+        else video.pause();
+      },
+      { threshold: 0.35 }
+    );
+    io.observe(video);
+    return () => io.disconnect();
+  }, [reduce]);
+  const toggle = () => {
+    const video = ref.current;
+    if (!video || reduce) return;
+    if (video.paused) {
+      paused.current = false;
+      video.play().catch(() => {});
+    } else {
+      paused.current = true;
+      video.pause();
+    }
+  };
+  if (!block.src) return null;
+  return (
+    <figure className="project-image project-film">
+      <video
+        ref={ref}
+        src={block.src}
+        poster={block.poster}
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        controls={reduce}
+        onClick={toggle}
+        aria-label={block.caption || `${title} film`}
+      />
+      {block.caption && <figcaption className="block-caption">{block.caption}</figcaption>}
+    </figure>
+  );
+};
+
 // 사진 한 장 (image 블록): 원래 비율 그대로 전체 폭
 const SingleImage = ({ block, projectDir }) =>
   block.src ? (
@@ -244,6 +296,7 @@ const sectionStyle = (block, prev) => {
   if (block.type === 'grid') return { marginTop: prev && prev.type === 'video' ? 0 : '3.5rem' };
   if (block.type === 'video' && prev && prev.type === 'grid') return { marginTop: '4rem' };
   if (block.type === 'image') return { marginTop: prev && prev.type === 'image' ? '1.5rem' : '2.5rem' };
+  if (block.type === 'film') return { marginTop: '3.5rem' };
   if (prev && prev.type === 'section' && (block.type === 'gallery' || block.type === 'media')) {
     return { marginTop: '2.5rem', marginBottom: block.type === 'media' ? '4rem' : undefined };
   }
@@ -294,6 +347,9 @@ const ProjectBlocks = ({ project }) => {
         break;
       case 'image':
         body = <SingleImage block={block} projectDir={project.dir} />;
+        break;
+      case 'film':
+        body = <Film block={block} title={project.title} />;
         break;
       case 'grid':
         body = <PhotoGrid block={block} />;

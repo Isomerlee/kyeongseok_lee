@@ -880,6 +880,17 @@ li { margin-bottom: 0.5rem; }
   border-radius: 4px;
 }
 
+/* 영상 파일 (film 블록, 2026-12-13): 사진 한 장과 같은 모양, 누르면 멈춤 / 재생 */
+.project-film video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 4px;
+  background-color: var(--border-color);
+  cursor: pointer;
+}
+
 /* 갤러리 · 사진 아래 설명 한 줄 (gallery · image 블록의 caption) */
 .block-caption {
   margin: 0.75rem 0 0;

@@ -33,6 +33,12 @@ const attachmentFiles = import.meta.glob('/content/projects/*/*/*.pdf', {
   query: '?url',
   import: 'default',
 });
+// 사이트에 직접 올리는 영상 (film 블록, 2026-12-13 Along 홍보 영상): 프로젝트 폴더 바로 아래 mp4
+const filmFiles = import.meta.glob('/content/projects/*/*/*.mp4', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+});
 
 const categoryFromPath = (path) => path.split('/')[3];
 const idFromPath = (path) => path.split('/')[4];
@@ -153,6 +159,16 @@ const buildProject = (path, lang) => {
           url: item.file ? attachments[item.file] : undefined,
           thumbnailSrc: item.thumbnail ? images.find((img) => img.name === item.thumbnail)?.src : undefined,
         })),
+      };
+    }
+    // 영상 파일: film: along_film.mp4 (+ poster: images/ 사진 이름, caption) → 화면에 보이면 소리 없이 반복 재생
+    if (block.film) {
+      const filmPath = Object.keys(filmFiles).find((p) => idFromPath(p) === id && fileName(p) === String(block.film));
+      return {
+        type: 'film',
+        src: filmPath ? filmFiles[filmPath] : null,
+        poster: block.poster ? images.find((img) => img.name === String(block.poster))?.src : undefined,
+        caption: block.caption || '',
       };
     }
     if (block.video) return { type: 'video', id: block.video };

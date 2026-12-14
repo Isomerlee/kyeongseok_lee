@@ -54,6 +54,13 @@ blocks:
     caption: "See, Plan, Talk"
     ko:
       caption: "보기(See), 계획(Plan), 말하기(Talk)"
+  # 2026-12-13 홍보 영상 = PSSD 09_Images/7_영상/promo_product-loop.mp4 (부스 iMac에서 반복, 소리 없음, 50.8초 · 4 MB)
+  #   사이트에 mp4를 바로 올림 (film 블록), 복사 · 포스터는 source/design/along/scripts/make_downloads.py
+  - film: along_film.mp4
+    poster: film_poster
+    caption: "Product film shown at the booth: the camera, the unit, the ear hooks, the app and the system"
+    ko:
+      caption: "부스에서 보여 준 제품 영상: 카메라, 유닛, 고리, 앱, 시스템"
 
   - section: Background
     text: |
@@ -338,6 +345,22 @@ blocks:
 
         아래는 10월부터 12월까지 작업하며 찍은 사진입니다. 골전도 헤드셋 매장 방문, 고리 스케치, 첫 카메라 시험, 제품 모델, 작동 프로토타입 순서입니다.
       note: "진행 중인 프로젝트입니다. 전시는 2026년 12월 11–17일입니다."
+  # 2026-12-13 Chronicle PDF = PSSD 08_Final Work/08_chronicle (영어 1–19쪽 · 한국어 20–36쪽을 판마다 나눔, 영어 화면은 영어판)
+  #   나누기 · 카드 그림은 source/design/along/scripts/make_downloads.py (카드는 표지 대신 4쪽 "1 서론": 표지 렌더가 render_trio와 같아서, 2026-12-14 사용자)
+  - side: true
+    media:
+      - file: Along_Chronicle_KyeongseokLee_EN.pdf
+        thumbnail: chronicle_card_en
+        natural: true
+        label: ''
+    caption: "Along Chronicle: the full process from the U-BUS study to the exhibition, 19 pages (PDF, 9 MB)"
+    ko:
+      media:
+        - file: Along_Chronicle_KyeongseokLee_KO.pdf
+          thumbnail: chronicle_card_ko
+          natural: true
+          label: ''
+      caption: "Along Chronicle: U-BUS 연구부터 전시까지 전체 과정, 17쪽 (PDF, 10 MB)"
   - image: models_product   # PSSD 09_Images/4_렌더/3_상용모델 p01–p18을 같은 축척으로 한 장에 (2026-12-08)
     caption: "Product model versions 1–18, rendered at the same scale"
     ko:
