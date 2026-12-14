@@ -26,7 +26,8 @@ const Home = () => {
     <div className="projects-page">
       <section className="projects-section">
         <h2 className="projects-section-title">{category.title}</h2>
-        <div className="projects-grid">
+        {/* 넓은 화면 4열에서 한 장이 혼자 남으면(5 · 9개) 3열 또는 5열로 (2026-12-14 Hallmark 점검 F20, Design Work 4 + 1, CSS .projects-grid--avoid-orphan) */}
+        <div className={`projects-grid${category.projects.length % 4 === 1 ? ' projects-grid--avoid-orphan' : ''}`}>
           {category.projects.map((project, i) => (
             // 첫 카드 사진은 화면에 바로 보여서 먼저 받음 (11/29 Hallmark polish 28a)
             <ProjectCard key={project.id} project={project} priority={i === 0} />

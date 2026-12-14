@@ -382,6 +382,20 @@ li { margin-bottom: 0.5rem; }
   margin-top: 0;
 }
 
+/* 4열에서 마지막 줄에 한 장만 남을 때(5 · 9개, Home.jsx): 1800px 미만은 3열(3 + 2), 1800px 이상은 5열 한 줄
+   (2026-12-14 Hallmark 점검 F20: Along 공개로 Design Work가 5개가 되어 1440에서 4 + 1).
+   넓은 화면을 3열로 두면 카드가 600px까지 커져서(11/22 "넓은 모니터에서 카드가 너무 커 보임") 5열로 — 1800에서 카드 약 330px,
+   마우스 오버 설명이 잘리지 않는 320px 이상(12/01). 좁은 화면 규칙은 아래 미디어 쿼리가 그대로 덮어씀 */
+.projects-grid--avoid-orphan {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (min-width: 1800px) {
+  .projects-grid--avoid-orphan {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 1400px) {
   .projects-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -836,7 +850,7 @@ li { margin-bottom: 0.5rem; }
   font-size: 0.72rem;
   font-weight: 500;
   line-height: 1;
-  letter-spacing: 0.04em;
+  letter-spacing: 0; /* 2026-12-14 Hallmark 67: 작은 라벨은 자간 없이 (전 0.04em) */
   pointer-events: none;
 }
 
@@ -1165,7 +1179,7 @@ li { margin-bottom: 0.5rem; }
   font-size: 0.8rem;
   font-weight: 500;
   line-height: 1;
-  letter-spacing: 0.04em;
+  letter-spacing: 0; /* 2026-12-14 Hallmark 67: 자간 없이 (전 0.04em, 레퍼런스 값) */
   font-variant-numeric: tabular-nums;
   color: var(--text-color);
 }
