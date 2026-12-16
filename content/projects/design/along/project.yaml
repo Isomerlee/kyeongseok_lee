@@ -315,10 +315,14 @@ blocks:
   - section: Exhibition   # 2026-12-12 전시 사진 (PSSD 09_Images/10_전시회, 12/11 오프닝, 관람객 얼굴 없는 것만)
     text: |
       Along was shown at SIGHT, the 13th UNIST Design graduation show (December 11–17, 2026), in booth 4. The booth had the two concept boards, an iMac playing the product film on loop, a tablet with the day scenario and the making-of pages, the product model with its three ear hooks on a 1:1 outline pad, and the working prototype on a printed ear stand. Visitors did not wear the working prototype. At the opening on December 11, I demonstrated it myself.
+
+      Department news: [SIGHT: The 13th HCD+T Graduation Show](https://hcdt.unist.ac.kr/2026/12/11/sight-2026-graduation-show/)
     ko:
       section: 전시
       text: |
         Along은 UNIST 디자인학과 제13회 졸업전시 SIGHT(2026년 12월 11–17일) 4번 부스에 전시했습니다. 부스에는 콘셉트 보드 두 장, 제품 영상을 반복 재생하는 iMac, 하루 시나리오와 작업 기록을 볼 수 있는 태블릿, 실물 크기 윤곽선 패드 위의 제품 모델과 고리 세 가지, 출력한 귀 받침에 건 작동 프로토타입을 두었습니다. 작동 프로토타입은 관람객이 직접 쓰지 않게 했고, 12월 11일 오프닝에서 제가 직접 시연했습니다.
+
+        학과 홈페이지의 전시 소식: [SIGHT: 제13회 HCD+T 졸업전시](https://hcdt.unist.ac.kr/2026/12/11/sight-2026-graduation-show-kr/)
   - grid: [exhibit_visitors, exhibit_demo-ear]   # 2026-12-12 사용자 "이 사진은 쓰는 게 좋음" (관람객 얼굴 보임, 사용자 확인)
     columns: 2
     crop: false

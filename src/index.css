@@ -2250,3 +2250,14 @@ body::-webkit-scrollbar,
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
+
+/* 본문 속 바깥 링크 [글자](https://…) (2026-12-16, src/components/RichText.jsx — Along 전시 섹션의 학과 소식 글) */
+.text-link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.text-link:hover {
+  color: var(--secondary-text);
+}
