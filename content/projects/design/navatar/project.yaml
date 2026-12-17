@@ -7,21 +7,24 @@ tags: [Course Project]
 order: 3
 hero_text: Main Project Image / Prototype Demo
 # 카드에 마우스를 올리면 뜨는 설명 (11/25 사용자 요청: 문제만 말고 무엇을 했는지까지, 짧게. 오음 길이 정도)
-summary: "Many Korean twenty-somethings avoid the news because it feels exhausting and extreme. Interviews with 8 people revealed four news personas, and NAVATAR gives each one its own way to navigate articles, built as an LLM-powered web prototype and tested with 23 people in an A/B test."
+# 2026-12-17 사용자 "지금 피그마에 업데이트 된 것처럼 내 웹사이트도": 통합 포트폴리오 v2 (Figma 558:2, NAVATAR 14–18장)에 맞춤 —
+#   독자 → 유저, 도구 칸에서 Antigravity 뺌(IDE), 두 축 끝의 인용, 의견 수용 지표 · 퍼소나 진단 결과, 평가 뒤 의견 → 바꾼 것,
+#   최종 화면 final_v2 (18장 휴대폰 두 대 + 떠 있는 도구 카드, 원본 3_Website/source/design/navatar/final_v2_figma-v2.png)
+summary: "Many Korean twenty-somethings avoid the news because it feels exhausting and extreme. Interviews with 8 people revealed four news personas, and NAVATAR gives each one its own way to navigate articles, built as an LLM-powered web prototype and compared with standard news by 23 people."
 
 meta:
   Type: Course Project
-  Role: Lead UX/UI Designer & Full-stack Developer
+  Role: Research, UX/UI Design & Development
   # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명
   Team: "Personal project"
   Period: Apr 2026 - Jun 2026
-  Tools: Antigravity, Figma, Gemini, Claude Code
+  Tools: Figma, Gemini, Claude Code
 
 # 개요 · 섹션 (2026-11-23): 포트폴리오 PDF 원본(98_Source/Portfolio_PDF/포폴 원본.pdf) 3–9쪽 내용으로 다시 씀
 description: |
   Many Korean twenty-somethings avoid the news on purpose: it feels exhausting, and extreme opinions push them away. Platforms that try to fix this by showing "the other side" tend to trigger even more resistance.
 
-  NAVATAR diagnoses each reader's news persona and gives them a navigation tool that fits how they read, built as a working web prototype that uses LLMs (Gemini, Claude) to restructure articles. Interviews with 8 people led to four personas, and an A/B test with 23 people showed the tools helped, but also that anything fixed or forced still felt like pressure. The final design hands that control back to the reader.
+  NAVATAR diagnoses each user's news persona and gives them a navigation tool that fits how they read, built as a working web prototype that uses LLMs (Gemini, Claude) to restructure articles. Interviews with 8 people led to four personas, and a comparison with standard news by 23 people showed the tools helped, but also that anything fixed or forced still felt like pressure. The final design lets the user decide how much to see and in what order.
 
 blocks:
   - section: Background
@@ -31,7 +34,7 @@ blocks:
       - value: 70.8%
         label: Intentionally avoid news because of news fatigue (Korea Press Foundation, 2024)
     text: |
-      Balanced consumption is the usual answer, but forcing it does not work. Readers trapped in echo chambers see objective reporting as biased (the hostile media effect), and attempts to inject opposing views fail. Only judgment that readers reach on their own can ease confirmation bias, so the balance has to be self-directed.
+      Balanced consumption is the usual answer, but forcing it does not work. Users trapped in echo chambers see objective reporting as biased (the hostile media effect), and attempts to inject opposing views fail. Only judgment that users reach on their own can ease confirmation bias, so the balance has to be self-directed.
     quote_label: Research question
     quote: What UX interventions can encourage Korean twenty-somethings to self-direct balanced news consumption without resistance?
     note: "Sub-questions: What is the biggest psychological barrier in news consumption for people in their twenties? What UX interventions lead them to start exploring on their own?"
@@ -43,9 +46,9 @@ blocks:
         - value: 70.8%
           label: 뉴스 피로 때문에 일부러 뉴스를 피함 (한국언론진흥재단, 2024)
       text: |
-        흔히 균형 잡힌 뉴스 소비를 해법으로 들지만, 억지로 시키면 통하지 않습니다. 에코 체임버에 갇힌 독자는 객관적인 보도도 편향됐다고 받아들이기 때문에(적대적 매체 효과), 반대 의견을 밀어붙이면 실패합니다. 확증 편향은 독자가 스스로 판단할 때만 줄어들기 때문에, 균형도 스스로 찾아가는 방식이어야 합니다.
+        흔히 균형 잡힌 뉴스 소비를 해법으로 들지만, 억지로 시키면 통하지 않습니다. 에코 체임버에 갇힌 유저는 객관적인 보도도 편향됐다고 받아들이기 때문에(적대적 매체 효과), 반대 의견을 밀어붙이면 실패합니다. 확증 편향은 유저가 스스로 판단할 때만 줄어들기 때문에, 균형도 스스로 찾아가는 방식이어야 합니다.
       quote_label: 연구 질문
-      quote: 20대가 거부감 없이 스스로 균형 잡힌 뉴스 소비를 하게 하려면 어떤 UX 개입이 필요할까?
+      quote: 20대가 거부감 없이 스스로 균형 잡힌 뉴스 소비를 하게 하려면 어떤 UX적 개입이 필요할까?
       note: "세부 질문: 20대의 뉴스 소비에서 가장 큰 심리적 장벽은 무엇인가? 20대가 스스로 탐색을 시작하게 하려면 어떤 UX 개입이 필요한가?"
 
   - section: User study
@@ -53,36 +56,52 @@ blocks:
       I ran 1-on-1 in-depth interviews (40+ minutes) with 8 Koreans in their twenties, from May 7 to 21, 2026, asking what makes the news hard and what would get them to explore it on their own. I then mapped each participant on two axes: how they take in opinions (active ↔ defensive) and what drives their exploration (context-oriented ↔ practical-oriented). Four personas came out of it.
     points:
       - title: Explorer (active, context-oriented)
-        text: Enjoys following an issue outward to related topics.
+        text: Reads outward from one issue to related topics.
       - title: Observer (defensive, context-oriented)
-        text: Wants to understand what happened without getting pulled into heated debate.
+        text: Wants to know what happened rather than the debate.
       - title: Strategist (active, practical-oriented)
         text: Compares both sides to form a position.
       - title: Efficiency-seeker (defensive, practical-oriented)
         text: Only wants to know how an issue affects them.
+    text_after: |
+      **Active** (P1, P3, P6, P8): seeks out several outlets to compare, looking for neutrality and balance. “I need to hear other people's different thoughts before my own view gets firm.” (P1)
+
+      **Defensive** (P2, P4, P5, P7): knows opposing views exist but doesn't look for them, and closes the article the moment it feels manipulative. “I want to see a range of views, but I don't think I spend the energy to go find them.” (P5)
+
+      **Context-oriented** (P1, P2, P6, P7, P8): reads to know how the world works and to form a view of their own. “At the very least, I want to keep myself updated.” (P7)
+
+      **Practical-oriented** (P3, P4, P5): reads when it touches their money or daily life, and wants only the key points, fast. “I trade stocks, so I'm very sensitive to how the world is going.” (P4)
     ko:
-      section: 사용자 조사
+      section: 유저 리서치
       text: |
         2026년 5월 7일부터 21일까지 20대 8명과 1:1 심층 인터뷰(40분 이상)를 하며, 뉴스가 왜 어려운지, 어떨 때 스스로 찾아보게 되는지 물었습니다. 그 답에 따라 참여자를 두 축 위에 놓았습니다. 두 축은 의견을 받아들이는 태도(적극적 ↔ 방어적)와 탐색 동기(맥락 지향 ↔ 실용 지향)입니다. 여기서 퍼소나 4종이 나왔습니다.
       points:
         - title: 탐구자형 (적극적, 맥락 지향)
-          text: 한 이슈에서 관련 주제로 넓혀 가는 것을 즐깁니다.
+          text: 한 이슈에서 관련 주제로 넓혀 가며 읽습니다.
         - title: 관찰자형 (방어적, 맥락 지향)
-          text: 감정적인 논쟁에 끌려가지 않고 무슨 일이 있었는지 이해하고 싶어 합니다.
+          text: 논쟁보다 무슨 일이 있었는지 알고 싶어 합니다.
         - title: 전략가형 (적극적, 실용 지향)
           text: 양쪽 주장을 비교해 자기 입장을 정합니다.
         - title: 효율주의자형 (방어적, 실용 지향)
-          text: 이 이슈가 나에게 어떤 영향을 주는지만 알고 싶어 합니다.
+          text: 이 이슈가 나에게 주는 영향만 알고 싶어 합니다.
+      text_after: |
+        **적극적** (P1, P3, P6, P8): 여러 언론사를 직접 찾아 비교하고, 중립과 균형을 찾습니다. “다른 사람의 다른 생각을 들어봐야지 저도 이제 좀 생각이 확고해질 거 아니에요.” (P1)
+
+        **방어적** (P2, P4, P5, P7): 반대 의견이 있는 건 알아도 찾아보지 않고, 기만이 느껴지면 바로 닫습니다. “다양하게 보고 싶은데 막 찾아서 볼 에너지까지는 쓰지 않는 것 같아요.” (P5)
+
+        **맥락 지향** (P1, P2, P6, P7, P8): 세상이 어떻게 돌아가는지 알고, 자기 관점을 세우려고 읽습니다. “최소한의 정도로는 나 스스로를 좀 업데이트하고 싶은 생각이 있는 거죠.” (P7)
+
+        **실용 지향** (P3, P4, P5): 내 돈이나 생활에 닿을 때 읽고, 핵심만 빨리 보려 합니다. “저는 주식을 하기 때문에 세상 살아가는 거에 굉장히 예민합니다.” (P4)
   - image: process2
     caption: "Participants mapped on a 2-axis matrix (X: opinion acceptance, Y: exploration motivation)"
     ko:
       caption: "두 축 매트릭스에 놓은 참여자 (가로: 의견 수용, 세로: 탐색 동기)"
 
-  - section: Insight and strategy
+  - section: Design direction
     text: |
-      Two problems stood out. Current platforms give everyone the same format even though motivations and defenses differ, which raises the cost of finding what matters. And designs that push opposing views onto readers set off their defenses, leading to resistance and churn. One participant said that hearing many opinions at all felt "tiring and bothersome." Another said of articles from the other side, "I think I should read them, but whether I will just because they're shown to me is another matter."
+      Two problems from the interviews set the direction. Current platforms give everyone the same format even though motivations and defenses differ, so users work harder to find what they need. And designs that push opposing views to break the echo chamber set off defenses, leading to resistance and churn. “It would be nice if I could adjust the algorithm myself.” (P6) “I think I should read them, but whether I will just because they're shown to me is another matter.” (P2)
 
-      So I set two principles, **nudge motivation instead of forcing** and **minimize cognitive cost**, and turned them into a strategy: diagnose each reader's persona, then give them a tool that fits it.
+      So I set two principles, **nudge motivation instead of forcing** and **reduce the cognitive cost of reading**, and turned them into a strategy: diagnose each user's persona, then give them a tool that fits it.
     points:
       - title: Explorer → Issue Mind-map
         text: Branches out to interesting surrounding context, such as cases abroad or related concepts.
@@ -93,11 +112,11 @@ blocks:
       - title: Efficiency-seeker → Issue Briefing
         text: States in one line what directly changes for the reader, instead of a long text.
     ko:
-      section: 인사이트와 전략
+      section: 디자인 방향
       text: |
-        두 가지 문제가 보였습니다. 지금 플랫폼은 독자마다 동기와 방어 기제가 다른데도 모두에게 같은 형식을 보여 줍니다. 독자는 필요한 정보를 찾느라 더 애써야 합니다. 그리고 반대 의견을 들이미는 디자인은 방어 기제를 건드려 거부감과 이탈로 이어집니다. 한 참여자는 "여러 가지 의견을 듣는다는 것 자체가 좀 피로하고 귀찮은 것 같습니다"라고 했고, 다른 참여자는 반대 성향의 글을 두고 "봐야 한다고 생각하지만, 보여준다고 볼지는 다른 문제예요"라고 했습니다.
+        인터뷰에서 찾은 문제 두 가지로 방향을 정했습니다. 유저마다 동기와 방어 기제가 다른데, 지금 플랫폼은 모두에게 같은 형식을 보여 줍니다. 유저는 필요한 정보를 찾느라 더 애써야 합니다. 그리고 에코 체임버를 깨려고 반대 의견을 보여 주는 디자인은 방어 기제를 건드려 거부감과 이탈로 이어집니다. “알고리즘을 내가 조정할 수 있으면 좋을 것 같아” (P6) “봐야 한다고 생각하지만, 보여준다고 볼지는 다른 문제예요” (P2)
 
-        그래서 **억지로 시키지 않고 넛지로 동기를 준다**, **인지 비용을 줄인다**는 두 원칙을 세웠습니다. 이 원칙에 따라 독자의 퍼소나를 진단해 맞는 도구를 주는 전략을 짰습니다.
+        그래서 **억지로 시키지 않고, 넛지로 동기를 준다**, **읽는 데 드는 인지 비용을 줄인다**는 두 원칙을 세우고, 유저의 퍼소나를 진단해 맞는 도구를 주기로 했습니다.
       points:
         - title: 탐구자형 → 이슈 마인드맵
           text: 해외 사례나 관련 개념처럼 흥미로운 주변 맥락까지 읽을거리를 넓혀 줍니다.
@@ -110,7 +129,7 @@ blocks:
 
   - section: Validation (n=23)
     text: |
-      I built the persona diagnosis and the four tools into a working prototype and tested it with 23 Koreans in their twenties from May 27 to June 5, 2026. Each session (10+ minutes) went through the diagnosis, an A/B comparison between customized news and standard news, and a survey and short interview. The customized version scored higher on all three measures.
+      I built the persona diagnosis and the four tools into a working prototype and tested it with 23 Koreans in their twenties from May 27 to June 5, 2026. Each session (10+ minutes) went through the persona diagnosis, a comparison between customized news and standard news, and a survey and short interview. Diagnosis results: 10 Observers, 8 Efficiency-seekers, 3 Explorers and 2 Strategists. The customized news scored higher on all four measures (5-point scale, average of 23).
     stats:
       - value: "4.22"
         label: Cognitive ease (standard news 3.26)
@@ -118,47 +137,59 @@ blocks:
         label: Navigational control (standard news 3.13)
       - value: "3.91"
         label: Intention to use (standard news 3.48)
+      - value: "3.83"
+        label: Opinion acceptance (standard news 3.70)
     text_after: |
-      The interviews told a more mixed story. The summaries from the tools were very useful, and attempts to show a new perspective felt refreshing. But articles fixed on the screen were a visual burden, and having to read in a set order felt restrictive. The tools worked, but any forced exposure still took away the reader's sense of control.
+      The short interviews after the test pointed to what to change. **A tool fixed in the middle of the screen felt visually heavy** → Folded Card: the tool folds under the article and opens only when wanted. **Reading in a set order felt restrictive** → Modular Stack: the user reorders tools and article. **The tool summaries were useful and the new perspectives felt fresh** → kept: the four tools and the way they show perspectives stayed the same.
     ko:
       section: 검증 (23명)
       text: |
-        퍼소나 진단과 도구 4종을 실제로 동작하는 프로토타입으로 만들고, 2026년 5월 27일부터 6월 5일까지 20대 23명과 시험했습니다. 한 사람당 10분 이상, 진단 → 맞춤 뉴스와 일반 뉴스 A/B 비교 → 설문과 짧은 인터뷰 순서로 진행했습니다. 세 지표 모두 맞춤 뉴스가 더 높았습니다.
+        퍼소나 진단과 도구 4종을 실제로 작동하는 프로토타입으로 만들고, 2026년 5월 27일부터 6월 5일까지 20대 23명과 시험했습니다. 한 사람당 10분 이상, 퍼소나 진단 → 맞춤 뉴스와 일반 뉴스 비교 → 설문과 짧은 인터뷰 순서로 진행했습니다. 진단 결과는 관찰자형 10명, 효율주의자형 8명, 탐구자형 3명, 전략가형 2명이었습니다. 네 지표 모두 맞춤 뉴스가 더 높았습니다(5점 척도, 23명 평균).
       stats:
         - value: "4.22"
-          label: 인지적 편안함 (일반 뉴스 3.26)
+          label: 인지적 편안함, 덜 애써도 되는가 (일반 뉴스 3.26)
         - value: "3.57"
-          label: 탐색 통제감 (일반 뉴스 3.13)
+          label: 탐색 통제감, 스스로 탐색할 수 있는가 (일반 뉴스 3.13)
         - value: "3.91"
-          label: 사용 의향 (일반 뉴스 3.48)
+          label: 사용 의향, 이렇게 읽고 싶은가 (일반 뉴스 3.48)
+        - value: "3.83"
+          label: 의견 수용, 반대 의견도 읽히는가 (일반 뉴스 3.70)
       text_after: |
-        인터뷰에서는 다른 면도 보였습니다. 참여자들은 도구의 요약이 아주 유용하고, 새로운 관점을 보여 주려는 시도도 신선하다고 했습니다. 하지만 화면에 고정된 기사는 시각적으로 부담스럽고, 정해진 순서대로 읽어야 하는 점은 갑갑하다고 했습니다. 도구는 효과가 있었지만, 억지로 보여 주는 부분이 남아 있으면 독자는 여전히 통제감을 잃었습니다.
+        평가 뒤 짧은 인터뷰에서 바꿀 곳이 보였습니다. **화면 가운데 고정된 도구가 시각적으로 부담스럽다** → 접힌 카드: 도구를 기사 아래에 접어 두고, 원할 때만 펼칩니다. **정해진 순서대로 읽어야 해서 갑갑하다** → 모듈 스택: 도구와 기사의 순서를 유저가 바꿉니다. **도구의 요약이 유용하고, 새 관점이 신선하다** → 그대로: 탐색 도구 4종과 관점을 보여 주는 방식은 바꾸지 않았습니다.
   - image: process4
-    caption: "Validation: diagnosis, A/B test, survey and interview"
+    caption: "Validation: diagnosis, comparison test, survey and interview"
     ko:
-      caption: "검증: 진단, A/B 테스트, 설문과 인터뷰"
+      caption: "검증: 진단, 비교 평가, 설문과 인터뷰"
 
   - section: Final design
     text: |
-      I kept the four tools and redesigned how they appear, so that the reader decides how much to see and in what order.
+      Following the interviews, I kept the four tools and changed how they appear, so that the user decides how much to see and in what order. With the same article on abolishing the financial investment income tax, an Observer opens the timeline from its introduction in 2020 to now above the article and reads that first. A Strategist reads the whole article first, then opens the tool below it to see public opinion among people in their twenties, split 66% to 34%.
     points:
       - title: Persona Swipe
-        text: Readers are not locked into one persona. A swipe switches the lens to match what they want from the article right now.
-      - title: Folded Card
-        text: Tools stay folded to remove visual pressure, and open only when the reader wants them.
+        text: A swipe switches the persona, so users are not locked into one lens. Interviewees found showing new perspectives refreshing.
       - title: Modular Stack
-        text: Readers rearrange the order of components themselves, so the platform no longer decides what comes first.
+        text: The user decides the order, and can pull a frequently used tool above the article.
+      - title: Folded Card
+        text: Until tapped, only one line with the tool's name stays under the article.
+      - title: Issue Dashboard, unfolded
+        text: The Strategist tool gathers the opinion split among people in their twenties and the arguments for and against, with related news.
     ko:
       section: 최종 디자인
       text: |
-        도구 4종은 그대로 두고 보여 주는 방식을 바꿔, 얼마나, 어떤 순서로 볼지 독자가 정하게 했습니다.
+        평가 뒤 인터뷰 의견에 따라 탐색 도구는 그대로 두고, 뉴스를 얼마나, 어떤 순서로 볼지 유저가 정하게 바꿨습니다. 같은 금투세 폐지 기사라도 관찰자형 유저는 2020년 도입부터 지금까지의 흐름을 기사 위에 펼쳐 두고 먼저 읽습니다. 전략가형 유저는 기사를 먼저 다 읽은 뒤, 아래 도구를 펼쳐 66% 대 34%로 갈린 20대 여론을 확인합니다.
       points:
         - title: 퍼소나 스와이프
-          text: 독자는 퍼소나 하나에 묶이지 않고, 지금 기사에서 원하는 것에 맞춰 스와이프로 관점을 바꿉니다.
-        - title: 접힌 카드
-          text: 도구를 접어 두어 시각적 부담을 줄이고, 원할 때만 펼칩니다.
+          text: 스와이프 제스처로 퍼소나를 바꿔, 퍼소나 하나에 묶이지 않습니다. 평가 뒤 인터뷰에서 새 관점을 보여 주는 시도가 신선하다고 했습니다.
         - title: 모듈 스택
-          text: 독자가 구성 요소의 순서를 직접 바꿔, 무엇을 먼저 볼지 스스로 정합니다.
+          text: 순서는 유저가 정합니다. 자주 쓰는 도구를 끌어 올려 기사보다 먼저 둘 수 있습니다.
+        - title: 접힌 카드
+          text: 누르기 전에는 도구 이름 한 줄만 기사 아래에 남깁니다.
+        - title: 펼치면 쟁점 분석 대시보드
+          text: 20대 여론 비율과 찬반 의견을 관련 뉴스와 함께 모은 전략가형 도구입니다.
+  - image: final_v2      # 2026-12-17 덱 v2 18장 (관찰자형 · 전략가형 휴대폰 두 대 + 떠 있는 도구 카드)
+    caption: "Final design: an Observer (left) and a Strategist (right) reading the same article"
+    ko:
+      caption: "최종 디자인: 같은 기사를 읽는 관찰자형(왼쪽)과 전략가형(오른쪽) 유저"
   - image: final1
     caption: "Persona Swipe, with the Explorer and Observer tools"
     ko:
@@ -169,17 +200,17 @@ blocks:
       caption: "모듈 스택과 접힌 카드 / 효율주의자형과 전략가형 도구"
 
 ko:
-  summary: "한국 20대 상당수는 지치기도 하고 극단적인 의견이 싫어서 뉴스를 일부러 피합니다. 8명을 인터뷰해 뉴스 소비 퍼소나 4종을 찾았습니다. 퍼소나마다 맞는 기사 탐색 도구를 주는 웹 프로토타입을 LLM으로 만들고, 23명과 A/B 테스트로 효과를 확인했습니다."
+  summary: "한국 20대 상당수는 지치기도 하고 극단적인 의견이 싫어서 뉴스를 일부러 피합니다. 8명을 인터뷰해 뉴스 소비 퍼소나 4종을 찾았습니다. 퍼소나마다 맞는 기사 탐색 도구를 주는 웹 프로토타입을 LLM으로 만들고, 23명과 일반 뉴스를 비교 평가했습니다."
   tags: [수업 프로젝트]
   title: NAVATAR
-  subtitle: 20대 뉴스 소비 퍼소나에 맞춘 탐색 도구
+  subtitle: 20대를 위한 뉴스 소비 퍼소나와 맞춤 탐색 도구
   meta:
     유형: 수업 프로젝트
-    역할: UX/UI 디자인, 풀스택 개발
+    역할: 리서치, UX/UI 디자인, 개발
     팀: "개인 프로젝트"
     기간: 2026.04 - 2026.06
-    도구: Antigravity, Figma, Gemini, Claude Code
+    도구: Figma, Gemini, Claude Code
   description: |
     한국 20대 상당수는 뉴스를 일부러 피합니다. 뉴스가 피곤하고, 극단적인 의견에 거부감이 들기 때문입니다. 이 문제를 풀겠다며 "반대쪽 의견"을 보여 주는 플랫폼은 오히려 거부감을 키웁니다.
 
-    NAVATAR는 독자의 뉴스 소비 퍼소나를 진단하고, 읽는 방식에 맞는 탐색 도구를 주는 서비스입니다. LLM(Gemini, Claude)으로 기사를 다시 구성하는 웹 프로토타입으로 만들었습니다. 8명 인터뷰에서 퍼소나 4종을 찾았고, 23명 A/B 테스트에서는 도구가 도움이 되지만 고정되거나 강요되는 부분은 여전히 부담이 된다는 점을 확인했습니다. 그래서 최종 디자인에서는 무엇을, 어떤 순서로 볼지 독자가 정합니다.
+    NAVATAR는 유저의 뉴스 소비 퍼소나를 진단하고, 읽는 방식에 맞는 탐색 도구를 주는 뉴스 앱입니다. LLM(Gemini, Claude)으로 기사를 다시 구성하는 웹 프로토타입으로 만들었습니다. 8명 인터뷰에서 퍼소나 4종을 찾았고, 23명이 맞춤 뉴스와 일반 뉴스를 비교한 평가에서는 도구가 도움이 되지만 고정되거나 강요되는 부분은 여전히 부담이 된다는 점을 확인했습니다. 그래서 최종 디자인에서는 **뉴스를 얼마나, 어떤 순서로 볼지 유저가 정합니다**.

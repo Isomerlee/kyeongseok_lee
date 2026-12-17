@@ -14,7 +14,9 @@ sections:
   # 11/22: 대학원용 Research Topics 를 빼고 짧은 소개로 바꿈 (학력은 아래 Education 에 있으니 소개엔 안 씀)
   # 2026-12-09 사용자 "웹사이트 소개도 바꿔줘": 당근 포트폴리오 1장 소개와 같게 (흐름 설계를 앞에, 바이브 코딩 → 구현, 지역 행사 줄 뺌)
   - title: About
-    text: I design user flows and test them in the field. I have worked from user research and service planning to building prototypes and running usability tests.
+    # 2026-12-17 사용자 "지금 피그마에 업데이트 된 것처럼 내 웹사이트도": 통합 포트폴리오 v2 1장 굵은 줄 + 소개 마지막 문장
+    #   (첫 페이지는 문장마다 한 줄이라 1장 소개 세 문장 전부는 넣지 않음)
+    text: I design AI systems that people lead. I design flows that show the grounds first and let users choose for themselves, and test them with prototypes and usability tests.
 
   - title: Education
     items:
@@ -94,7 +96,7 @@ ko:
   phone: 010-7259-3050
   sections:
     - title: 소개
-      text: 사용자 흐름을 설계하고, 현장에서 검증합니다. 사용자 리서치부터 서비스 기획, 프로토타입 구현과 사용성 테스트까지 해 왔습니다.
+      text: 사람이 주도하는 AI 시스템을 설계합니다. 근거를 먼저 보여 주고 유저가 직접 고르게 하는 흐름을 설계하고, 프로토타입과 사용성 테스트로 확인해 왔습니다.
 
     - title: 학력
       items:

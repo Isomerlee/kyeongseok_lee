@@ -7,14 +7,17 @@ tags: [Course Project, LG Electronics Collaboration]
 order: 4
 hero_text: Main Project Image
 # 카드에 마우스를 올리면 뜨는 설명 (11/25 사용자 요청: 문제만 말고 무엇을 했는지까지, 짧게. 오음 길이 정도)
-summary: "First-time users of LG's Lightwave Oven hesitated at the dial and barely used automatic cooking. Our team turned the whole oven glass into a transparent display, paired with a single dial and AI cooking support, so the cooking process could be read. 36 survey respondents preferred it on all 11 premium-experience attributes."
+# 2026-12-17 사용자 "지금 피그마에 업데이트 된 것처럼 내 웹사이트도": 통합 포트폴리오 v2 (Figma 558:2, 광파오븐 19–23장)에 맞춤 —
+#   사용자 → 유저, 우리 디자인 → 개선안, 비교 디자인 → 기존안, 역할 = 팀 리드, 리서치 일곱 단계, 되풀이한 조작 9 · 7 · 4번,
+#   ThinQ AI 네 단계, 평가 = 29 / 35 + 차이가 가장 컸던 물음 둘
+summary: "First-time users of LG's Lightwave Oven hesitated at the dial and barely used automatic cooking. Our team turned the whole oven glass into a transparent display, with ThinQ AI helping at each cooking step, so the cooking process could be read. In a survey, 29 of 35 respondents chose the redesign on more questions than the existing design."
 
 meta:
-  Type: LG Electronics X UNIST (Team Project)
-  Role: UX/UI Designer
+  Type: LG Electronics industry-academia course (team project)
+  Role: Team lead; affinity analysis, user flow and display UI
   # 팀: 한 줄로 (2026-11-29 사용자 "이름은 1행으로"), 이름은 본명
   Team: "Kyeongseok Lee, Jaewoo Lee, Younggeun Ko, Youngwoong Jang, Seonuk Kim"
-  Period: 26.03.04 - 26.06.26
+  Period: Mar 2026 - Jun 2026
   Tools: Figma, SolidWorks, KeyShot, Premiere Pro
 
 # 개요 · 섹션 (2026-11-23): 포트폴리오 PDF 원본 10–12쪽 + 기말 논문(3_Website/source/design/lg-oven/pdf/Finalterm_Paper_Team_Alpha_revised.pdf)으로 다시 씀.
@@ -23,20 +26,50 @@ meta:
 description: |
   The LG Objet Collection Lightwave Oven combines microwave, convection, air-fryer, steam, and sous-vide modes in one premium cabinet. Yet in our field research, first-time users hesitated at the dial, re-read the manual, checked the tray more than once, and barely touched automatic cooking or ThinQ. The product didn't lack features. It lacked a way to read the cooking process.
 
-  In a five-person team for LG Electronics × UNIST, we redesigned the oven around process legibility. A transparent Panorama Display across the oven glass shows the mode, progress, and next step over the food, while a single dial, a handle indicator, and AI cooking modules keep what the oven senses and suggests visible and adjustable. In a survey of 36 people, the direction was preferred on all 11 premium-experience attributes.
+  In a five-person team in an LG Electronics industry-academia course, we redesigned the oven so the cooking process can be trusted. As team lead, I led the project and took on affinity analysis, user flows and the display UI. A Panorama Display across the whole oven glass shows settings, progress and the next step over the food, and ThinQ AI shows what the oven senses and suggests at each cooking step and lets the user change it midway. In a survey of 36 people comparing it with the existing small display, the redesign led on all 11 premium-experience questions.
 
 blocks:
   - section: Research
     quote_label: Research question
-    quote: How might we restore process legibility to deliver a confident premium cooking experience?
+    quote: How might we make the cooking process visible at a glance, so users cook with confidence in a premium experience?
     text: |
-      We ran 6 in-depth interviews and watched 3 first-time users cook with the oven while thinking aloud, then used mind mapping and rapid prototyping to draw out ideas the interviews missed. We turned more than 400 sentence-level notes into a hybrid affinity diagram of 31 clusters, compared the official operation flow with what users actually did, and built a means-end chain from attributes to values.
+      We looked for the moments when users hesitate while cooking with the existing oven, in seven steps.
+    points:
+      - title: Review analysis (2,300+ reviews)
+        text: "Collected reviews from Coupang, Naver, Danawa, YouTube and communities and pulled the top five negative keywords: cleaning, manual air-fry settings, uneven heating, repeated completion beeps and dial control."
+      - title: Internal usability check (team of 5)
+        text: The team cooked with the existing oven and recorded the confusing steps, which set the research question.
+      - title: In-depth interviews and co-design (6 users, 3 long-time and 3 first-time)
+        text: Asked about cooking habits, automatic cooking and ThinQ, and had participants draw the screens they wanted with mind maps and paper prototypes.
+      - title: Think Aloud (3 first-time users)
+        text: Gave them oven chicken, frozen dumplings on automatic cooking, and steamed pork, and recorded the moments they hesitated or went back.
+      - title: Affinity analysis
+        text: Split interview and observation records into sentences and organized them into an affinity diagram and user flows.
+      - title: Solution workshop (team of 5)
+        text: Turned the problems into design requirements and narrowed them to two features, the Panorama Display and ThinQ AI.
+      - title: Final design and comparison survey (36 respondents)
+        text: Compared the final design, with the whole glass as a display, against the existing design that keeps the small display, in an online survey.
     ko:
       section: 리서치
       quote_label: 연구 질문
-      quote: 어떻게 하면 조리 과정이 한눈에 보이게 해서, 사용자가 자신 있게 요리하는 프리미엄 경험을 만들 수 있을까?
+      quote: 어떻게 하면 조리 과정이 한눈에 보이게 해서, 유저가 자신 있게 요리하는 프리미엄 경험을 만들 수 있을까?
       text: |
-        심층 인터뷰 6회를 하고, 처음 쓰는 사용자 3명이 오븐으로 요리하는 과정을 Think Aloud로 관찰했습니다. 인터뷰로는 나오지 않은 아이디어는 마인드맵과 빠른 프로토타이핑으로 끌어냈습니다. 문장 단위 메모 400개 이상은 하이브리드 어피니티 다이어그램으로 정리해 31개 묶음으로 나눴습니다. 이어서 공식 조작 흐름과 실제 사용 흐름을 비교하고, 속성에서 가치로 이어지는 수단-목적 사슬을 만들었습니다.
+        기존 광파오븐으로 유저가 직접 요리하는 중 망설이는 순간을 일곱 단계로 찾았습니다.
+      points:
+        - title: 리뷰 데이터 분석 (리뷰 2,300개 이상)
+          text: 쿠팡, 네이버, 다나와, 유튜브, 커뮤니티 리뷰를 모아 부정 키워드 상위 5개(청소, 에어프라이 수동 설정, 고르지 않은 가열, 반복되는 완료음, 다이얼 조작)를 뽑았습니다.
+        - title: 내부 사용성 점검 (팀 5명)
+          text: 팀원들이 기존 오븐으로 직접 요리하며 헷갈리는 단계를 기록했고, 여기서 연구 질문을 세웠습니다.
+        - title: 심층 인터뷰와 코디자인 (6명, 오래 쓴 유저 3명, 처음 쓰는 유저 3명)
+          text: 요리 습관과 자동 조리, ThinQ 사용을 묻고, 마인드맵과 종이 프로토타입으로 바라는 화면을 직접 그리게 했습니다.
+        - title: Think Aloud (처음 쓰는 유저 3명)
+          text: 오븐 치킨, 냉동 만두 자동 조리, 수육 찜을 맡기고 망설이거나 되돌아간 순간을 기록했습니다.
+        - title: 어피니티 분석
+          text: 인터뷰와 관찰 기록을 문장 단위로 나눠 어피니티 다이어그램과 유저 플로우로 정리했습니다.
+        - title: 솔루션 워크숍 (팀 5명)
+          text: 찾은 문제를 디자인 요구 사항으로 바꾸고, 파노라마 디스플레이와 ThinQ AI 두 기능으로 좁혔습니다.
+        - title: 최종 디자인과 비교 설문 (36명)
+          text: 유리 전체를 디스플레이로 바꾼 최종 디자인을 작은 디스플레이를 그대로 둔 기존안과 온라인 설문으로 비교했습니다.
 
   # 2026-11-30 사용자: 발표 때 쓴 Figma 페이지(UXDRM-Q1 중간 발표 881:256, UXDRM-Q2 최종 발표 1178:2)의 사진 · 자료를 웹사이트에 반영
   #   원본 · 슬라이드 내보내기는 3_Website/source/design/lg-oven/figma/ (session_raw01–03 = 유저 스터디 사진, slide_q1_30 · 37 · 43 = 어피니티 · 플로 차트 · 수단-목적 사슬, workshop_raw2 · 3 = 워크숍 보드)
@@ -60,13 +93,13 @@ blocks:
   - grid: [lg_flowchart, lg_meansend]
     columns: 2
     crop: false
-    caption: "Left: the flow LG intended (black) against what users actually did (blue), with repeated searches over installation and cooking started on a wrong setup. Right: means-end chain from attributes to consequences to values"
+    caption: "Left: the flow LG intended in the manual (black) against what users actually did (blue). In one steam task, a single user set the temperature 9 times, pressed start 7 times and opened the door 4 times to check. Right: means-end chain from attributes to consequences to values"
     ko:
-      caption: "왼쪽: LG가 의도한 흐름(검정)과 사용자가 실제로 한 흐름(파랑). 설치 방법을 헷갈려 정보를 반복해 찾고, 잘못된 설정을 모른 채 조리를 시작했습니다. 오른쪽: 속성에서 결과, 가치로 이어지는 수단-목적 사슬"
+      caption: "왼쪽: LG가 설명서에서 의도한 흐름(검정)과 유저가 실제로 한 흐름(파랑). 한 유저는 스팀 요리 과제 하나에서 온도 설정 9번, 시작 버튼 7번, 상태를 보려고 문 열기 4번을 되풀이했습니다. 오른쪽: 속성에서 결과, 가치로 이어지는 수단-목적 사슬"
 
   - section: Findings
     text: |
-      The gap was in three legibility problems, not in missing features.
+      Users did not use the oven in the order LG intended. The analysis found three problems.
     points:
       - title: 1. Minimal controls, layered hierarchy
         text: Mode, function, weight, time, and temperature all sit on one dial and a small display. Users paused to ask whether a press had registered and often restarted after a wrong turn. All three first-time users left the intended sequence at least once.
@@ -77,14 +110,14 @@ blocks:
     ko:
       section: 발견
       text: |
-        사용자가 조리 과정을 알기 어려운 지점은 세 곳이었습니다.
+        유저는 LG가 의도한 순서대로 오븐을 쓰지 않았습니다. 분석에서 찾은 문제는 세 가지입니다.
       points:
         - title: 1. 단순한 조작부, 겹겹이 쌓인 단계
-          text: 모드, 기능, 무게, 시간, 온도가 다이얼 하나와 작은 화면에 몰려 있습니다. 사용자는 제대로 눌렸는지 다시 확인했고, 설정이 잘못되면 처음부터 다시 시작했습니다. 처음 쓰는 3명 모두 정해진 순서에서 한 번 이상 벗어났습니다.
+          text: 모드, 기능, 무게, 시간, 온도가 다이얼 하나와 작은 화면에 몰려 있습니다. 유저는 제대로 눌렸는지 다시 확인했고, 설정이 잘못되면 처음부터 다시 시작했습니다. 처음 쓰는 3명 모두 정해진 순서에서 한 번 이상 벗어났습니다.
         - title: 2. 손으로 준비하는 단계에서 믿음이 흔들림
           text: 트레이 선택은 짐작에 가까웠고, 스팀 과제에서는 물통, 트레이, 화면 조작의 순서가 뒤섞였습니다. 손으로 하는 단계와 화면 단계가 서로 이어지지 않았기 때문입니다.
         - title: 3. 프리미엄 기능이 습관이 되지 않음
-          text: 자동 조리, 레시피 스캔, ThinQ가 가장 적게 쓰였습니다. 자동 프로그램이 무엇을 할지, 도중에 얼마나 손댈 수 있는지 보이지 않아 사용자는 직접 조작하는 쪽을 더 안전하게 여겼습니다.
+          text: 자동 조리, 레시피 스캔, ThinQ가 가장 적게 쓰였습니다. 자동 프로그램이 무엇을 할지, 도중에 얼마나 손댈 수 있는지 보이지 않아 유저는 직접 조작하는 쪽을 더 안전하게 여겼습니다.
 
   # 솔루션 워크숍 (2026-11-30 사용자: 디자인을 뽑아낸 단계라 '발견' 끝, 디자인 섹션 위로 옮김) (2026-05-09, 최종 발표 14쪽: 개인 · 팀 보드 → 키워드 6개 → 디자인 기능 2가지). 개인 보드와 팀 보드를 한 장으로 붙임 (가운데 투명 틈)
   - image: lg_workshop
@@ -94,10 +127,10 @@ blocks:
 
   - section: Design
     text: |
-      We answered in the same order: first enlarge the surface the oven communicates through, then make AI guidance visible on it.
+      We turned each problem into a design requirement and answered with two features, the Panorama Display and ThinQ AI. The first two requirements, showing the whole cooking process in order on one screen and putting guidance where the hands move (tray, steam, open door), became the Panorama Display.
     points:
-      - title: Panorama Display
-        text: A transparent display across the oven glass shows settings, progress, and guidance over the food, all at once.
+      - title: Overlay display
+        text: The whole oven glass becomes a transparent display that shows settings, progress and the next step over the food, at a glance.
       - title: Dial and digital buttons
         text: One physical dial and buttons that change with the situation keep control direct and precise.
       - title: Handle Indicator
@@ -105,10 +138,10 @@ blocks:
     ko:
       section: 디자인
       text: |
-        발견한 문제를 순서대로 풀었습니다. 먼저 오븐이 정보를 보여 주는 화면을 넓히고, 그 위에 AI 안내를 띄웠습니다.
+        문제마다 디자인 요구 사항을 세우고, 파노라마 디스플레이와 ThinQ AI 두 기능으로 풀었습니다. 앞의 두 요구 사항, 조리 과정 전체를 한 화면에서 순서대로 보여 주고 안내를 손이 움직이는 자리(트레이, 스팀, 열린 문)에 두는 일은 파노라마 디스플레이가 맡습니다.
       points:
-        - title: 파노라마 디스플레이
-          text: 오븐 유리 전체를 투명 디스플레이로 만들어 설정과 진행 상황, 안내를 음식 위에 한눈에 보여 줍니다.
+        - title: 오버레이 디스플레이
+          text: 오븐 유리 전체를 투명 디스플레이로 만들어 설정, 진행 상황, 다음 단계를 음식 위에 한눈에 보여 줍니다.
         - title: 다이얼과 디지털 버튼
           text: 물리 다이얼 하나와 상황에 따라 바뀌는 버튼으로, 쉽고 세밀하게 조작합니다.
         - title: 핸들 인디케이터
@@ -126,27 +159,31 @@ blocks:
     ko:
       caption: 핸들 인디케이터
 
-  - section: AI cooking support
+  - section: ThinQ AI
     text: |
-      The AI features share the same display, so what the oven senses, what it suggests, and how you can change it stay in view instead of disappearing into automation.
+      The third requirement, making automatic cooking show what it does and letting users change it midway, became ThinQ AI. It helps at each of the four steps of the user flow, on the same display.
     points:
-      - title: Chef Agent AI
-        text: A personal chef that suggests a recipe for the moment and turns it into oven settings.
-      - title: ThinQ AI
-        text: A camera inside reads the food's state, gives advice when the cook is unsure, and runs a cleaning cycle after cooking, all shown on the glass.
-      - title: AI voice
-        text: Voice control that doesn't interrupt the flow of cooking.
+      - title: 01 Preparing
+        text: While the user preps the ingredients, the Chef Agent suggests a recipe and turns it into oven settings.
+      - title: 02 Setting
+        text: Time, weight and temperature are filled in for the recipe, and the user checks and adjusts them with a single dial.
+      - title: 03 Checking
+        text: A camera inside the oven reads how well the food is done and says when to take it out. Progress shows on the glass, and the oven also takes voice commands.
+      - title: 04 Cleaning up
+        text: When cooking ends, the automatic cleaning cycle that removes grease starts right away.
     ko:
-      section: AI 요리 지원
+      section: ThinQ AI
       text: |
-        AI 기능도 같은 디스플레이에 나타나므로, 오븐이 무엇을 감지해 무엇을 제안하는지, 사용자가 어떻게 바꿀 수 있는지가 그대로 보입니다.
+        세 번째 요구 사항, 자동 조리가 무엇을 하는지 보이고 도중에 고칠 수 있게 하는 일은 ThinQ AI가 맡습니다. 같은 디스플레이 위에서 유저 플로우 네 단계마다 AI가 돕습니다.
       points:
-        - title: 셰프 에이전트 AI
-          text: 지금 상황에 맞는 레시피를 제안하고 오븐 설정으로 바꿔 주는 전속 셰프입니다.
-        - title: ThinQ AI
-          text: 내부 카메라로 음식 상태를 읽고, 판단하기 어려울 때 조언하며, 요리가 끝나면 청소까지 진행합니다. 이 과정은 모두 유리 디스플레이에 나타납니다.
-        - title: AI 음성 인식
-          text: 요리의 흐름을 끊지 않는 음성 조작입니다.
+        - title: 01 요리 준비
+          text: 유저가 재료를 손질하는 동안, 셰프 에이전트가 레시피를 제안하고 오븐 설정으로 바꿔 둡니다.
+        - title: 02 요리 설정
+          text: 레시피에 맞춘 시간, 무게, 온도를 미리 채워 두고, 유저는 다이얼 하나로 설정을 확인하고 고칩니다.
+        - title: 03 요리 확인
+          text: 오븐 안 카메라로 익은 정도를 읽고 꺼낼 때를 알려 줍니다. 진행은 유리 위에서 보고, 말로도 조작합니다.
+        - title: 04 요리 정리
+          text: 요리가 끝나면 기름때를 빼는 자동 청소를 바로 시작합니다.
   - image: final7
     caption: Chef Agent AI
     ko:
@@ -166,29 +203,29 @@ blocks:
 
   - section: Evaluation (n=36)
     text: |
-      We compared our direction with a compact-display design in an online survey of 36 people.
+      In an online survey, 36 people picked the better of the two designs, the redesign and the existing design that keeps the small display, for each of 11 questions (35 answered every question). The redesign led on all 11 questions.
     stats:
-      - value: 11 / 11
-        label: Premium-experience attributes where our design was preferred
-      - value: 6.7 vs 2.1
-        label: Average number of attributes each design was chosen for
       - value: 29 / 35
-        label: Respondents who chose ours on more attributes (of 35 complete responses; sign test, p < .001)
+        label: Respondents who chose the redesign on more questions (existing design 5, tie 1; sign test, p < .001)
+      - value: 80% vs 11%
+        label: "“The cooking state is easy to see”: redesign vs existing"
+      - value: 69% vs 14%
+        label: "“It feels premium”: redesign vs existing"
     text_after: |
-      The compact design still did better on first-time ease and expected everyday use, and purchase intent did not differ significantly. The next step is to keep the richer display calm enough for daily cooking, and to test a working prototype in real kitchens.
+      The existing design still did better on first-time ease and expected everyday use, and purchase intent did not differ significantly. The next step is to keep the richer display calm enough for daily cooking, and to test a working prototype in real kitchens.
     ko:
       section: 평가 (36명)
       text: |
-        온라인 설문으로 36명에게 우리 디자인과 작은 디스플레이를 둔 디자인을 비교하게 했습니다.
+        11가지 물음마다 개선안과, 작은 디스플레이를 그대로 둔 기존안 중 더 나은 쪽을 고르는 온라인 설문을 36명에게 했습니다(모든 물음에 답한 사람은 35명). 물음별로도 11가지 모두 개선안이 앞섰습니다.
       stats:
-        - value: 11 / 11
-          label: 우리 디자인을 더 많이 고른 프리미엄 경험 속성
-        - value: 6.7 vs 2.1
-          label: 각 디자인을 고른 속성 수 평균
         - value: 29 / 35
-          label: 우리 디자인을 더 많은 속성에서 고른 응답자 (속성 응답이 온전한 35명 기준, 부호 검정, p < .001)
+          label: 11가지 물음 중 개선안을 더 많이 고른 응답자 (기존안 5명, 같음 1명, 부호 검정, p < .001)
+        - value: 80% 대 11%
+          label: "“조리 상태가 잘 보인다”, 개선안 대 기존안"
+        - value: 69% 대 14%
+          label: "“프리미엄하게 느껴진다”, 개선안 대 기존안"
       text_after: |
-        다만 처음 쓰기 쉬운지와 매일 쓸 것 같은지는 작은 디스플레이 쪽이 앞섰고, 구매 의향은 유의미한 차이가 없었습니다. 다음 과제는 넓어진 화면을 매일 봐도 부담스럽지 않게 다듬고, 실제로 동작하는 시제품을 만들어 부엌에서 시험하는 일입니다.
+        다만 처음 쓰기 쉬운지와 매일 쓸 것 같은지는 기존안이 앞섰고, 구매 의향은 유의미한 차이가 없었습니다. 다음 과제는 넓어진 화면을 매일 봐도 부담스럽지 않게 다듬고, 실제로 동작하는 시제품을 만들어 부엌에서 시험하는 일입니다.
   - media:
       - video: sZC6roWM2tI
         label: Video
@@ -199,17 +236,17 @@ blocks:
     divider: true
 
 ko:
-  summary: "광파오븐을 처음 쓰는 사람들은 다이얼 앞에서 망설이고 자동 조리는 거의 쓰지 않았습니다. 조리 과정이 한눈에 보이도록 오븐 유리 전체를 투명 디스플레이로 바꾸고, 조작은 다이얼 하나와 AI 요리 기능으로 정리했습니다. 36명 설문에서는 프리미엄 경험 속성 11개 모두에서 우리 디자인을 더 많이 골랐습니다."
+  summary: "광파오븐을 처음 쓰는 유저는 다이얼 앞에서 망설이고 자동 조리는 거의 쓰지 않았습니다. 조리 과정이 한눈에 보이도록 오븐 유리 전체를 파노라마 디스플레이로 바꾸고, ThinQ AI가 조리 단계마다 돕게 설계했습니다. 설문에서는 35명 중 29명이 더 많은 물음에서 개선안을 골랐습니다."
   tags: [수업 프로젝트, LG전자 산학]
   title: 광파오븐 리디자인
-  subtitle: LG 오브제컬렉션 광파오븐
+  subtitle: LG 오브제컬렉션 광파오븐의 디스플레이 UI와 조리 흐름
   meta:
-    유형: LG전자 × UNIST 산학 (팀 프로젝트)
-    역할: UX/UI 디자인
+    유형: LG전자 산학 협력 연계 수업 (팀 프로젝트)
+    역할: 팀 리드, 어피니티 분석, 유저 플로우, 디스플레이 UI
     팀: "이경석, 이재우, 고영건, 장영웅, 김선욱"
-    기간: 2026.03.04 - 2026.06.26
+    기간: 2026.03 - 2026.06
     도구: Figma, SolidWorks, KeyShot, Premiere Pro
   description: |
-    LG 오브제컬렉션 광파오븐은 전자레인지, 오븐, 에어프라이어, 스팀, 수비드를 한 대에 담은 프리미엄 제품입니다. 그런데 현장 조사에서 처음 쓰는 사용자들은 다이얼 앞에서 망설이고, 설명서를 다시 읽고, 트레이를 여러 번 확인했습니다. 자동 조리와 ThinQ는 거의 쓰지 않았습니다. 기능은 충분했지만, 조리가 어떻게 되어 가는지 알 방법이 없었습니다.
+    LG 오브제컬렉션 광파오븐은 전자레인지, 오븐, 에어프라이어, 스팀, 수비드를 한 대에 담은 프리미엄 제품입니다. 그런데 현장 조사에서 처음 쓰는 유저는 다이얼 앞에서 망설이고, 설명서를 다시 읽고, 트레이를 여러 번 확인했습니다. 자동 조리와 ThinQ는 거의 쓰지 않았습니다. 기능은 충분했지만, 조리가 어떻게 되어 가는지 알 방법이 없었습니다.
 
-    LG전자 × UNIST 산학 프로젝트에서 5명이 한 팀이 되어, 조리 과정이 눈에 보이는 오븐으로 다시 디자인했습니다. 오븐 유리 전체를 덮는 투명 파노라마 디스플레이는 음식 위에 모드, 진행 상황, 다음 단계를 띄웁니다. 다이얼 하나와 핸들 인디케이터, AI 요리 기능으로는 오븐이 무엇을 감지하고 제안하는지 보고 바로 바꿀 수 있습니다. 36명 설문에서는 프리미엄 경험 속성 11개 모두에서 우리 디자인을 더 많이 골랐습니다.
+    LG전자 산학 협력 연계 수업에서 5명이 한 팀이 되어, 조리 과정을 믿을 수 있는 오븐으로 다시 디자인했습니다. 저는 팀 리드로 전반을 이끌고, 어피니티 분석과 유저 플로우, 디스플레이 UI를 맡았습니다. 오븐 유리 전체를 덮는 파노라마 디스플레이는 음식 위에 설정, 진행 상황, 다음 단계를 띄우고, ThinQ AI는 조리 단계마다 무엇을 감지하고 제안하는지 보여 주며 도중에 바꿀 수 있게 합니다. 작은 디스플레이를 그대로 둔 기존안과 비교한 36명 설문에서 11가지 물음 모두 개선안이 앞섰습니다.
