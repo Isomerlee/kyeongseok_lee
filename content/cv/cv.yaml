@@ -5,7 +5,7 @@ phone: +82 10-7259-3050
 instagram: https://www.instagram.com/isomerlee/
 linkedin: https://www.linkedin.com/in/kyeongseok-lee-84745b369/
 # CV PDF 다운로드 버튼 (public/ 안 파일). 한국어 2쪽 CV, Figma Portfolio-2027 `cv` 페이지에서 내보냄 (2026-11-23)
-#   원본: 98_Source/Personal/KyeongseokLee_CV.pdf — CV를 고치면 두 곳 모두 바꾼다 (2026-12-08 cv_1208.pdf 로 바꿈)
+#   원본: 98_Source/Personal/KyeongseokLee_CV.pdf — CV를 고치면 두 곳 모두 바꾼다 (2026-12-24 cv_1218.pdf = 서울대에 낸 판으로 바꿈)
 cv_pdf: KyeongseokLee_CV.pdf
 # portfolio_pdf: 포트폴리오 PDF 다운로드 버튼 (public/ 안 파일 이름). 2026-11-23 사용자 요청으로 뺌 —
 #   옛 PDF(2026-07, 대학원용)라서. 원본은 98_Source/Portfolio_PDF/. 다시 넣으려면 public/에 파일을 두고 이 줄을 살린다
@@ -22,7 +22,7 @@ sections:
     items:
       - title: UNIST (Ulsan National Institute of Science and Technology), Ulsan, Korea
         date: Mar 2021 – Feb 2027 (Expected)
-        role: B.S. in Design
+        role: B.S. in Human-Centered Design and Technology
 
   - title: Work Experience
     items:
@@ -30,7 +30,7 @@ sections:
         date: Sep 2026 – Present
         role: Partner PM
       - title: Expressive Computing Lab, UNIST, Korea
-        date: Jul 2025 – Present   # 11/23: 2022.12–2023.04는 사용자 요청으로 뺌 (연구과제 참여 확인서 기준)
+        date: Jul 2025 – Dec 2026   # 11/23: 2022.12–2023.04는 사용자 요청으로 뺌 (연구과제 참여 확인서 기준)
         role: Undergraduate Intern
       # 11/22: 연구과제 참여 확인서 기준으로 직함 · 기간 고침 (전엔 Part-time Designer, ~Nov 2022)
       - title: OND Lab, UNIST, Korea
@@ -60,7 +60,7 @@ sections:
 
   - title: Leadership
     items:
-      - title: UNIST Design Department Student President
+      - title: UNIST Human-Centered Design and Technology Student President
         date: Jan 2026 – Present
       - title: UNIST Student Council Design-Information Team
         date: '2022'
@@ -102,7 +102,7 @@ ko:
       items:
         - title: UNIST (울산과학기술원), 울산
           date: 2021.03 – 2027.02 (졸업 예정)
-          role: 디자인학과 학사
+          role: 인간중심디자인공학과 학사
 
     - title: 경력
       items:
@@ -110,7 +110,7 @@ ko:
           date: 2026.09 – 현재
           role: 파트너 PM
         - title: Expressive Computing Lab, UNIST
-          date: 2025.07 – 현재
+          date: 2025.07 – 2026.12
           role: 학부 연구 인턴
         - title: OND Lab, UNIST
           date: 2022.03 – 2022.12
@@ -136,7 +136,7 @@ ko:
 
     - title: 리더십
       items:
-        - title: UNIST 디자인학과 학생회장
+        - title: UNIST 인간중심디자인공학과 학생회장
           date: 2026.01 – 현재
         - title: UNIST 총학생회 디자인정보팀
           date: '2022'
