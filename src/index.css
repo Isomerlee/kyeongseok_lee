@@ -382,17 +382,11 @@ li { margin-bottom: 0.5rem; }
   margin-top: 0;
 }
 
-/* 4열에서 마지막 줄에 한 장만 남을 때(5 · 9개, Home.jsx): 1800px 미만은 3열(3 + 2), 1800px 이상은 5열 한 줄
-   (2026-12-14 Hallmark 점검 F20: Along 공개로 Design Work가 5개가 되어 1440에서 4 + 1).
-   넓은 화면을 3열로 두면 카드가 600px까지 커져서(11/22 "넓은 모니터에서 카드가 너무 커 보임") 5열로 — 1800에서 카드 약 330px,
-   마우스 오버 설명이 잘리지 않는 320px 이상(12/01). 좁은 화면 규칙은 아래 미디어 쿼리가 그대로 덮어씀 */
-.projects-grid--avoid-orphan {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-@media (min-width: 1800px) {
+/* 4열에서 마지막 줄에 한 장만 남을 때(5 · 9개, Home.jsx): 1800px 미만은 3열(3 + 2, 2026-12-14 Hallmark 점검 F20).
+   1800px 이상은 4열 그대로 — 3열이면 카드가 600px까지 커지고, 5열 한 줄(12/14)은 2026-12-26 사용자 "최대 4열"로 되돌림 */
+@media (max-width: 1799.98px) {
   .projects-grid--avoid-orphan {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -405,6 +399,13 @@ li { margin-bottom: 0.5rem; }
 @media (max-width: 1065px) {
   .projects-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 2열에서 개수가 홀수면 마지막 한 장이 혼자 남으므로 맨 앞(가장 최근) 카드를 두 칸으로: 2 + 2 + 1 → 1 + 2 + 2 (2026-12-26) */
+@media (min-width: 725.02px) and (max-width: 1065px) {
+  .projects-grid:not(.projects-grid--dense) > :first-child:nth-last-child(odd) {
+    grid-column: 1 / -1;
   }
 }
 

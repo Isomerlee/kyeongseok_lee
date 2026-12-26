@@ -40,6 +40,8 @@ meta:
 #   'GPS가 없어서 출발 지점을 UNIST로 고정했다'"): 앱 화면 8장 → PSSD 08_Final Work/03_app/mockups 검은 iPhone 목업
 #   4 x 2 한 장(app_mockups_en / _ko, 라벨 한/영, 원본 source/.../app/mockups/), 한/영 글 전체를 사람이 한 일 · 사실 위주로 다시 씀
 #   (기기를 사람처럼 쓰는 문장, 꾸미는 문장 뺌), 섹션 이름도 배경 · 조사 · 발견과 기능 · … · 시험 결과 · 개발 과정, 한국어 부제는 리플렛대로 "개인용 이동 비서"
+# 2026-12-26 페이지 줄이기 (사용자 요청): 작동모델 · 제품 모델 버전 줄 그림(models_working · models_product)과
+#   작업 사진 바둑판(process 16장)을 뺌 → 과정은 글 · Chronicle PDF · 실물 사진 4장으로. 뺀 파일은 source/.../unused/
 description: |
   Along is a personal transit assistant for people who take the bus to several places a day. A screen-free unit worn on the ear uses your plans and live bus data to tell you when to leave, which bus to take and where to get off.
 
@@ -293,10 +295,6 @@ blocks:
     ko:
       image: flowc_ko
       caption: "작동 구조. 검정은 유닛과 태블릿, 회색은 노트북 서버, 노랑은 Gemini"
-  - image: models_working   # PSSD 09_Images/4_렌더/2_작동모델 w05–w17을 같은 축척으로 한 장에 (2026-12-08, source/design/along/scripts/make_lineups.py, 원본 source/.../models/)
-    caption: "Working model versions 5–17, rendered at the same scale"
-    ko:
-      caption: "작동모델 버전 5–17, 같은 축척의 렌더"
 
   - section: Test results
     stats:
@@ -351,14 +349,10 @@ blocks:
   - section: Development
     text: |
       I made 18 versions of the product model in four weeks. The first ones followed a band around the head, and version 12 was the first that looked like a product. Version 13 separated the ear hook from the body and made it in three sizes. Version 15 added the magnet joint and a separate touchpad, and version 16 the camera window, mic holes and charging pins. Version 18 went to an outside print shop on November 22 and came back on December 8. I left the touchpad unpainted white. For the ear hooks I used clear TPU printed at school, with the magnet holes widened for the printer, and assembled the model on December 9.
-
-      Below are photos from October to December: a shop visit to try bone-conduction headsets, ear hook sketches, the first camera test, the product model and the working prototype.
     ko:
       section: 개발 과정
       text: |
         제품 모델은 4주 동안 18개 버전을 만들었습니다. 처음에는 머리를 감싸는 밴드 형태였고, 버전 12에서 처음으로 제품다운 형태가 나왔습니다. 버전 13에서 고리를 몸체와 분리해 세 가지 크기로 만들었습니다. 이어서 버전 15에 자석 이음과 별도 터치패드를, 버전 16에 카메라 창, 마이크 구멍, 충전 핀을 추가했습니다. 버전 18은 11월 22일 출력 업체에 맡겨 12월 8일에 받았습니다. 터치패드는 칠하지 않고 흰색 그대로 두었습니다. 고리는 학교에서 투명 TPU로 출력하면서 자석 구멍을 출력에 맞게 넓혔고, 12월 9일에 조립했습니다.
-
-        아래는 10월부터 12월까지 작업하며 찍은 사진입니다. 골전도 헤드셋 매장 방문, 고리 스케치, 첫 카메라 시험, 제품 모델, 작동 프로토타입 순서입니다.
   # 2026-12-13 Chronicle PDF = PSSD 08_Final Work/08_chronicle (영어 1–19쪽 · 한국어 20–36쪽을 판마다 나눔, 영어 화면은 영어판)
   #   나누기 · 카드 그림은 source/design/along/scripts/make_downloads.py (카드는 표지 대신 4쪽 "1 서론": 표지 렌더가 render_trio와 같아서, 2026-12-14 사용자)
   - side: true
@@ -375,20 +369,12 @@ blocks:
           natural: true
           label: ''
       caption: "Along Chronicle: U-BUS 연구부터 전시까지 전체 과정, 17쪽 (PDF, 10 MB)"
-  - image: models_product   # PSSD 09_Images/4_렌더/3_상용모델 p01–p18을 같은 축척으로 한 장에 (2026-12-08)
-    caption: "Product model versions 1–18, rendered at the same scale"
-    ko:
-      caption: "제품 모델 버전 1–18, 같은 축척의 렌더"
   - grid: [hooks_tpu, model_hooks-clear_1207, model_parts_1208, model_assembled_1209]   # 2026-12-12 실물 사진 (PSSD 09_Images/1_실제사진 12/1 · 12/7–12/9)
     columns: 4
     crop: false
     caption: "The product model: white TPU hooks from the print shop, clear TPU hooks printed at school, the parts, and the assembled model"
     ko:
       caption: "제품 모델: 출력 업체의 흰색 TPU 고리, 학교에서 출력한 투명 TPU 고리, 받은 부품, 조립한 모델"
-  - grid: process   # 파일 번호 = PSSD 작업 기록 gallery 번호 (01 · 09는 위에서 따로 씀, 02는 조사 옆 사진 pilot_ubus)
-    caption: "Oct 7 – Dec 4, 2026"
-    ko:
-      caption: "2026년 10월 7일 – 12월 4일"
 
 ko:
   summary: "버스로 하루 여러 곳을 다니면 도착 시간을 계속 확인하고 다시 계산해야 합니다. Along은 귀에 거는 유닛으로, 그날 일정과 실시간 버스 정보를 바탕으로 언제 나가서 어떤 버스를 타고 어디서 내릴지 말로 알려 줍니다. 리서치부터 유닛과 앱 디자인, 작동 프로토타입까지 혼자 진행했습니다."
